@@ -15,8 +15,9 @@
   "prix": 12.24,
   "colis": "Petit",
   "republication": true,
-  "publier_le": "2026-11-29 20h05",
-  "notes": "Supprimée le 25/11 (16 vues, 1 favori en 85 j ; ancienne annonce 9858528756). Achat 7 €. | Non publiée le 26/11 (pas de tâche du soir) → reprogrammée 2026-11-27 20h52. | Décalée au 29/11 20h05 pour laisser la place au nouvel article 217 le 27/11."
+  "publier_le": null,
+  "notes": "Supprimée le 25/11 (16 vues, 1 favori en 85 j ; ancienne annonce 9858528756). Achat 7 €. | Non publiée le 26/11 (pas de tâche du soir) → reprogrammée 2026-11-27 20h52. | Décalée au 29/11 20h05 pour laisser la place au nouvel article 217 le 27/11. | 29/11 : mis en RÉSERVE (article d'été) — ne sortir qu'en bouche-trou, voir ETAT.",
+  "reserve": "été"
  },
  {
   "ref": "185",
@@ -33,8 +34,9 @@
   "prix": 5.24,
   "colis": "Petit",
   "republication": true,
-  "publier_le": "2026-11-28 19h41",
-  "notes": "Supprimée le 26/11 (10 vues, 2 favoris en 33 j ; ancienne annonce 10507734613). Achat 0 €."
+  "publier_le": null,
+  "notes": "Supprimée le 26/11 (10 vues, 2 favoris en 33 j ; ancienne annonce 10507734613). Achat 0 €. | 29/11 : mis en RÉSERVE (article d'été) — ne sortir qu'en bouche-trou, voir ETAT.",
+  "reserve": "été"
  },
  {
   "ref": "027",
@@ -51,8 +53,9 @@
   "prix": 5.24,
   "colis": "Petit",
   "republication": true,
-  "publier_le": "2026-11-28 19h58",
-  "notes": "Supprimée le 27/11 (13 vues, 8 favoris en 89 j ; ancienne annonce 9832920040, 3,24 €). Achat 2 € → plancher 5,24. 2e photo en 1re."
+  "publier_le": null,
+  "notes": "Supprimée le 27/11 (13 vues, 8 favoris en 89 j ; ancienne annonce 9832920040, 3,24 €). Achat 2 € → plancher 5,24. 2e photo en 1re. | 29/11 : mis en RÉSERVE (article d'été) — ne sortir qu'en bouche-trou, voir ETAT.",
+  "reserve": "été"
  },
  {
   "ref": "183",
@@ -69,8 +72,9 @@
   "prix": 5.24,
   "colis": "Petit",
   "republication": true,
-  "publier_le": "2026-11-28 20h18",
-  "notes": "Supprimée le 26/11 (12 vues, 3 favoris en 33 j ; ancienne annonce 10507923355). Achat 0 €. Ancien prix 3,24 (sous le plancher) → 5,24."
+  "publier_le": null,
+  "notes": "Supprimée le 26/11 (12 vues, 3 favoris en 33 j ; ancienne annonce 10507923355). Achat 0 €. Ancien prix 3,24 (sous le plancher) → 5,24. | 29/11 : mis en RÉSERVE (article d'été) — ne sortir qu'en bouche-trou, voir ETAT.",
+  "reserve": "été"
  },
  {
   "ref": "147",
@@ -87,8 +91,9 @@
   "prix": 5.24,
   "colis": "Petit",
   "republication": true,
-  "publier_le": "2026-11-28 20h37",
-  "notes": "Supprimée le 27/11 (14 vues, 5 favoris en 79 j ; ancienne annonce 9944253202). Achat 0,50 €."
+  "publier_le": null,
+  "notes": "Supprimée le 27/11 (14 vues, 5 favoris en 79 j ; ancienne annonce 9944253202). Achat 0,50 €. | 29/11 : mis en RÉSERVE (article d'été) — ne sortir qu'en bouche-trou, voir ETAT.",
+  "reserve": "été"
  },
  {
   "ref": "047",
@@ -106,8 +111,9 @@
   "prix": 7.24,
   "colis": "Petit",
   "republication": true,
-  "publier_le": "2026-11-28 20h53",
-  "notes": "Supprimée le 25/11 (25 vues, 3 favoris en 89 j ; ancienne annonce 9809418798). Achat 5 €. | Non publiée le 26/11 (pas de tâche du soir) → reprogrammée 2026-11-28 20h53."
+  "publier_le": null,
+  "notes": "Supprimée le 25/11 (25 vues, 3 favoris en 89 j ; ancienne annonce 9809418798). Achat 5 €. | Non publiée le 26/11 (pas de tâche du soir) → reprogrammée 2026-11-28 20h53. | 29/11 : mis en RÉSERVE (article d'été) — ne sortir qu'en bouche-trou, voir ETAT.",
+  "reserve": "été"
  },
  {
   "ref": "081",
@@ -124,8 +130,8 @@
   "prix": 12.24,
   "colis": "Moyen",
   "republication": true,
-  "publier_le": "2026-11-29 19h33",
-  "notes": "Supprimée le 27/11 (14 vues, 4 favoris en 40 j ; ancienne annonce 10428503133). Achat 7 €."
+  "publier_le": "2026-11-29 11h50",
+  "notes": "Supprimée le 27/11 (14 vues, 4 favoris en 40 j ; ancienne annonce 10428503133). Achat 7 €. | Publication à midi le dimanche 29/11 (demande de Guillaume), faite depuis la conversation."
  },
  {
   "ref": "196",
@@ -142,8 +148,8 @@
   "prix": 29.24,
   "colis": "Moyen",
   "republication": true,
-  "publier_le": "2026-11-29 19h51",
-  "notes": "Supprimée le 24/11 (22 vues, 0 favori en 89 j ; ancienne annonce 9798456664). Sans marque. Matière d'origine id 44. | Non publiée le 26/11 (pas de tâche du soir) → reprogrammée 2026-11-29 19h51."
+  "publier_le": "2026-11-29 12h00",
+  "notes": "Supprimée le 24/11 (22 vues, 0 favori en 89 j ; ancienne annonce 9798456664). Sans marque. Matière d'origine id 44. | Non publiée le 26/11 (pas de tâche du soir) → reprogrammée 2026-11-29 19h51. | Publication à midi le dimanche 29/11 (demande de Guillaume), faite depuis la conversation."
  },
  {
   "ref": "071",
@@ -160,8 +166,8 @@
   "prix": 24.24,
   "colis": "Moyen",
   "republication": true,
-  "publier_le": "2026-11-29 20h21",
-  "notes": "Supprimée le 27/11 (16 vues, 4 favoris en 40 j ; ancienne annonce 10423204742). Achat 11 €."
+  "publier_le": "2026-11-29 12h10",
+  "notes": "Supprimée le 27/11 (16 vues, 4 favoris en 40 j ; ancienne annonce 10423204742). Achat 11 €. | Publication à midi le dimanche 29/11 (demande de Guillaume), faite depuis la conversation."
  },
  {
   "ref": "106",
@@ -178,8 +184,9 @@
   "prix": 10.24,
   "colis": "Petit",
   "republication": true,
-  "publier_le": "2026-11-29 20h44",
-  "notes": "Supprimée le 24/11 (17 vues, 0 favori en 24 j ; ancienne annonce 10610933257). Dossier HP 017_… mais réf. Excel 106. Prix 7,24 < achat+2 (achat 8) : prix d'origine gardé, à confirmer par Guillaume. | Non publiée le 26/11 (pas de tâche du soir) → reprogrammée 2026-11-29 20h44. Prix passé à 10,24 (règle achat 8 + 2)."
+  "publier_le": null,
+  "notes": "Supprimée le 24/11 (17 vues, 0 favori en 24 j ; ancienne annonce 10610933257). Dossier HP 017_… mais réf. Excel 106. Prix 7,24 < achat+2 (achat 8) : prix d'origine gardé, à confirmer par Guillaume. | Non publiée le 26/11 (pas de tâche du soir) → reprogrammée 2026-11-29 20h44. Prix passé à 10,24 (règle achat 8 + 2). | 29/11 : mis en RÉSERVE (article d'été) — ne sortir qu'en bouche-trou, voir ETAT.",
+  "reserve": "été"
  },
  {
   "ref": "088",
@@ -197,8 +204,8 @@
   "prix": 29.24,
   "colis": "Moyen",
   "republication": true,
-  "publier_le": "2026-11-30 19h37",
-  "notes": "Supprimée le 28/11 (18 vues, 4 favoris en 43 j ; ancienne annonce 10404690835). Achat 0 €. ATTENTION : la taille était vide dans le formulaire → bien choisir XS."
+  "publier_le": "2026-11-29 12h20",
+  "notes": "Supprimée le 28/11 (18 vues, 4 favoris en 43 j ; ancienne annonce 10404690835). Achat 0 €. ATTENTION : la taille était vide dans le formulaire → bien choisir XS. | Publication à midi le dimanche 29/11 (demande de Guillaume), faite depuis la conversation."
  },
  {
   "ref": "144",
@@ -216,7 +223,7 @@
   "prix": 16.24,
   "colis": "Moyen",
   "republication": true,
-  "publier_le": "2026-11-30 20h12",
-  "notes": "Supprimée le 28/11 (29 vues, 5 favoris en 80 j ; ancienne annonce 9944789973). Achat 5 €."
+  "publier_le": "2026-11-29 12h30",
+  "notes": "Supprimée le 28/11 (29 vues, 5 favoris en 80 j ; ancienne annonce 9944789973). Achat 5 €. | Publication à midi le dimanche 29/11 (demande de Guillaume), faite depuis la conversation."
  }
 ]
