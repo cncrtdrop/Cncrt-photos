@@ -22,6 +22,14 @@
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
 
+## Publiées le 29/11 (à midi, dimanche, demande de Guillaume — Excel + Journal à jour)
+- 081 Hoodie Wrüng 12,24 — 11h52 — items/11013970000
+- 196 Lot 3 hoodies rap FR 29,24 — 12h03 — items/11014148796
+- 071 Veste Cleptomanicx 24,24 — 12h14 — items/11014329604
+- 088 Hoodie Reebok x La Haine 29,24 — 12h23 — items/11014478377
+- 144 Hoodie WearAloud Iqra 29,24 (prix Guillaume) — 12h31 — items/11014612615
+- Rien de prévu le soir du 29/11. NB catégories Vinted renommées : hoodies = « Pulls et pulls à capuche » (Hommes > Vêtements > Sweats et pulls), coupe-vent = « Vestes coupe-vent ». Marque WearAloud = « Utiliser "Wearaloud" comme marque ».
+
 ## Publiées le 27/11 (tâche du soir, Excel + Journal à jour)
 - 080 Coupe-vent Nike 19,24 — items/10993890485
 - 109 Polo Adidas 10,24 — items/10994035949
