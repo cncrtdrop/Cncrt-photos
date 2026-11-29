@@ -38,6 +38,7 @@ Excel : Inventaire_v20261129b (vues/favoris rafraîchis, 2 ventes, 3 baisses, 3 
 - 071 Veste Cleptomanicx 24,24 — 12h14 — items/11014329604
 - 088 Hoodie Reebok x La Haine 29,24 — 12h23 — items/11014478377
 - 144 Hoodie WearAloud Iqra 29,24 (prix Guillaume) — 12h31 — items/11014612615
+- Dossiers HP copiés dans En ligne (photos.zip à jour) ; les 5 anciens dossiers de `En stock\` (081 196 071 088 144) restent à mettre à la corbeille (la fenêtre de l'app Claude masquait l'Explorateur le 29/11).
 - Rien de prévu le soir du 29/11. NB catégories Vinted renommées : hoodies = « Pulls et pulls à capuche » (Hommes > Vêtements > Sweats et pulls), coupe-vent = « Vestes coupe-vent ». Marque WearAloud = « Utiliser "Wearaloud" comme marque ».
 
 ## Publiées le 27/11 (tâche du soir, Excel + Journal à jour)
