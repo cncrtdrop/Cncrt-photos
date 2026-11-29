@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 28/11/2026 (passe quotidienne)
+# État CNCRT DROP — mis à jour le 29/11/2026 (passe quotidienne)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -21,6 +21,16 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Passe quotidienne 29/11 (3 baisses ; veille 4)
+- Ventes Vinted : **182 Maillot FC Porto 11,50 €** (28/11 19h17) et **002 Sweat Kulte x CXL 10,00 €** (29/11 1h53), bordereaux envoyés → colis à envoyer. 082 Nike Half-Zip (vendu 28/11, 9,24) : bordereau envoyé. Vestiaire : aucune vente (11 en vente, 2 vendus). Aucune suppression croisée (ni 002 ni 182 ni 082 sur Vestiaire).
+- Baisses : 075 Adidas Ventex 19,24 → 17,24 · 097 Poetic Collective 11,24 → 10,24 · 031 Kulte « Ça caille » 14,24 → 12,24 (0 favori, 15 j). Ne pas re-baisser avant 6/12.
+- Prix changé par Guillaume : 199 Parka Petrol 17,24 → 15,24 (respecter).
+- Aucune suppression (<30 vues >21 j : aucun). Seulement 3 actions : rien d'autre d'éligible. Éligibles dès 30/11 : 032 Kulte Home Sweet Home (0 fav, 2 vues), 007 Rêver Paris et 195 Desigual (0 fav >14 j), 096 (≥5 fav, baisse 23/11). 049 145 118 150 186 au plancher ; 083 143 169 199 prix Guillaume ; 140 jamais.
+- Vestiaire (3 dépôts) : 175 Survêtement Puma 55 € (net 40) id 74381922 · 088 Hoodie Reebok x La Haine 45 € (net 30) id 74382033 · 004 Veste Hélas 35 € (net 20) id 74382134. Marques REFUSÉES par Vestiaire (absentes du champ Marque) : Magenta, Wear A Loud, Gotcha, Cleptomanicx → ne plus les tester. Prochains candidats : 140 Stüssy (20,24 → ≥31), 022 Diesel (19,24), 139 Wrüng, 080 Nike, 095 Kaotiko, 160 Reebok, 198 Com8, 143 Hélas...
+- Rangement : 002 et 182 copiés dans Vendus\ (colonne T à jour) ; les anciens dossiers En ligne\002_… et En ligne\182_… restent à mettre à la corbeille (computer use, pas fait).
+- Photos 175/ et 043/ ajoutées au dépôt (depuis photos.zip du HP).
+Excel : Inventaire_v20261129b (vues/favoris rafraîchis, 2 ventes, 3 baisses, 3 dépôts Vestiaire, Journal) commité sur le HP.
 
 ## Publiées le 29/11 (à midi, dimanche, demande de Guillaume — Excel + Journal à jour)
 - 081 Hoodie Wrüng 12,24 — 11h52 — items/11013970000
@@ -114,11 +124,15 @@ Excel à jour : Inventaire_v20261125 (vues/favoris rafraîchis).
 Après publication : `python3 mark_online.py src dst ref url [repub]` si la ligne existe dans l'Excel ; sinon créer la ligne (copier le style de la dernière ligne, formules Marge et Jours en ligne) + ligne Journal.
 
 ## Colis
-Rien à envoyer (27/11 : 213, 214, 215 expédiés). 203 et 213 retirés de Vestiaire par Guillaume (vérifié 27/11 22h35 : 10 articles en vente, ni Avirex ni survêtement Adidas).
+**À envoyer (bordereaux reçus) : 082 Hoodie Nike Half-Zip (vendu 28/11), 182 Maillot FC Porto (28/11), 002 Sweat Kulte x CXL (29/11).** (27/11 : 213, 214, 215 expédiés.) 203 et 213 retirés de Vestiaire par Guillaume (vérifié 27/11 22h35 : 10 articles en vente, ni Avirex ni survêtement Adidas).
 
 ## Vestiaire Collective
 Connecté dans le **Chrome du HP via l'extension Claude in Chrome** (connexion Google). Le navigateur intégré de l'app Claude NE MARCHE PAS pour Vestiaire. Les captures d'écran Chrome peuvent planter (HP capot fermé) : tout faire en JS/find. Procédure + fonctions : `_vinted/vestiaire_helpers.js`. Mode femme : catégories différentes (21 Vestes, 611 Blousons, 20 Manteaux > Doudoune, 56 Pulls & Gilets) et norme de taille par défaut FR → choisir « International » (valeur 5). Recherche prix : API POST https://search.vestiairecollective.com/v1/product/search (filtre `sold:["1"]` = vendus), à lancer depuis une page de recherche Vestiaire.
 Règle (27/11) : tout nouvel article ≥ ~35 € est étudié pour Vestiaire au moment de sa préparation (prix vendus comparables, rentable après 15 € de frais) et proposé à Guillaume. **Prix Vestiaire (règle Guillaume 27/11) : jamais le même prix que Vinted → au moins +10 € par rapport au prix Vinted, ou plus selon les prix vendus comparables sur Vestiaire.**
+### Déposés le 29/11
+- 175 Survêtement Puma vintage bleu/rose M (Veste, Polyamide, vintage), 55 € (net 40) — product_id 74381922 (vestes Puma vendues 19-47 €)
+- 088 Hoodie Reebok x La Haine blanc XS (Sweat, coton), 45 € (net 30) — product_id 74382033 (sweats Reebok vendus 33-40 €)
+- 004 Veste survêtement Hélas colorblock S (Veste, synthétique), 35 € (net 20) — product_id 74382134 (aucune vente comparable)
 ### Déposé le 28/11
 - 217 Hoodie Adidas Blue Version noir L, Sweat, Très bon état, coton, 50 € (net 35) — product_id 74350082. Reco Vestiaire 29 €, sweats Adidas vendus 23-33 € (génériques) → 50 = minimum de la règle Vinted + 10.
 Règle Guillaume : se caler sur les prix Vestiaire en comparant ce qui est comparable (état, matière, modèle). Dès qu'une plateforme vend, retirer l'annonce de l'autre.
@@ -142,7 +156,7 @@ Règle Guillaume : se caler sur les prix Vestiaire en comparant ce qui est compa
 Excel à jour pour ces 6 dépôts (24/11). **203 VENDU sur Vinted le 23/11 → retirer de Vestiaire (74171192).**
 Rappel : dès qu'un article se vend sur une plateforme, retirer l'annonce de l'autre (tous sont aussi sur Vinted).
 
-### Écartés (pas rentables après 15 € de frais ou pas de demande) : Stüssy x Nike 140, Kulte, Magenta, Lancel 205, Diesel 022.
+### Marques non acceptées par Vestiaire : Magenta, Wear A Loud, Gotcha, Cleptomanicx (testées 29/11). Anciens écartés (avant la règle auto du 28/11) : Stüssy x Nike 140, Kulte, Lancel 205, Diesel 022 → désormais à déposer automatiquement.
 
 ## Astuces techniques
 - **Colis : Vinted repasse en « Grand » APRÈS la saisie du prix** (vu 25/11 sur le Diesel) → recliquer Moyen/Petit après le prix et revérifier juste avant « Ajouter ».
