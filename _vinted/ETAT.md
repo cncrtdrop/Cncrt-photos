@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 29/11/2026 (passe quotidienne)
+# État CNCRT DROP — mis à jour le 30/11/2026 (publications du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -22,6 +22,15 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Publiées le 30/11 (tâche du soir, bouche-trou réserve été : aucun article automne-hiver dû ; Excel + Journal à jour)
+- Suppression croisée : aucune nouvelle vente depuis le 29/11 (Vinted : 002/182/082 déjà connus ; Vestiaire : 14 en vente, 2 vendus).
+- 037 Polo Lacoste colorblock 12,24 — 19h28 — items/11036546522 · Vestiaire 30 € id 74444695 (polos Lacoste vendus 22-27 €)
+- 047 Polo DC Shoes menthe 7,24 — 19h42 — items/11036741773 · Vestiaire 30 € id 74445181 (marque DC SHOES acceptée)
+- 185 Casquette New Era 9FORTY NY blanche 5,24 — 20h01 — items/11037004662 · Vestiaire 30 € id 74445814 (catégorie homme 43 « Chapeaux & Bonnets », taille International « One size » ; New Era acceptée)
+- Dossiers HP écrits dans En ligne\ (037, 047, 185 : annonce.txt + photos.zip) ; les anciens dossiers En stock\037_… 047_… 185_… restent à mettre à la corbeille (computer use).
+- Réserve été restante : 027 183 147 (T-shirts/maillot) et 106. Aucun article automne-hiver dans a_publier.json → à préparer (Excel « Pas en ligne »).
+- NB : le dossier CNCRT_DROP n'était plus connecté à la session ; accès redemandé (device_request_folder_access) et accordé automatiquement.
 
 ## Passe quotidienne 29/11 (3 baisses ; veille 4)
 - Ventes Vinted : **182 Maillot FC Porto 11,50 €** (28/11 19h17) et **002 Sweat Kulte x CXL 10,00 €** (29/11 1h53), bordereaux envoyés → colis à envoyer. 082 Nike Half-Zip (vendu 28/11, 9,24) : bordereau envoyé. Vestiaire : aucune vente (11 en vente, 2 vendus). Aucune suppression croisée (ni 002 ni 182 ni 082 sur Vestiaire).
@@ -131,6 +140,8 @@ Après publication : `python3 mark_online.py src dst ref url [repub]` si la lign
 ## Vestiaire Collective
 Connecté dans le **Chrome du HP via l'extension Claude in Chrome** (connexion Google). Le navigateur intégré de l'app Claude NE MARCHE PAS pour Vestiaire. Les captures d'écran Chrome peuvent planter (HP capot fermé) : tout faire en JS/find. Procédure + fonctions : `_vinted/vestiaire_helpers.js`. Mode femme : catégories différentes (21 Vestes, 611 Blousons, 20 Manteaux > Doudoune, 56 Pulls & Gilets) et norme de taille par défaut FR → choisir « International » (valeur 5). Recherche prix : API POST https://search.vestiairecollective.com/v1/product/search (filtre `sold:["1"]` = vendus), à lancer depuis une page de recherche Vestiaire.
 Règle (27/11) : tout nouvel article ≥ ~35 € est étudié pour Vestiaire au moment de sa préparation (prix vendus comparables, rentable après 15 € de frais) et proposé à Guillaume. **Prix Vestiaire (règle Guillaume 27/11) : jamais le même prix que Vinted → au moins +10 € par rapport au prix Vinted, ou plus selon les prix vendus comparables sur Vestiaire.**
+### Déposés le 30/11
+- 037 Polo Lacoste M 30 € (net 15) — 74444695 · 047 Polo DC Shoes M 30 € — 74445181 · 185 Casquette New Era 30 € — 74445814
 ### Déposés le 29/11
 - 175 Survêtement Puma vintage bleu/rose M (Veste, Polyamide, vintage), 55 € (net 40) — product_id 74381922 (vestes Puma vendues 19-47 €)
 - 088 Hoodie Reebok x La Haine blanc XS (Sweat, coton), 45 € (net 30) — product_id 74382033 (sweats Reebok vendus 33-40 €)
