@@ -140,6 +140,7 @@ Excel à jour : Inventaire_v20261125 (vues/favoris rafraîchis).
 ## À publier (détails complets dans a_publier.json)
 - **01/12 soir : 218 Surchemise Magenta L 15,24 (achat 0,50) — 19h37** (nouvel article, photos 218/ redressées ; autres articles de Guillaume à suivre)
 - **01/12 soir : 219 Veste Mousqueton orange 38 24,24 (achat 2) — 19h58**
+- **01/12 soir : 220 Doudoune Calamar XL 12,24 (achat 2, à vendre vite) — 20h21**
 **Tâche programmée « Vinted publications du soir » créée le 27/11 (tous les soirs 19h19, publie ce qui est dû dans a_publier.json, 5 max).** Avant, aucune tâche du soir n'était active → rien publié le 26/11.
 - 28/11 : 185 19h41 · 027 19h58 · 183 20h18 · 147 20h37 · 047 20h53
 - 29/11 : 081 19h33 · 196 19h51 · 037 20h05 · 071 20h21 · 106 20h44 (106 à 10,24 = achat 8 + 2)
