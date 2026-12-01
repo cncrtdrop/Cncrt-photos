@@ -261,7 +261,9 @@
   "republication": false,
   "publier_le": "2026-12-01 19h37",
   "notes": "Nouvel article 01/12. Marque française ancienne (≠ Magenta skate). Taille déduite : col 43/44, 64 cm d'aisselle à aisselle, 75 cm de long (mesures dans les cases Vinted si dispo, jamais dans la description). Composition illisible → matière vide. Prix d'achat inconnu. Pas de ligne Excel : créer la réf 218 à la publication. Vestiaire : Magenta refusée. | 01/12 18h30 Guillaume : taille L (pas XL), Bon état, 15,24, achat 0,50 €. | Titre : « Made in France » demandé par Guillaume. | Pas de mention de la trace (Guillaume : « Bon état » suffit).",
-  "achat": 0.5
+  "achat": 0.5,
+  "publie_le_reel": "2026-12-01 19h37",
+  "lien": "https://www.vinted.fr/items/11049725076"
  },
  {
   "ref": "219",
@@ -281,7 +283,9 @@
   "colis": "Moyen",
   "republication": false,
   "publier_le": "2026-12-01 19h58",
-  "notes": "Nouvel article 01/12. Étiquette taille 38 (taillant femme chez Mousqueton) ; 50 cm d'aisselle à aisselle, 66 cm de long (cases mesures Vinted si dispo). Extérieur 100 % coton, doublure 65/35 poly-coton. Vestiaire : tester la marque Mousqueton (si acceptée, 35 € min). Pas de ligne Excel : créer la réf 219 à la publication."
+  "notes": "Nouvel article 01/12. Étiquette taille 38 (taillant femme chez Mousqueton) ; 50 cm d'aisselle à aisselle, 66 cm de long (cases mesures Vinted si dispo). Extérieur 100 % coton, doublure 65/35 poly-coton. Vestiaire : tester la marque Mousqueton (si acceptée, 35 € min). Pas de ligne Excel : créer la réf 219 à la publication.",
+  "publie_le_reel": "2026-12-01 19h58",
+  "lien": "https://www.vinted.fr/items/11050024569"
  },
  {
   "ref": "220",
@@ -301,6 +305,8 @@
   "colis": "Moyen",
   "republication": false,
   "publier_le": "2026-12-01 20h21",
-  "notes": "Nouvel article 01/12. Guillaume veut la vendre VITE → prix bas. Pas d'étiquette de taille en photo : XL déduit (≈64 cm d'aisselle à aisselle, ≈88 cm de long). Duvet d'oie 80/20. Bas du zip un peu effiloché (photo 9), non mentionné (règle Bon état). Pas de ligne Excel : créer la réf 220 à la publication. | 01/12 18h50 Guillaume : 9,24 ; accepte les offres plus basses (plancher = achat 2 + 2 = 4 €)."
+  "notes": "Nouvel article 01/12. Guillaume veut la vendre VITE → prix bas. Pas d'étiquette de taille en photo : XL déduit (≈64 cm d'aisselle à aisselle, ≈88 cm de long). Duvet d'oie 80/20. Bas du zip un peu effiloché (photo 9), non mentionné (règle Bon état). Pas de ligne Excel : créer la réf 220 à la publication. | 01/12 18h50 Guillaume : 9,24 ; accepte les offres plus basses (plancher = achat 2 + 2 = 4 €).",
+  "publie_le_reel": "2026-12-01 20h21",
+  "lien": "https://www.vinted.fr/items/11050357675"
  }
 ]

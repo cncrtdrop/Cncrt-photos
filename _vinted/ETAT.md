@@ -24,6 +24,15 @@
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
 
+## Publiées le 01/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261201soir)
+- Suppression croisée : nouvelle vente Vinted **144 Hoodie WearAloud Iqra 22,00 €** (offre, 01/12 15h20, bordereau envoyé → colis à envoyer). Pas sur Vestiaire (marque refusée) → rien à retirer. Excel : Vendu, I 22, N 01/12 ; dossier copié dans Vendus\144_… (l'ancien En ligne\144_… reste à mettre à la corbeille). Vestiaire : aucune vente (19 en vente, 2 vendus).
+- 218 Surchemise Magenta flanelle L 15,24 — 19h37 — items/11049725076 (Hommes > Chemises à carreaux, longueur 75 dans la case)
+- 219 Veste Mousqueton orange FR 38 24,24 — 19h58 — items/11050024569 (Femmes > Vestes militaires et utilitaires ; Vinted proposait Carhartt → corrigé)
+- 220 Doudoune Calamar XL 9,24 — 20h21 — items/11050357675 (Hommes > Doudounes, Duvet)
+- Vestiaire : aucun dépôt — Mousqueton et Calamar REFUSÉES (absentes du champ Marque, testé 01/12), Magenta déjà refusée.
+- Dossiers HP écrits dans En ligne\218_… 219_… 220_… (annonce.txt + photos.zip).
+- Plus rien d'automne-hiver dans a_publier.json ; réserve été : 027 183 147 106.
+
 ## Passe quotidienne 01/12 (4 baisses ; veille 3)
 - Ventes Vinted : aucune nouvelle. 082 et 182 expédiés ; 002 toujours « bordereau envoyé » → colis à envoyer. Vestiaire : aucune vente (17 en vente, 2 vendus). Aucune suppression croisée.
 - Baisses : 096 Kaotiko Bcn 16,24 → 14,24 (7 fav) · 195 Desigual 7,24 → 6,24 · 007 Rêver Paris 9,24 → 8,24 · 032 Kulte Home Sweet Home 14,24 → 12,24 (0 favori >14 j). Ne pas re-baisser avant 8/12.
@@ -138,16 +147,16 @@ Excel à jour : Inventaire_v20261125 (vues/favoris rafraîchis).
 - Ne pas re-baisser avant 1/12 : 182 ; avant 29-30/11 : 002 004 049 066 075 097 109 096 144.
 
 ## À publier (détails complets dans a_publier.json)
-- **01/12 soir : 218 Surchemise Magenta L 15,24 (achat 0,50) — 19h37** (nouvel article, photos 218/ redressées ; autres articles de Guillaume à suivre)
-- **01/12 soir : 219 Veste Mousqueton orange 38 24,24 (achat 2) — 19h58**
-- **01/12 soir : 220 Doudoune Calamar XL 9,24 (achat 2, à vendre vite, offres plus basses OK) — 20h21**
+- FAIT 01/12 soir : 218 Surchemise Magenta L 15,24 (achat 0,50) — 19h37** (nouvel article, photos 218/ redressées ; autres articles de Guillaume à suivre)
+- FAIT 01/12 soir : 219 Veste Mousqueton orange 38 24,24 (achat 2) — 19h58**
+- FAIT 01/12 soir : 220 Doudoune Calamar XL 9,24 (achat 2, à vendre vite, offres plus basses OK) — 20h21**
 **Tâche programmée « Vinted publications du soir » créée le 27/11 (tous les soirs 19h19, publie ce qui est dû dans a_publier.json, 5 max).** Avant, aucune tâche du soir n'était active → rien publié le 26/11.
 - 28/11 : 185 19h41 · 027 19h58 · 183 20h18 · 147 20h37 · 047 20h53
 - 29/11 : 081 19h33 · 196 19h51 · 037 20h05 · 071 20h21 · 106 20h44 (106 à 10,24 = achat 8 + 2)
 Après publication : `python3 mark_online.py src dst ref url [repub]` si la ligne existe dans l'Excel ; sinon créer la ligne (copier le style de la dernière ligne, formules Marge et Jours en ligne) + ligne Journal.
 
 ## Colis
-**À envoyer (bordereau reçu) : 002 Sweat Kulte x CXL (29/11).** 082 et 182 expédiés (vu 01/12). (27/11 : 213, 214, 215 expédiés.) 203 et 213 retirés de Vestiaire par Guillaume (vérifié 27/11 22h35 : 10 articles en vente, ni Avirex ni survêtement Adidas).
+**À envoyer (bordereau reçu) : 144 Hoodie WearAloud (vendu 01/12, 22 €).** 002 expédié (vu 01/12 soir). 082 et 182 expédiés (vu 01/12). (27/11 : 213, 214, 215 expédiés.) 203 et 213 retirés de Vestiaire par Guillaume (vérifié 27/11 22h35 : 10 articles en vente, ni Avirex ni survêtement Adidas).
 
 ## Vestiaire Collective
 Connecté dans le **Chrome du HP via l'extension Claude in Chrome** (connexion Google). Le navigateur intégré de l'app Claude NE MARCHE PAS pour Vestiaire. Les captures d'écran Chrome peuvent planter (HP capot fermé) : tout faire en JS/find. Procédure + fonctions : `_vinted/vestiaire_helpers.js`. Mode femme : catégories différentes (21 Vestes, 611 Blousons, 20 Manteaux > Doudoune, 56 Pulls & Gilets) et norme de taille par défaut FR → choisir « International » (valeur 5). Recherche prix : API POST https://search.vestiairecollective.com/v1/product/search (filtre `sold:["1"]` = vendus), à lancer depuis une page de recherche Vestiaire.
@@ -183,7 +192,7 @@ Règle Guillaume : se caler sur les prix Vestiaire en comparant ce qui est compa
 Excel à jour pour ces 6 dépôts (24/11). **203 VENDU sur Vinted le 23/11 → retirer de Vestiaire (74171192).**
 Rappel : dès qu'un article se vend sur une plateforme, retirer l'annonce de l'autre (tous sont aussi sur Vinted).
 
-### Marques non acceptées par Vestiaire : Magenta, Wear A Loud, Gotcha, Cleptomanicx (testées 29/11). Anciens écartés (avant la règle auto du 28/11) : Stüssy x Nike 140, Kulte, Lancel 205, Diesel 022 → désormais à déposer automatiquement.
+### Marques non acceptées par Vestiaire : Magenta, Wear A Loud, Gotcha, Cleptomanicx (testées 29/11), Mousqueton, Calamar (01/12). Anciens écartés (avant la règle auto du 28/11) : Stüssy x Nike 140, Kulte, Lancel 205, Diesel 022 → désormais à déposer automatiquement.
 
 ## Astuces techniques
 - **Colis : Vinted repasse en « Grand » APRÈS la saisie du prix** (vu 25/11 sur le Diesel) → recliquer Moyen/Petit après le prix et revérifier juste avant « Ajouter ».
