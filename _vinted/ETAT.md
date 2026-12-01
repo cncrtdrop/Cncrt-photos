@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 30/11/2026 (publications du soir)
+# État CNCRT DROP — mis à jour le 01/12/2026 (passe quotidienne)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -22,6 +22,14 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Passe quotidienne 01/12 (4 baisses ; veille 3)
+- Ventes Vinted : aucune nouvelle. 082 et 182 expédiés ; 002 toujours « bordereau envoyé » → colis à envoyer. Vestiaire : aucune vente (17 en vente, 2 vendus). Aucune suppression croisée.
+- Baisses : 096 Kaotiko Bcn 16,24 → 14,24 (7 fav) · 195 Desigual 7,24 → 6,24 · 007 Rêver Paris 9,24 → 8,24 · 032 Kulte Home Sweet Home 14,24 → 12,24 (0 favori >14 j). Ne pas re-baisser avant 8/12.
+- Aucune suppression (<30 vues >21 j : aucun). Seulement 4 actions : rien d'autre d'éligible. Prochains : 202 Quiksilver (6 fav, >10 j dès 2/12), 199 (≥4/12 mais prix Guillaume 15,24), 190 (4 vues, 21 j le 2/12 → suppression possible dès 3/12), 031 (0 fav, rebaissable 6/12). 049 145 118 150 186 au plancher ; 083 169 199 prix Guillaume ; 140 jamais.
+- Vestiaire (3 dépôts) : 140 T-shirt Nike x Stüssy 45 € (net 30) id 74470662 (marque « Nike x Stussy » existe ; vendus 43-47 €) · 022 Veste Diesel matelassée 55 € (net 40) id 74470776 (vendus 54-73 €) · 080 Coupe-vent Nike 35 € (net 20) id 74470865 (vendus 32-41 €, vintage coché). Photos 140/ ajoutées au dépôt (depuis photos.zip du HP). Prochains candidats : 139 Wrüng, 160 Reebok, 198 Com8, 143 Hélas, 095 Kaotiko (tous 19,24), puis 049 Gaastra, 199 Petrol, 202 Quiksilver.
+- NB Vestiaire : catégorie Tee shirts (525) sans sous-catégorie → ne pas appeler vcDetails (il ouvre « Catégorie ») ; remplir Matière/Couleur/Imprimé + taille à la main.
+Excel : Inventaire_v20261201 (vues/favoris rafraîchis, 4 baisses, 3 dépôts Vestiaire, Journal) commité sur le HP.
 
 ## Publiées le 30/11 (tâche du soir, bouche-trou réserve été : aucun article automne-hiver dû ; Excel + Journal à jour)
 - Suppression croisée : aucune nouvelle vente depuis le 29/11 (Vinted : 002/182/082 déjà connus ; Vestiaire : 14 en vente, 2 vendus).
@@ -135,11 +143,13 @@ Excel à jour : Inventaire_v20261125 (vues/favoris rafraîchis).
 Après publication : `python3 mark_online.py src dst ref url [repub]` si la ligne existe dans l'Excel ; sinon créer la ligne (copier le style de la dernière ligne, formules Marge et Jours en ligne) + ligne Journal.
 
 ## Colis
-**À envoyer (bordereaux reçus) : 082 Hoodie Nike Half-Zip (vendu 28/11), 182 Maillot FC Porto (28/11), 002 Sweat Kulte x CXL (29/11).** (27/11 : 213, 214, 215 expédiés.) 203 et 213 retirés de Vestiaire par Guillaume (vérifié 27/11 22h35 : 10 articles en vente, ni Avirex ni survêtement Adidas).
+**À envoyer (bordereau reçu) : 002 Sweat Kulte x CXL (29/11).** 082 et 182 expédiés (vu 01/12). (27/11 : 213, 214, 215 expédiés.) 203 et 213 retirés de Vestiaire par Guillaume (vérifié 27/11 22h35 : 10 articles en vente, ni Avirex ni survêtement Adidas).
 
 ## Vestiaire Collective
 Connecté dans le **Chrome du HP via l'extension Claude in Chrome** (connexion Google). Le navigateur intégré de l'app Claude NE MARCHE PAS pour Vestiaire. Les captures d'écran Chrome peuvent planter (HP capot fermé) : tout faire en JS/find. Procédure + fonctions : `_vinted/vestiaire_helpers.js`. Mode femme : catégories différentes (21 Vestes, 611 Blousons, 20 Manteaux > Doudoune, 56 Pulls & Gilets) et norme de taille par défaut FR → choisir « International » (valeur 5). Recherche prix : API POST https://search.vestiairecollective.com/v1/product/search (filtre `sold:["1"]` = vendus), à lancer depuis une page de recherche Vestiaire.
 Règle (27/11) : tout nouvel article ≥ ~35 € est étudié pour Vestiaire au moment de sa préparation (prix vendus comparables, rentable après 15 € de frais) et proposé à Guillaume. **Prix Vestiaire (règle Guillaume 27/11) : jamais le même prix que Vinted → au moins +10 € par rapport au prix Vinted, ou plus selon les prix vendus comparables sur Vestiaire.**
+### Déposés le 01/12
+- 140 T-shirt Nike x Stüssy M 45 € (net 30) — 74470662 · 022 Veste Diesel matelassée noire S 55 € (net 40) — 74470776 · 080 Coupe-vent Nike vintage L 35 € (net 20) — 74470865
 ### Déposés le 30/11
 - 037 Polo Lacoste M 30 € (net 15) — 74444695 · 047 Polo DC Shoes M 30 € — 74445181 · 185 Casquette New Era 30 € — 74445814
 ### Déposés le 29/11
