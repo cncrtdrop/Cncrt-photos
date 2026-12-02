@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 01/12/2026 (passe quotidienne)
+# État CNCRT DROP — mis à jour le 02/12/2026 (publications du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -23,6 +23,15 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Publiées le 02/12 (tâche du soir, bouche-trou réserve été : aucun article automne-hiver dû ; Excel + Journal à jour : Inventaire_v20261202soir)
+- Suppression croisée : aucune nouvelle vente (Vinted : dernière = 144 du 01/12 ; Vestiaire : 20 en vente, 2 vendus).
+- 106 Veste Adidas vintage 14 ans 10,24 — 19h31 — items/11062672666 (Enfants > Vêtements pour garçons > Vêtements de sport) · Vestiaire 30 € id 74532262 (mode garçon, Blousons & Manteaux > Veste, 14 ans - S, vintage ; reco 22 €)
+- 147 T-shirt Russell Athletic Baseball Club L 5,24 — 19h47 — items/11062902667 · Vestiaire : marque Russell Athletic REFUSÉE (« Nous n'acceptons plus… »)
+- 027 T-shirt Adidas Sportswear bleu ciel S 5,24 — 20h08 — items/11063184963 · Vestiaire 30 € id 74532311 (Tee shirts, International S, Bon état, vintage ; vendus ~33 €, reco 35)
+- Dossiers HP écrits dans En ligne\ (106, 147, 027 : annonce.txt + photos.zip) ; les anciens En stock\106_… 147_… 027_… restent à mettre à la corbeille (computer use).
+- Réserve été restante : 183 (maillot Lakers). Rien d'automne-hiver dans a_publier.json → à préparer.
+- NB formulaire Vinted : ne JAMAIS cliquer dans le bandeau catégories du haut (Femmes/Hommes/Enfants…) : il ouvre une page catalogue et perd le formulaire. Ouvrir la Catégorie via find « Catégorie » (button) → clic ref.
 
 ## Publiées le 01/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261201soir)
 - Suppression croisée : nouvelle vente Vinted **144 Hoodie WearAloud Iqra 22,00 €** (offre, 01/12 15h20, bordereau envoyé → colis à envoyer). Pas sur Vestiaire (marque refusée) → rien à retirer. Excel : Vendu, I 22, N 01/12 ; dossier copié dans Vendus\144_… (l'ancien En ligne\144_… reste à mettre à la corbeille). Vestiaire : aucune vente (19 en vente, 2 vendus).
@@ -161,6 +170,8 @@ Après publication : `python3 mark_online.py src dst ref url [repub]` si la lign
 ## Vestiaire Collective
 Connecté dans le **Chrome du HP via l'extension Claude in Chrome** (connexion Google). Le navigateur intégré de l'app Claude NE MARCHE PAS pour Vestiaire. Les captures d'écran Chrome peuvent planter (HP capot fermé) : tout faire en JS/find. Procédure + fonctions : `_vinted/vestiaire_helpers.js`. Mode femme : catégories différentes (21 Vestes, 611 Blousons, 20 Manteaux > Doudoune, 56 Pulls & Gilets) et norme de taille par défaut FR → choisir « International » (valeur 5). Recherche prix : API POST https://search.vestiairecollective.com/v1/product/search (filtre `sold:["1"]` = vendus), à lancer depuis une page de recherche Vestiaire.
 Règle (27/11) : tout nouvel article ≥ ~35 € est étudié pour Vestiaire au moment de sa préparation (prix vendus comparables, rentable après 15 € de frais) et proposé à Guillaume. **Prix Vestiaire (règle Guillaume 27/11) : jamais le même prix que Vinted → au moins +10 € par rapport au prix Vinted, ou plus selon les prix vendus comparables sur Vestiaire.**
+### Déposés le 02/12
+- 106 Veste Adidas vintage 14 ans 30 € (net 15) — 74532262 · 027 T-shirt Adidas bleu ciel S 30 € (net 15) — 74532311
 ### Déposés le 01/12
 - 140 T-shirt Nike x Stüssy M 45 € (net 30) — 74470662 · 022 Veste Diesel matelassée noire S 55 € (net 40) — 74470776 · 080 Coupe-vent Nike vintage L 35 € (net 20) — 74470865
 ### Déposés le 30/11
@@ -192,7 +203,7 @@ Règle Guillaume : se caler sur les prix Vestiaire en comparant ce qui est compa
 Excel à jour pour ces 6 dépôts (24/11). **203 VENDU sur Vinted le 23/11 → retirer de Vestiaire (74171192).**
 Rappel : dès qu'un article se vend sur une plateforme, retirer l'annonce de l'autre (tous sont aussi sur Vinted).
 
-### Marques non acceptées par Vestiaire : Magenta, Wear A Loud, Gotcha, Cleptomanicx (testées 29/11), Mousqueton, Calamar (01/12). Anciens écartés (avant la règle auto du 28/11) : Stüssy x Nike 140, Kulte, Lancel 205, Diesel 022 → désormais à déposer automatiquement.
+### Marques non acceptées par Vestiaire : Magenta, Wear A Loud, Gotcha, Cleptomanicx (testées 29/11), Mousqueton, Calamar (01/12), Russell Athletic (02/12). Anciens écartés (avant la règle auto du 28/11) : Stüssy x Nike 140, Kulte, Lancel 205, Diesel 022 → désormais à déposer automatiquement.
 
 ## Astuces techniques
 - **Colis : Vinted repasse en « Grand » APRÈS la saisie du prix** (vu 25/11 sur le Diesel) → recliquer Moyen/Petit après le prix et revérifier juste avant « Ajouter ».
