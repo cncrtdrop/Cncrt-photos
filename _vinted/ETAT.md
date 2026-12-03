@@ -25,6 +25,12 @@
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
 
+## Publiées le 03/12 (tâche du soir, bouche-trou réserve été : aucun article automne-hiver dû ; Excel + Journal à jour : Inventaire_v20261203soir)
+- Suppression croisée : aucune nouvelle vente (Vinted : dernière = 218 du 02/12 ; Vestiaire : 24 en vente, 2 vendus).
+- 183 Maillot NBA Lakers 10 ans 5,24 — 19h37 — items/11075168260 (Enfants > Vêtements pour garçons > Chemises et t-shirts > T-shirts ; phrase « petites traces » retirée de la description, règle Bon état) · Vestiaire 30 € (net 15) id 74575679 (mode garçon, Tops > Tee shirt, FR 10 ans ; marque NBA acceptée ; aucun vendu comparable).
+- Dossier HP écrit dans En ligne\183_Maillot-NBA-Los-Angeles-Lakers-jaune-et-viole\ ; l'ancien En stock\183_… reste à mettre à la corbeille.
+- **Réserve été ÉPUISÉE** et rien d'automne-hiver dans a_publier.json (hors 190 le 06/12) → à préparer depuis l'Excel « Pas en ligne » (photos nécessaires).
+
 ## Passe quotidienne 03/12 (3 actions Vinted ; veille 4)
 - Ventes Vinted : **218 Surchemise Magenta 15,24 €** (02/12 20h23, à envoyer avant le 09/12). Pas sur Vestiaire (Magenta refusée) → aucune suppression croisée. 144 toujours « bordereau envoyé ». Vestiaire : aucune vente (21 en vente, 2 vendus). NB : l'URL /my_orders/sold n'existe plus → aller sur /my_orders puis onglet Ventes (texte lu avec get_page_text) ; détail via /api/v2/conversations/<id>.
 - Baisses : 191 Surchemise Gotcha 22,24 → 19,24 (8 fav, 11 j) · 202 Quiksilver 15,24 → 13,24 (6 fav, 12 j). Ne pas re-baisser avant 10/12.
