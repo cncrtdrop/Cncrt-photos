@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 03/12/2026 (passe quotidienne)
+# État CNCRT DROP — mis à jour le 04/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -24,6 +24,12 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Soir du 04/12 (tâche du soir : AUCUNE publication — rien de dû dans a_publier.json, réserve été épuisée ; Excel + Journal à jour : Inventaire_v20261204soir)
+- Ventes Vinted trouvées : **220 Doudoune Calamar 5,24 €** (03/12 20h10) et **027 T-shirt Adidas bleu ciel 4,24 €** (03/12 21h19), toutes deux déjà « colis envoyé ». Excel : Vendu, I, N 03/12, R, T ; dossiers copiés dans Vendus\ (les anciens En ligne\027_… et En ligne\220_… restent à mettre à la corbeille).
+- Suppression croisée : 220 jamais sur Vestiaire (Calamar refusée). 027 : l'annonce Vestiaire 74532311 n'est PAS en ligne (absente du profil et de /listings, la page redirige) → rien à retirer (probablement refusée à la modération). Vestiaire : 25 en vente, 2 vendus, aucune nouvelle vente.
+- NB Vestiaire /listings (espace vendeur, lien « Annonces ») affiche des prix plus bas que ceux déposés (Reebok blouson 29, Reebok tee 37, DC Shoes 25, New Era 19) → à vérifier à la passe de midi (Price Drop accepté ? Guillaume ?). Règle : jamais < 30 €.
+- **a_publier.json : rien d'automne-hiver à publier avant 190 (06/12 20h14)** → à préparer depuis l'Excel « Pas en ligne » (photos nécessaires).
 
 ## Publiées le 03/12 (tâche du soir, bouche-trou réserve été : aucun article automne-hiver dû ; Excel + Journal à jour : Inventaire_v20261203soir)
 - Suppression croisée : aucune nouvelle vente (Vinted : dernière = 218 du 02/12 ; Vestiaire : 24 en vente, 2 vendus).
@@ -181,7 +187,7 @@ Excel à jour : Inventaire_v20261125 (vues/favoris rafraîchis).
 Après publication : `python3 mark_online.py src dst ref url [repub]` si la ligne existe dans l'Excel ; sinon créer la ligne (copier le style de la dernière ligne, formules Marge et Jours en ligne) + ligne Journal.
 
 ## Colis
-**À envoyer (bordereau reçu) : 144 Hoodie WearAloud (vendu 01/12, 22 €) · 218 Surchemise Magenta (vendue 02/12, 15,24 €, avant le 09/12).** 002 expédié (vu 01/12 soir). 082 et 182 expédiés (vu 01/12). (27/11 : 213, 214, 215 expédiés.) 203 et 213 retirés de Vestiaire par Guillaume (vérifié 27/11 22h35 : 10 articles en vente, ni Avirex ni survêtement Adidas).
+**À envoyer : rien en attente connu (04/12 : 144, 218, 220, 027 tous « colis envoyé » dans l API).**
 
 ## Vestiaire Collective
 Connecté dans le **Chrome du HP via l'extension Claude in Chrome** (connexion Google). Le navigateur intégré de l'app Claude NE MARCHE PAS pour Vestiaire. Les captures d'écran Chrome peuvent planter (HP capot fermé) : tout faire en JS/find. Procédure + fonctions : `_vinted/vestiaire_helpers.js`. Mode femme : catégories différentes (21 Vestes, 611 Blousons, 20 Manteaux > Doudoune, 56 Pulls & Gilets) et norme de taille par défaut FR → choisir « International » (valeur 5). Recherche prix : API POST https://search.vestiairecollective.com/v1/product/search (filtre `sold:["1"]` = vendus), à lancer depuis une page de recherche Vestiaire.
