@@ -25,6 +25,10 @@
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
 
+## Soir du 05/12 (tâche du soir : AUCUNE publication — rien de dû dans a_publier.json avant 190 le 06/12 20h14, réserve été épuisée ; Excel inchangé)
+- Suppression croisée : aucune nouvelle vente (Vinted : dernière = 027 du 03/12 ; Vestiaire : 27 en vente — 109 et 208 validés —, 2 vendus).
+- **Toujours rien d'automne-hiver à préparer dans a_publier.json** après 190 → il faut de nouvelles photos/annonces (Excel « Pas en ligne »).
+
 ## Passe quotidienne 05/12 (0 action Vinted ; veille 3 — rien d'éligible ; Excel + Journal à jour : Inventaire_v20261205)
 - Ventes : aucune nouvelle (Vinted : dernières = 027/220 du 03/12, tout expédié ; Vestiaire : 25 en vente, 2 vendus). Aucune suppression croisée.
 - Prix changé par Guillaume : **219 Mousqueton 24,24 → 21,24** (respecter ; 16 fav en 4 j).
