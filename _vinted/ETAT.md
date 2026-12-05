@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 04/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 05/12/2026 (passe quotidienne)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -24,6 +24,16 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Passe quotidienne 05/12 (0 action Vinted ; veille 3 — rien d'éligible ; Excel + Journal à jour : Inventaire_v20261205)
+- Ventes : aucune nouvelle (Vinted : dernières = 027/220 du 03/12, tout expédié ; Vestiaire : 25 en vente, 2 vendus). Aucune suppression croisée.
+- Prix changé par Guillaume : **219 Mousqueton 24,24 → 21,24** (respecter ; 16 fav en 4 j).
+- Aucune baisse/suppression éligible : ≥5 fav >10 j → 049 145 118 150 186 au plancher, 083 169 199 prix Guillaume, 140 jamais, 075 097 (baissés 29/11) rebaissables dès 06/12, 096 191 202 trop récents, 005 pile 10 j. 0 favori >14 j : 007 031 032 195 baissés <7 j (031 dès 06/12, 007 032 195 dès 08/12), 204 pile 14 j (éligible au prochain passage). <30 vues >21 j : 031/032 (14/11) et 007/020 (15/11) à 20-21 j → **suppressions possibles à la passe du 07/12** (031 032 007 020 ; 040 dès 10/12).
+- Vestiaire (2 dépôts) : 109 Polo Adidas vintage M 30 € (net 15) id **74639635** (vendus 20-30) · 208 Coupe-vent Fila M 34 € (net 19) id **74639805** (vendus 21-39).
+- **204 Hoodie Le Coq Sportif L : brouillon Vestiaire complet (30 €, id brouillon 96424536) arrêté à l'étape « Déposer mon article »** : le clic final a été refusé par le contrôle de sécurité de la session → à finir à la prochaine passe (ouvrir « Terminer l'annonce » sur la page Vendre, vérifier, Déposer).
+- **205 Lancel : brouillon Vestiaire 96424337 incomplet** — Vestiaire exige les DIMENSIONS du sac (hauteur, largeur en cm), inconnues → ne pas inventer ; à demander à Guillaume (prix prévu 35 €, catégorie Sacs > Autre, modèle « Autre », toile marron).
+- Marques REFUSÉES (testées 05/12) : La Maison du Jersey, Royal Wear, John Baner, Kulte (« n'acceptons plus »), Poetic Collective, Aidek Mabrouk, Rêver Paris. Acceptées : Lancel, Le Coq Sportif, Fila, Desigual, Ecko, Benetton, Levi's. Prochains candidats : 204 (finir), 205 (dimensions), 195 Desigual (sac → dimensions aussi), 020/130bis Nike, 150 Benetton, 192 Levi's, 118 Ecko, 186 Le Coq Sportif (pas de photos dans le dépôt).
+- NB Vestiaire : le choix de marque ne marche QU'avec un vrai clic sur le bouton suggéré (find → ref) ; la présence d'une marque dans la liste ne garantit pas qu'elle soit acceptée (Kulte). Sacs : Catégorie + Modèle (« Autre ») + dimensions obligatoires.
 
 ## Soir du 04/12 (tâche du soir : AUCUNE publication — rien de dû dans a_publier.json, réserve été épuisée ; Excel + Journal à jour : Inventaire_v20261204soir)
 - Ventes Vinted trouvées : **220 Doudoune Calamar 5,24 €** (03/12 20h10) et **027 T-shirt Adidas bleu ciel 4,24 €** (03/12 21h19), toutes deux déjà « colis envoyé ». Excel : Vendu, I, N 03/12, R, T ; dossiers copiés dans Vendus\ (les anciens En ligne\027_… et En ligne\220_… restent à mettre à la corbeille).
@@ -192,6 +202,8 @@ Après publication : `python3 mark_online.py src dst ref url [repub]` si la lign
 ## Vestiaire Collective
 Connecté dans le **Chrome du HP via l'extension Claude in Chrome** (connexion Google). Le navigateur intégré de l'app Claude NE MARCHE PAS pour Vestiaire. Les captures d'écran Chrome peuvent planter (HP capot fermé) : tout faire en JS/find. Procédure + fonctions : `_vinted/vestiaire_helpers.js`. Mode femme : catégories différentes (21 Vestes, 611 Blousons, 20 Manteaux > Doudoune, 56 Pulls & Gilets) et norme de taille par défaut FR → choisir « International » (valeur 5). Recherche prix : API POST https://search.vestiairecollective.com/v1/product/search (filtre `sold:["1"]` = vendus), à lancer depuis une page de recherche Vestiaire.
 Règle (27/11) : tout nouvel article ≥ ~35 € est étudié pour Vestiaire au moment de sa préparation (prix vendus comparables, rentable après 15 € de frais) et proposé à Guillaume. **Prix Vestiaire (règle Guillaume 27/11) : jamais le même prix que Vinted → au moins +10 € par rapport au prix Vinted, ou plus selon les prix vendus comparables sur Vestiaire.**
+### Déposés le 05/12
+- 109 Polo Adidas vintage vert M 30 € — 74639635 · 208 Coupe-vent Fila M 34 € — 74639805 · (204 Le Coq Sportif 30 € : brouillon 96424536 à finir ; 205 Lancel : brouillon 96424337, dimensions manquantes)
 ### Déposés le 03/12
 - 143 Hoodie Hélas S 30 € — 74556405 · 160 Blouson Reebok XL 35 € — 74556504 · 083 T-shirt Reebok x La Haine S 40 € — 74556731
 ### Déposés le 02/12
@@ -227,7 +239,7 @@ Règle Guillaume : se caler sur les prix Vestiaire en comparant ce qui est compa
 Excel à jour pour ces 6 dépôts (24/11). **203 VENDU sur Vinted le 23/11 → retirer de Vestiaire (74171192).**
 Rappel : dès qu'un article se vend sur une plateforme, retirer l'annonce de l'autre (tous sont aussi sur Vinted).
 
-### Marques non acceptées par Vestiaire : Magenta, Wear A Loud, Gotcha, Cleptomanicx (testées 29/11), Mousqueton, Calamar (01/12), Russell Athletic (02/12), Wrüng, Com8, Kaotiko, Gaastra, Quiksilver, Petrol Industries (03/12). Anciens écartés (avant la règle auto du 28/11) : Stüssy x Nike 140, Kulte, Lancel 205, Diesel 022 → désormais à déposer automatiquement.
+### Marques non acceptées par Vestiaire : Magenta, Wear A Loud, Gotcha, Cleptomanicx (testées 29/11), Mousqueton, Calamar (01/12), Russell Athletic (02/12), Wrüng, Com8, Kaotiko, Gaastra, Quiksilver, Petrol Industries (03/12), La Maison du Jersey, Royal Wear, John Baner, Kulte, Poetic Collective, Aidek Mabrouk, Rêver Paris (05/12). Anciens écartés (avant la règle auto du 28/11) : Stüssy x Nike 140, Kulte, Lancel 205, Diesel 022 → désormais à déposer automatiquement.
 
 ## Astuces techniques
 - **Colis : Vinted repasse en « Grand » APRÈS la saisie du prix** (vu 25/11 sur le Diesel) → recliquer Moyen/Petit après le prix et revérifier juste avant « Ajouter ».
