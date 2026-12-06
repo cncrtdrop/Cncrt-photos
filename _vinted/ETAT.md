@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 05/12/2026 (passe quotidienne)
+# État CNCRT DROP — mis à jour le 06/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -24,6 +24,12 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Soir du 06/12 (tâche du soir : AUCUNE publication — HP déconnecté ; Excel inchangé)
+- Suppression croisée : aucune nouvelle vente (Vinted : dernière = 027 du 03/12, aucune annonce fermée inconnue ; Vestiaire : 27 en vente, 2 vendus, inchangé).
+- 190 Sweat zippé Petrol Industries M 6,24 : formulaire Vinted entièrement rempli (9 photos, catégorie « Pulls et pulls à capuche », marque corrigée Superdry → Petrol Industries, M, Très bon état, Noir+Bleu, colis Moyen) puis **le HP s'est déconnecté du pont vers 20h10** (navigateur intégré ET Chrome injoignables jusqu'à 20h52) → rien publié, **reporté au 07/12 19h43** dans a_publier.json. Vérifier demain qu'aucune annonce 190 n'existe déjà avant de publier (normalement non : « Ajouter » jamais cliqué).
+- Accès au dossier CNCRT_DROP redemandé (device_request_folder_access) et accordé avant la coupure. Petrol Industries refusée sur Vestiaire → pas de dépôt prévu.
+- Toujours rien d'automne-hiver à préparer dans a_publier.json après 190.
 
 ## Soir du 05/12 (tâche du soir : AUCUNE publication — rien de dû dans a_publier.json avant 190 le 06/12 20h14, réserve été épuisée ; Excel inchangé)
 - Suppression croisée : aucune nouvelle vente (Vinted : dernière = 027 du 03/12 ; Vestiaire : 27 en vente — 109 et 208 validés —, 2 vendus).
