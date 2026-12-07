@@ -30,7 +30,7 @@
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
 
 ## Nouveaux articles du 07/12 (à publier CE SOIR par la tâche du soir, a_publier.json)
-- 221 Pull de Noël jacquard M 12,24 (achat 0,50) — 19h38 · 222 Gilet Suzuki Grand Vitara L 16,24 (achat 0,50) — 20h06. D'autres articles arrivent : tout publier ce soir (2 max reportés au 08/12).
+- 221 Pull de Noël jacquard M 12,24 (achat 0,50) — 19h38 · 222 Gilet Suzuki Grand Vitara L 16,24 (achat 0,50) — 20h06 · 223 Sweat col zippé Homage S 16,24 (achat 0,50, Made in USA) — 20h31. D'autres articles arrivent : tout publier ce soir (2 max reportés au 08/12).
 
 ## Passe quotidienne 07/12 (7 actions Vinted ; veille 0 ; partie à 17h28 au lieu de 12h38 ; Excel + Journal à jour : Inventaire_v20261207)
 - Ventes : aucune nouvelle (Vinted : dernière = 027 du 03/12, aucune annonce fermée inconnue ; Vestiaire : 2 vendus, inchangé). Aucune suppression croisée.

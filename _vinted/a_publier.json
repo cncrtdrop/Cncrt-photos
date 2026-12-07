@@ -460,5 +460,28 @@
   "republication": false,
   "publier_le": "2026-12-07 20h06",
   "notes": "Nouvel article 07/12. Taille L décidée par Guillaume (pas d'étiquette de taille). Mesures uniquement dans les cases Vinted si elles existent, jamais dans la description. Photos dans l'ordre exact de Guillaume (01 = gilet à plat), 10-11 = photos avec le mètre. Si « Suzuki » n'existe pas comme marque Vinted : « Utiliser \"Suzuki\" comme marque ». Pas de ligne Excel : créer la réf 222 à la publication."
+ },
+ {
+  "ref": "223",
+  "dossier_photos": "223",
+  "n": 10,
+  "titre": "Sweat col zippé Homage bordeaux et gris S",
+  "description": "Sweat demi-zip Homage, la marque rétro de Columbus (Ohio), bordeaux avec empiècements gris et intérieur molletonné. Fabriqué aux États-Unis.",
+  "marque": "Homage",
+  "taille": "S",
+  "etat": "Très bon état",
+  "couleur": "Bordeaux",
+  "couleur2": "Gris",
+  "categorie": "Hommes > Vêtements > Sweats et pulls > Sweats",
+  "prix": 16.24,
+  "achat": 0.5,
+  "colis": "Moyen",
+  "mesures": {
+   "largeur_aisselles_cm": 50,
+   "longueur_cm": 70
+  },
+  "republication": false,
+  "publier_le": "2026-12-07 20h31",
+  "notes": "Nouvel article 07/12. Guillaume : mettre en avant le Made in USA. Photos dans l'ordre exact de Guillaume, 09-10 = mesures. Si « Homage » n'existe pas : « Utiliser \"Homage\" comme marque ». Pas de ligne Excel : créer la réf 223 à la publication."
  }
 ]
