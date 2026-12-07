@@ -3,6 +3,7 @@
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
 ## RÈGLES PERMANENTES (à respecter dans toute conversation et toute tâche)
+- **PHOTOS DROITES (Guillaume 07/12, incident gilet 222)** : les photos de l'iPhone prises à plat au sol ont souvent une mauvaise orientation EXIF → après exif_transpose, faire une planche de TOUTES les photos et regarder chacune : le vêtement doit être debout (col/capuche en haut). Tourner celles qui sont de travers AVANT de pousser. Jamais de vêtement couché sur Vinted.
 - **TAILLE = ÉTIQUETTE (Guillaume 07/12)** : quand une étiquette de taille existe, mettre CETTE taille, même si les mesures semblent plus grandes. Une tache légère reste « Bon état » et n'est pas signalée.
 - **FABRICATION DANS LE TITRE (Guillaume 07/12, TRÈS IMPORTANT)** : quand l'article est fabriqué en Europe (France, Italie, Portugal…) ou aux États-Unis, l'origine va TOUJOURS dans le TITRE (ex. « Made in USA », « Made in France », « Made in Italy »), en plus de la description. Vérifier chaque titre avant publication et republication.
 - **ORDRE DES PHOTOS (Guillaume 07/12)** : TOUJOURS l'ordre exact dans lequel Guillaume envoie les photos, sa 1re photo en 1re. Ne rien retirer, ne rien réordonner (seule exception validée : 221 pull de Noël, plié en 1er). Les photos avec le mètre ruban vont dans l'annonce.
