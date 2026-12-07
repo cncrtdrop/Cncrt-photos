@@ -483,5 +483,29 @@
   "republication": false,
   "publier_le": "2026-12-07 20h31",
   "notes": "Nouvel article 07/12. Guillaume : mettre en avant le Made in USA. Photos dans l'ordre exact de Guillaume, 09-10 = mesures. Si « Homage » n'existe pas : « Utiliser \"Homage\" comme marque ». Pas de ligne Excel : créer la réf 223 à la publication."
+ },
+ {
+  "ref": "224",
+  "dossier_photos": "224",
+  "n": 9,
+  "titre": "Caban Cotélac en laine noir doublure à carreaux XL",
+  "description": "Caban Cotélac, la marque lyonnaise, en drap de laine noir avec doublure à carreaux rouge et bleu, col et épaulettes à bords francs.",
+  "marque": "Cotélac",
+  "taille": "XL",
+  "etat": "Très bon état",
+  "couleur": "Noir",
+  "couleur2": null,
+  "categorie": "Hommes > Vêtements > Manteaux et vestes > Manteaux > Cabans",
+  "matiere": "Laine",
+  "prix": 29.24,
+  "achat": 0.5,
+  "colis": "Moyen",
+  "mesures": {
+   "largeur_aisselles_cm": 64,
+   "longueur_cm": 85
+  },
+  "republication": false,
+  "publier_le": "2026-12-07 20h52",
+  "notes": "Nouvel article 07/12. Étiquette XL. Composition partiellement cachée (70 % … / 30 % poly…), pays de fabrication non visible → rien dans le titre. Mesures env. 64 cm aisselles, 85 cm longueur (cases Vinted uniquement). Photos dans l'ordre exact de Guillaume. Candidat Vestiaire (tester Cotélac). Pas de ligne Excel : créer la réf 224 à la publication."
  }
 ]
