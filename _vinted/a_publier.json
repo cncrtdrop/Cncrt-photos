@@ -530,5 +530,28 @@
   "republication": false,
   "publier_le": "2026-12-07 20h19",
   "notes": "Nouvel article 07/12. Guillaume veut s'en débarrasser VITE (col intérieur abîmé, signalé dans la description) : 5,24 à 7,24 accepté → 6,24 ; accepter les offres jusqu'à 4 €. Photos dans l'ordre exact de Guillaume. Pays de fabrication non visible. Pas de ligne Excel : créer la réf 225 à la publication."
+ },
+ {
+  "ref": "226",
+  "dossier_photos": "226",
+  "n": 15,
+  "titre": "Hoodie Naketano gris imprimé perruches écussons simili cuir L",
+  "description": "Hoodie Naketano, la marque streetwear allemande d'Essen, gris chiné avec imprimé perruches sur toute la surface, gros cordons en corde et écussons façon cuir. Col montant.",
+  "marque": "Naketano",
+  "taille": "L",
+  "etat": "Très bon état",
+  "couleur": "Gris",
+  "couleur2": "Vert",
+  "categorie": "Femmes > Vêtements > Sweats et sweats à capuche > Sweats à capuche",
+  "prix": 12.24,
+  "achat": 0.5,
+  "colis": "Moyen",
+  "mesures": {
+   "largeur_aisselles_cm": 49,
+   "longueur_cm": 66
+  },
+  "republication": false,
+  "publier_le": "2026-12-08 19h46",
+  "notes": "Nouvel article 07/12. Pas d'étiquette de taille ni de genre : Guillaume laisse choisir → rayon Femmes, L (49 cm aisselles, 66 cm long ; Naketano se revend surtout côté femmes). Fabriqué en Turquie → ne pas mentionner. Offres acceptées jusqu'à 9 €. Photos dans l'ordre exact de Guillaume. Pas de ligne Excel : créer la réf 226 à la publication."
  }
 ]
