@@ -32,7 +32,7 @@
 
 ## Nouveaux articles du 07/12 (à publier CE SOIR par la tâche du soir, a_publier.json)
 - 221 Pull de Noël jacquard M 12,24 (achat 0,50) — 19h38 · 222 Gilet Suzuki Grand Vitara L 16,24 (achat 0,50) — 20h06 · 225 Veste Aigle kaki XL 6,24 (Bon état, col abîmé ; achat 1) — 20h19 · 223 Sweat col zippé Homage Made in USA S 16,24 (achat 0,50, Made in USA) — 20h31 · 224 Caban Cotélac laine XL 29,24 (achat 1) — 20h52.
-- Demain 08/12 : 226 Hoodie Naketano perruches L (rayon Femmes) 12,24 (achat 0,50) — 19h46. D'autres articles arrivent : tout publier ce soir (2 max reportés au 08/12).
+- Demain 08/12 : 226 Hoodie Naketano perruches L (rayon Femmes) 12,24 (achat 0,50) — 19h46 · 227 Hoodie Billabong palmier S 12,24 (achat 0,50) — 20h09. D'autres articles arrivent : tout publier ce soir (2 max reportés au 08/12).
 
 ## Passe quotidienne 07/12 (7 actions Vinted ; veille 0 ; partie à 17h28 au lieu de 12h38 ; Excel + Journal à jour : Inventaire_v20261207)
 - Ventes : aucune nouvelle (Vinted : dernière = 027 du 03/12, aucune annonce fermée inconnue ; Vestiaire : 2 vendus, inchangé). Aucune suppression croisée.
