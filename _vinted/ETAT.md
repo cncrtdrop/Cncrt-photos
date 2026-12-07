@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 06/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 07/12/2026 (relance 190)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -24,6 +24,12 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Publiée le 07/12 (relance demandée par Guillaume, 17h23 ; Excel + Journal à jour : Inventaire_v20261207soir)
+- 190 Sweat zippé à capuche Petrol Industries bleu et noir M 6,24 — 17h23 — items/11126307166 (Hommes > Sweats et pulls > Pulls et pulls à capuche ; marque Superdry proposée par Vinted → corrigée ; colis Moyen). Vestiaire : Petrol Industries refusée → pas de dépôt.
+- Dossier HP écrit dans En ligne\190_Sweat-zippe-a-capuche-Petrol-Industries-bleu\ ; l'ancien En stock\190_Veste-a-capuche-Petrol-Industries-bleu-n\ reste à mettre à la corbeille.
+- **La tâche du soir du 07/12 n'a plus rien à publier** (190 faite ; rien d'autre de dû, réserve été épuisée).
+- NB : aucun commit de la passe de midi du 07/12 dans le dépôt (Excel inchangé depuis le 05/12) → la passe n'a probablement pas tourné (HP déconnecté ?). Sur Vinted, 183 est à 4,24 et 219 à 19,24 (changements de prix par Guillaume ? à respecter).
 
 ## Soir du 06/12 (tâche du soir : AUCUNE publication — HP déconnecté ; Excel inchangé)
 - Suppression croisée : aucune nouvelle vente (Vinted : dernière = 027 du 03/12, aucune annonce fermée inconnue ; Vestiaire : 27 en vente, 2 vendus, inchangé).
