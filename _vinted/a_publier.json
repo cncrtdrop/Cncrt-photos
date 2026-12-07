@@ -418,5 +418,47 @@
   "publier_le": null,
   "reserve": "été",
   "notes": "Supprimée le 07/12 par la passe quotidienne (3 vues, 0 favori en 23 j ; ancienne annonce 10811345618). Achat 7,5 € (plancher 9,24). Réserve été, pas avant le 10/12."
+ },
+ {
+  "ref": "221",
+  "dossier_photos": "221",
+  "n": 7,
+  "titre": "Pull de Noël jacquard flocons bordeaux et bleu marine M",
+  "description": "Pull de Noël en maille épaisse avec un jacquard de flocons crème, bordeaux en haut et bleu marine en bas. Parfait pour les repas de fêtes.",
+  "marque": "Sans marque",
+  "taille": "M",
+  "etat": "Très bon état",
+  "couleur": "Bordeaux",
+  "couleur2": "Marine",
+  "categorie": "Hommes > Vêtements > Sweats et pulls > Pulls (col rond)",
+  "prix": 12.24,
+  "achat": 0.5,
+  "colis": "Moyen",
+  "republication": false,
+  "publier_le": "2026-12-07 19h38",
+  "notes": "Nouvel article 07/12 (validé par Guillaume). Étiquette « Merry Christmas » Medium, pas de vraie marque. Saison : PRIORITAIRE. Ordre des photos validé (plié en 1er). Pas de ligne Excel : créer la réf 221 à la publication."
+ },
+ {
+  "ref": "222",
+  "dossier_photos": "222",
+  "n": 11,
+  "titre": "Gilet utilitaire multipoches Suzuki Grand Vitara beige L",
+  "description": "Gilet multipoches officiel Suzuki brodé « Grand Vitara », avec col montant à cordon et doublure filet. Pièce de concession introuvable, parfaite pour un look gorpcore.",
+  "marque": "Suzuki",
+  "taille": "L",
+  "etat": "Très bon état",
+  "couleur": "Beige",
+  "couleur2": null,
+  "categorie": "Hommes > Vêtements > Manteaux et vestes > Gilets sans manches",
+  "prix": 16.24,
+  "achat": 0.5,
+  "colis": "Moyen",
+  "mesures": {
+   "largeur_aisselles_cm": 61,
+   "longueur_cm": 70
+  },
+  "republication": false,
+  "publier_le": "2026-12-07 20h06",
+  "notes": "Nouvel article 07/12. Taille L décidée par Guillaume (pas d'étiquette de taille). Mesures uniquement dans les cases Vinted si elles existent, jamais dans la description. Photos dans l'ordre exact de Guillaume (01 = gilet à plat), 10-11 = photos avec le mètre. Si « Suzuki » n'existe pas comme marque Vinted : « Utiliser \"Suzuki\" comme marque ». Pas de ligne Excel : créer la réf 222 à la publication."
  }
 ]

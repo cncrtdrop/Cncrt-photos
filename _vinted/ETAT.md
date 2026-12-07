@@ -3,6 +3,8 @@
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
 ## RÈGLES PERMANENTES (à respecter dans toute conversation et toute tâche)
+- **ORDRE DES PHOTOS (Guillaume 07/12)** : TOUJOURS l'ordre exact dans lequel Guillaume envoie les photos, sa 1re photo en 1re. Ne rien retirer, ne rien réordonner (seule exception validée : 221 pull de Noël, plié en 1er). Les photos avec le mètre ruban vont dans l'annonce.
+- **SAISON D'ABORD (Guillaume 07/12)** : tout ce qui est de saison (Noël, hiver) se publie TOUT DE SUITE, le soir même. Quand Guillaume envoie une série d'articles, tout publier le soir même (au plus 2 gardés pour le lendemain), même au-delà de 4-5.
 - **BAISSES : UNE SEULE FOIS (Guillaume 07/12, remplace les règles de baisse de la compétence et des passes précédentes)** : on ne baisse QUE s'il y a des favoris (≥5 fav, >10 j en ligne), et UNE SEULE FOIS par annonce, de **20 %** (arrondi en ,24). Plus aucune baisse « 0 favori ». **7 jours après cette baisse unique, si pas vendu → suppression** (règle des suppressions automatiques), puis republication au moins 3 jours plus tard (au prix actuel). Les annonces déjà baissées (075, 097, 031, 007, 195, 022, 198, 096, 191, 202, 082, 140…) : PLUS JAMAIS de baisse → elles suivent le circuit suppression/republication. Avant toute baisse, vérifier dans le Journal de l'Excel qu'elle n'a jamais été baissée. Les changements de prix faits par Guillaume ne comptent pas comme notre baisse, mais on ne baisse pas en dessous de son prix sans raison.
 - **Vestiaire 160, 183, 208 (07/12)** : c'est Guillaume qui les a retirées lui-même → ne pas les redéposer, ne pas chercher de refus de modération.
 - **Suppressions automatiques (Guillaume 28/11)** : les suppressions de la règle « <30 vues après 21 j » se font SANS demander à Guillaume (sauvegarde photos/infos + a_publier.json, puis vrai clic Supprimer + 404). Ça remplace la consigne « attendre son ok » de la compétence.
@@ -26,6 +28,9 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Nouveaux articles du 07/12 (à publier CE SOIR par la tâche du soir, a_publier.json)
+- 221 Pull de Noël jacquard M 12,24 (achat 0,50) — 19h38 · 222 Gilet Suzuki Grand Vitara L 16,24 (achat 0,50) — 20h06. D'autres articles arrivent : tout publier ce soir (2 max reportés au 08/12).
 
 ## Passe quotidienne 07/12 (7 actions Vinted ; veille 0 ; partie à 17h28 au lieu de 12h38 ; Excel + Journal à jour : Inventaire_v20261207)
 - Ventes : aucune nouvelle (Vinted : dernière = 027 du 03/12, aucune annonce fermée inconnue ; Vestiaire : 2 vendus, inchangé). Aucune suppression croisée.
