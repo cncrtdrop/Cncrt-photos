@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 07/12/2026 (passe quotidienne, lancée en retard à 17h28)
+# État CNCRT DROP — mis à jour le 07/12/2026 au soir (tâche du soir, 20h45)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -33,9 +33,16 @@
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
 
-## Nouveaux articles du 07/12 (à publier CE SOIR par la tâche du soir, a_publier.json)
-- 221 Pull de Noël jacquard M 12,24 (achat 0,50) — 19h38 · 228 Chemise épaisse vintage Hauts Dixie M 16,24 (Bon état) (achat 0,50) — 19h57 · 222 Gilet Suzuki Grand Vitara L 16,24 (achat 0,50) — 20h06 · 225 Veste Aigle kaki XL 6,24 (Bon état, col abîmé ; achat 1) — 20h19 · 223 Sweat col zippé Homage Made in USA S 16,24 (achat 0,50, Made in USA) — 20h31 · 224 Caban Cotélac laine XL 29,24 (achat 1) — 20h52.
-- Demain 08/12 : 226 Hoodie Naketano perruches L (rayon Femmes) 12,24 (achat 0,50) — 19h46 · 227 Hoodie Billabong palmier S 12,24 (achat 0,50) — 20h09. D'autres articles arrivent : tout publier ce soir (2 max reportés au 08/12).
+## Publiées le 07/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261207soir2 ; dossiers HP écrits)
+- Suppression croisée (avant publications) : aucune nouvelle vente depuis midi (Vinted : dernière = 027 du 03/12 ; Vestiaire : 26 en vente, 2 vendus, inchangé).
+- 221 Pull de Noël jacquard M 12,24 — 19h38 — items/11128224943 (Hommes > Pulls et pulls à capuche ; Sans marque) → **VENDU 9,24 € à 20h40** (paiement validé ; titre de la commande « … Merry Chrismas … » : titre/prix probablement changés par Guillaume). **COLIS À ENVOYER.** Excel Vendu, dossier dans Vendus\221_….
+- 228 Chemise épaisse Hauts Dixie M 16,24 — 19h57 — items/11128500100 (catégorie « Chemises » Hommes : plus de sous-catégorie « à rayures » ; marque perso « Hauts Dixie » ; Gris + Crème ; 62×84 dans les cases).
+- 222 Gilet Suzuki Grand Vitara L 16,24 — 20h09 — items/11128673157 (catégorie renommée « Vestes sans manches » Hommes > Manteaux et vestes ; marque Suzuki existe ; pas de cases mesures).
+- 225 Veste saharienne Aigle XL 6,24 — 20h22 — items/11128871814 (Vestes militaires et utilitaires ; Vinted présélectionnait le colis Grand → Moyen). **Vestiaire 34 € (net 19) id 74743711** (vendus Aigle 34-41 €).
+- 223 Sweat col zippé Homage Made in USA S 16,24 — 20h41 — items/11129140965 (Hommes > Sweats ; 50×70).
+- **224 Caban Cotélac XL 29,24 reporté au 08/12 20h33** (5 publications max ce soir). Demain 08/12 : 226 Naketano 19h46 · 227 Billabong 20h09 · 224 Cotélac 20h33 (tester Cotélac sur Vestiaire).
+- Vestiaire : Homage et Suzuki REFUSÉES (absentes du champ Marque) ; Hauts Dixie / sans marque non testables.
+- NB : 183 Maillot NBA affiché à 3,24 sur Vinted (Excel 4,24) → changement de Guillaume ? à vérifier à la passe de midi.
 
 ## Passe quotidienne 07/12 (7 actions Vinted ; veille 0 ; partie à 17h28 au lieu de 12h38 ; Excel + Journal à jour : Inventaire_v20261207)
 - Ventes : aucune nouvelle (Vinted : dernière = 027 du 03/12, aucune annonce fermée inconnue ; Vestiaire : 2 vendus, inchangé). Aucune suppression croisée.
@@ -51,7 +58,7 @@
 ## Publiée le 07/12 (relance demandée par Guillaume, 17h23 ; Excel + Journal à jour : Inventaire_v20261207soir)
 - 190 Sweat zippé à capuche Petrol Industries bleu et noir M 6,24 — 17h23 — items/11126307166 (Hommes > Sweats et pulls > Pulls et pulls à capuche ; marque Superdry proposée par Vinted → corrigée ; colis Moyen). Vestiaire : Petrol Industries refusée → pas de dépôt.
 - Dossier HP écrit dans En ligne\190_Sweat-zippe-a-capuche-Petrol-Industries-bleu\ ; l'ancien En stock\190_Veste-a-capuche-Petrol-Industries-bleu-n\ reste à mettre à la corbeille.
-- **La tâche du soir du 07/12 n'a plus rien à publier** (190 faite ; rien d'autre de dû, réserve été épuisée).
+- (Remplacé : la tâche du soir du 07/12 a publié 221 228 222 225 223, voir plus haut.)
 - NB : aucun commit de la passe de midi du 07/12 dans le dépôt (Excel inchangé depuis le 05/12) → la passe n'a probablement pas tourné (HP déconnecté ?). Sur Vinted, 183 est à 4,24 et 219 à 19,24 (changements de prix par Guillaume ? à respecter).
 
 ## Soir du 06/12 (tâche du soir : AUCUNE publication — HP déconnecté ; Excel inchangé)
@@ -236,12 +243,13 @@ Excel à jour : Inventaire_v20261125 (vues/favoris rafraîchis).
 Après publication : `python3 mark_online.py src dst ref url [repub]` si la ligne existe dans l'Excel ; sinon créer la ligne (copier le style de la dernière ligne, formules Marge et Jours en ligne) + ligne Journal.
 
 ## Colis
-**À envoyer : rien en attente connu (04/12 : 144, 218, 220, 027 tous « colis envoyé » dans l API).**
+**À envoyer : 221 Pull de Noël (vendu 07/12 20h40, 9,24 €).** (04/12 : 144, 218, 220, 027 tous « colis envoyé ».)
 
 ## Vestiaire Collective
 Connecté dans le **Chrome du HP via l'extension Claude in Chrome** (connexion Google). Le navigateur intégré de l'app Claude NE MARCHE PAS pour Vestiaire. Les captures d'écran Chrome peuvent planter (HP capot fermé) : tout faire en JS/find. Procédure + fonctions : `_vinted/vestiaire_helpers.js`. Mode femme : catégories différentes (21 Vestes, 611 Blousons, 20 Manteaux > Doudoune, 56 Pulls & Gilets) et norme de taille par défaut FR → choisir « International » (valeur 5). Recherche prix : API POST https://search.vestiairecollective.com/v1/product/search (filtre `sold:["1"]` = vendus), à lancer depuis une page de recherche Vestiaire.
 Règle (27/11) : tout nouvel article ≥ ~35 € est étudié pour Vestiaire au moment de sa préparation (prix vendus comparables, rentable après 15 € de frais) et proposé à Guillaume. **Prix Vestiaire (règle Guillaume 27/11) : jamais le même prix que Vinted → au moins +10 € par rapport au prix Vinted, ou plus selon les prix vendus comparables sur Vestiaire.**
 ### Déposés le 07/12
+- (soir) 225 Veste Aigle saharienne XL 34 € (net 19) — 74743711
 - 204 Hoodie Le Coq Sportif L 30 € — 74737522 · 192 T-shirt ML Levi's réversible XS 30 € — 74737663 · 186 Jogging Le Coq Sportif S 30 € — 74737749
 ### Déposés le 05/12
 - 109 Polo Adidas vintage vert M 30 € — 74639635 · 208 Coupe-vent Fila M 34 € — 74639805 · (204 Le Coq Sportif 30 € : brouillon 96424536 à finir ; 205 Lancel : brouillon 96424337, dimensions manquantes)
@@ -280,7 +288,7 @@ Règle Guillaume : se caler sur les prix Vestiaire en comparant ce qui est compa
 Excel à jour pour ces 6 dépôts (24/11). **203 VENDU sur Vinted le 23/11 → retirer de Vestiaire (74171192).**
 Rappel : dès qu'un article se vend sur une plateforme, retirer l'annonce de l'autre (tous sont aussi sur Vinted).
 
-### Marques non acceptées par Vestiaire : Magenta, Wear A Loud, Gotcha, Cleptomanicx (testées 29/11), Mousqueton, Calamar (01/12), Russell Athletic (02/12), Wrüng, Com8, Kaotiko, Gaastra, Quiksilver, Petrol Industries (03/12), La Maison du Jersey, Royal Wear, John Baner, Kulte, Poetic Collective, Aidek Mabrouk, Rêver Paris (05/12), Benetton, Ecko (07/12). Anciens écartés (avant la règle auto du 28/11) : Stüssy x Nike 140, Kulte, Lancel 205, Diesel 022 → désormais à déposer automatiquement.
+### Marques non acceptées par Vestiaire : Magenta, Wear A Loud, Gotcha, Cleptomanicx (testées 29/11), Mousqueton, Calamar (01/12), Russell Athletic (02/12), Wrüng, Com8, Kaotiko, Gaastra, Quiksilver, Petrol Industries (03/12), La Maison du Jersey, Royal Wear, John Baner, Kulte, Poetic Collective, Aidek Mabrouk, Rêver Paris (05/12), Benetton, Ecko (07/12), Homage, Suzuki (07/12 soir). Anciens écartés (avant la règle auto du 28/11) : Stüssy x Nike 140, Kulte, Lancel 205, Diesel 022 → désormais à déposer automatiquement.
 
 ## Astuces techniques
 - **Colis : Vinted repasse en « Grand » APRÈS la saisie du prix** (vu 25/11 sur le Diesel) → recliquer Moyen/Petit après le prix et revérifier juste avant « Ajouter ».
