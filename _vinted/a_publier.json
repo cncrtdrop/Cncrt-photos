@@ -498,7 +498,7 @@
   "categorie": "Hommes > Vêtements > Manteaux et vestes > Manteaux > Cabans",
   "matiere": "Laine",
   "prix": 29.24,
-  "achat": 0.5,
+  "achat": 1,
   "colis": "Moyen",
   "mesures": {
    "largeur_aisselles_cm": 64,
@@ -506,6 +506,29 @@
   },
   "republication": false,
   "publier_le": "2026-12-07 20h52",
-  "notes": "Nouvel article 07/12. Étiquette XL. Composition partiellement cachée (70 % … / 30 % poly…), pays de fabrication non visible → rien dans le titre. Mesures env. 64 cm aisselles, 85 cm longueur (cases Vinted uniquement). Photos dans l'ordre exact de Guillaume. Candidat Vestiaire (tester Cotélac). Pas de ligne Excel : créer la réf 224 à la publication."
+  "notes": "Nouvel article 07/12. Étiquette XL. Composition partiellement cachée (70 % … / 30 % poly…), pays de fabrication non visible → rien dans le titre. Mesures env. 64 cm aisselles, 85 cm longueur (cases Vinted uniquement). Photos dans l'ordre exact de Guillaume. Candidat Vestiaire (tester Cotélac). Pas de ligne Excel : créer la réf 224 à la publication. | Achat corrigé : 2 € pour 224+225 (Guillaume) → 1 € chacun."
+ },
+ {
+  "ref": "225",
+  "dossier_photos": "225",
+  "n": 10,
+  "titre": "Veste saharienne Aigle kaki coton Nano Cotton XL",
+  "description": "Veste Aigle en coton traité Nano Cotton anti-taches, avec poches zippées et taille resserrable. L'intérieur du col est usé, d'où le petit prix.",
+  "marque": "Aigle",
+  "taille": "XL",
+  "etat": "Bon état",
+  "couleur": "Kaki",
+  "couleur2": null,
+  "categorie": "Hommes > Vêtements > Manteaux et vestes > Vestes > Vestes militaires et utilitaires",
+  "prix": 6.24,
+  "achat": 1,
+  "colis": "Moyen",
+  "mesures": {
+   "largeur_aisselles_cm": 59,
+   "longueur_cm": 82
+  },
+  "republication": false,
+  "publier_le": "2026-12-07 20h19",
+  "notes": "Nouvel article 07/12. Guillaume veut s'en débarrasser VITE (col intérieur abîmé, signalé dans la description) : 5,24 à 7,24 accepté → 6,24 ; accepter les offres jusqu'à 4 €. Photos dans l'ordre exact de Guillaume. Pays de fabrication non visible. Pas de ligne Excel : créer la réf 225 à la publication."
  }
 ]
