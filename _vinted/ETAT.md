@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 07/12/2026 au soir (tâche du soir, 20h45)
+# État CNCRT DROP — mis à jour le 08/12/2026 au soir (tâche du soir, 20h20)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -32,6 +32,15 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Publiées le 08/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261208soir ; dossiers HP écrits)
+- Suppression croisée : aucune nouvelle vente (Vinted : dernière = 221 du 07/12, déjà « expédiée » ; aucune annonce fermée inconnue ; Vestiaire : 26 en vente, 2 vendus, inchangé).
+- 226 Hoodie Naketano perruches L 12,24 — 19h46 — items/11141541236 (Vinted a proposé seul Femmes > Sweats & sweats à capuche + marque Naketano ; Gris + Vert ; 49×66 ; Vinted reco 4-8 €, vendus Naketano 5-6 € → prix de Guillaume gardé, offres OK jusqu'à 9 €). Vestiaire : **Naketano REFUSÉE** (absente du champ Marque).
+- 227 Hoodie Billabong palmier S 12,24 — 20h09 — items/11141881720 (Hommes > Pulls et pulls à capuche ; Vinted mettait la couleur Gris → corrigée en Marine ; 56×70). **Vestiaire 30 € (net 15) id 74789625** (reco 29, vendus Billabong 8-46 €).
+- **224 Caban Cotélac (publié à la main le 07/12) déposé sur Vestiaire : 59 € (net 44) id 74787940** (Cotélac acceptée ; vendus Cotélac laine 88 €).
+- NB : sur Vinted, 219 Mousqueton est à 15,24 (Excel 19,24) et 183 à 3,24 → changements de Guillaume à reporter à la passe de midi.
+- a_publier.json : plus rien de dû avant 007 Rêver Paris (10/12 19h47). Rien d'automne-hiver d'autre en attente → nouvelles photos nécessaires.
+- NB formulaire Vinted : clic JS sur une option de la liste État = mauvaise sélection (« Neuf avec étiquette ») → toujours vrai clic sur le bouton radio de l'option, puis vérifier le texte du champ.
 
 ## Publiées le 07/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261207soir2 ; dossiers HP écrits)
 - Suppression croisée (avant publications) : aucune nouvelle vente depuis midi (Vinted : dernière = 027 du 03/12 ; Vestiaire : 26 en vente, 2 vendus, inchangé).
@@ -248,6 +257,8 @@ Après publication : `python3 mark_online.py src dst ref url [repub]` si la lign
 ## Vestiaire Collective
 Connecté dans le **Chrome du HP via l'extension Claude in Chrome** (connexion Google). Le navigateur intégré de l'app Claude NE MARCHE PAS pour Vestiaire. Les captures d'écran Chrome peuvent planter (HP capot fermé) : tout faire en JS/find. Procédure + fonctions : `_vinted/vestiaire_helpers.js`. Mode femme : catégories différentes (21 Vestes, 611 Blousons, 20 Manteaux > Doudoune, 56 Pulls & Gilets) et norme de taille par défaut FR → choisir « International » (valeur 5). Recherche prix : API POST https://search.vestiairecollective.com/v1/product/search (filtre `sold:["1"]` = vendus), à lancer depuis une page de recherche Vestiaire.
 Règle (27/11) : tout nouvel article ≥ ~35 € est étudié pour Vestiaire au moment de sa préparation (prix vendus comparables, rentable après 15 € de frais) et proposé à Guillaume. **Prix Vestiaire (règle Guillaume 27/11) : jamais le même prix que Vinted → au moins +10 € par rapport au prix Vinted, ou plus selon les prix vendus comparables sur Vestiaire.**
+### Déposés le 08/12
+- 224 Caban Cotélac XL 59 € (net 44) — 74787940 · 227 Hoodie Billabong S 30 € (net 15) — 74789625
 ### Déposés le 07/12
 - (soir) 225 Veste Aigle saharienne XL 34 € (net 19) — 74743711
 - 204 Hoodie Le Coq Sportif L 30 € — 74737522 · 192 T-shirt ML Levi's réversible XS 30 € — 74737663 · 186 Jogging Le Coq Sportif S 30 € — 74737749
@@ -288,7 +299,7 @@ Règle Guillaume : se caler sur les prix Vestiaire en comparant ce qui est compa
 Excel à jour pour ces 6 dépôts (24/11). **203 VENDU sur Vinted le 23/11 → retirer de Vestiaire (74171192).**
 Rappel : dès qu'un article se vend sur une plateforme, retirer l'annonce de l'autre (tous sont aussi sur Vinted).
 
-### Marques non acceptées par Vestiaire : Magenta, Wear A Loud, Gotcha, Cleptomanicx (testées 29/11), Mousqueton, Calamar (01/12), Russell Athletic (02/12), Wrüng, Com8, Kaotiko, Gaastra, Quiksilver, Petrol Industries (03/12), La Maison du Jersey, Royal Wear, John Baner, Kulte, Poetic Collective, Aidek Mabrouk, Rêver Paris (05/12), Benetton, Ecko (07/12), Homage, Suzuki (07/12 soir). Anciens écartés (avant la règle auto du 28/11) : Stüssy x Nike 140, Kulte, Lancel 205, Diesel 022 → désormais à déposer automatiquement.
+### Marques non acceptées par Vestiaire : Magenta, Wear A Loud, Gotcha, Cleptomanicx (testées 29/11), Mousqueton, Calamar (01/12), Russell Athletic (02/12), Wrüng, Com8, Kaotiko, Gaastra, Quiksilver, Petrol Industries (03/12), La Maison du Jersey, Royal Wear, John Baner, Kulte, Poetic Collective, Aidek Mabrouk, Rêver Paris (05/12), Benetton, Ecko (07/12), Homage, Suzuki (07/12 soir), Naketano (08/12). Anciens écartés (avant la règle auto du 28/11) : Stüssy x Nike 140, Kulte, Lancel 205, Diesel 022 → désormais à déposer automatiquement.
 
 ## Astuces techniques
 - **Colis : Vinted repasse en « Grand » APRÈS la saisie du prix** (vu 25/11 sur le Diesel) → recliquer Moyen/Petit après le prix et revérifier juste avant « Ajouter ».
