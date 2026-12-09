@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 08/12/2026 au soir (tâche du soir, 20h20)
+# État CNCRT DROP — mis à jour le 09/12/2026 (passe quotidienne, 12h38)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -32,6 +32,14 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Passe quotidienne 09/12 (4 actions Vinted ; veille 7 ; Excel + Journal à jour : Inventaire_v20261209 ; dossiers HP écrits)
+- Ventes : **147 T-shirt Russell Athletic L vendu 3,20 € (offre, 08/12 21h11, bordereau envoyé → COLIS À ENVOYER)**. Pas sur Vestiaire (marque refusée) → aucune suppression croisée. Dossier copié dans Vendus\147_… (l'ancien En ligne\147_… reste à mettre à la corbeille). Vestiaire : 27 en vente, 2 vendus, inchangé.
+- Prix changés par Guillaume (respectés, Excel à jour) : **183 4,24 → 3,24 · 219 19,24 → 15,24 · 222 Suzuki 16,24 → 12,24 · 223 Homage 16,24 → 12,24 · 227 Billabong 12,24 → 7,24**.
+- Baisses : aucune (règle « une seule fois, ≥5 fav » : rien d'éligible ; 005 = 5 fav mais prix Guillaume du 07/12 ; 169 prix Guillaume ; 118/150 au plancher).
+- Suppressions (vrai clic + 404 vérifié) : **195 Desigual** (<30 vues, 24 j) · **049 Gaastra** (baisse unique 22/11 + 7 j) · **145 Cardigan Adidas** (baisse 21/11 + 7 j ; reste sur Vestiaire 74171077) · **097 Poetic Collective** (baisse 29/11 + 7 j). Photos 049r 097r 145r 195r (2e en 1re), dossiers HP copiés dans En stock\ (anciens En ligne\049_… 097_… 145_… 195_… à mettre à la corbeille), Excel « À republier ». a_publier.json : **049 le 12/12 19h34 · 145 le 12/12 20h17 · 097 le 13/12 19h52 · 195 le 13/12 20h26** (titres retravaillés).
+- Prochains candidats suppression (circuit « baisse unique + 7 j ») : 083 (prix Guillaume 15,24), 140, 199 (prix Guillaume), 096 (baisse 01/12), 191 et 202 (dès 10/12), 075 022 198 (dès 14/12). <30 vues >21 j : 040 et 143 (18/11) dès la prochaine passe.
+- Vestiaire (1 dépôt, seul candidat restant) : **130bis T-shirt Nike bordeaux M 30 € (net 15) id 74813715** (reco 22, vendus 19-26 → plancher 30). NB : 204 (74737522), 186 (74737749) et 225 (74743711) n'apparaissent pas sur le profil (27 en vente) → en modération ou refusés, à vérifier. Plus aucun candidat Vestiaire hors 205 Lancel (dimensions manquantes).
 
 ## Publiées le 08/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261208soir ; dossiers HP écrits)
 - Suppression croisée : aucune nouvelle vente (Vinted : dernière = 221 du 07/12, déjà « expédiée » ; aucune annonce fermée inconnue ; Vestiaire : 26 en vente, 2 vendus, inchangé).
@@ -252,11 +260,13 @@ Excel à jour : Inventaire_v20261125 (vues/favoris rafraîchis).
 Après publication : `python3 mark_online.py src dst ref url [repub]` si la ligne existe dans l'Excel ; sinon créer la ligne (copier le style de la dernière ligne, formules Marge et Jours en ligne) + ligne Journal.
 
 ## Colis
-**À envoyer : 221 Pull de Noël (vendu 07/12 20h40, 9,24 €).** (04/12 : 144, 218, 220, 027 tous « colis envoyé ».)
+**À envoyer : 147 T-shirt Russell Athletic (vendu 08/12 21h11, 3,20 €).** (221 Pull de Noël : expédié.) (04/12 : 144, 218, 220, 027 tous « colis envoyé ».)
 
 ## Vestiaire Collective
 Connecté dans le **Chrome du HP via l'extension Claude in Chrome** (connexion Google). Le navigateur intégré de l'app Claude NE MARCHE PAS pour Vestiaire. Les captures d'écran Chrome peuvent planter (HP capot fermé) : tout faire en JS/find. Procédure + fonctions : `_vinted/vestiaire_helpers.js`. Mode femme : catégories différentes (21 Vestes, 611 Blousons, 20 Manteaux > Doudoune, 56 Pulls & Gilets) et norme de taille par défaut FR → choisir « International » (valeur 5). Recherche prix : API POST https://search.vestiairecollective.com/v1/product/search (filtre `sold:["1"]` = vendus), à lancer depuis une page de recherche Vestiaire.
 Règle (27/11) : tout nouvel article ≥ ~35 € est étudié pour Vestiaire au moment de sa préparation (prix vendus comparables, rentable après 15 € de frais) et proposé à Guillaume. **Prix Vestiaire (règle Guillaume 27/11) : jamais le même prix que Vinted → au moins +10 € par rapport au prix Vinted, ou plus selon les prix vendus comparables sur Vestiaire.**
+### Déposé le 09/12
+- 130bis T-shirt Nike bordeaux M 30 € (net 15) — 74813715
 ### Déposés le 08/12
 - 224 Caban Cotélac XL 59 € (net 44) — 74787940 · 227 Hoodie Billabong S 30 € (net 15) — 74789625
 ### Déposés le 07/12
