@@ -33,6 +33,10 @@
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
 
+## Soir du 09/12 (tâche du soir : AUCUNE publication — rien de dû dans a_publier.json avant 007 le 10/12 19h47 ; réserve été 020/031/032 supprimée le 07/12 → pas avant le 10/12 ; Excel inchangé)
+- Suppression croisée : aucune nouvelle vente (Vinted : dernière = 147 du 08/12, aucune annonce fermée inconnue, 59 actives ; Vestiaire : 28 en vente — 130bis visible —, 2 vendus, inchangé).
+- 10/12 : 007 Rêver Paris 19h47 ; seul article automne-hiver dû → pas de bouche-trou réserve été ce soir-là. Toujours besoin de nouvelles photos d'automne-hiver.
+
 ## Passe quotidienne 09/12 (4 actions Vinted ; veille 7 ; Excel + Journal à jour : Inventaire_v20261209 ; dossiers HP écrits)
 - Ventes : **147 T-shirt Russell Athletic L vendu 3,20 € (offre, 08/12 21h11, bordereau envoyé → COLIS À ENVOYER)**. Pas sur Vestiaire (marque refusée) → aucune suppression croisée. Dossier copié dans Vendus\147_… (l'ancien En ligne\147_… reste à mettre à la corbeille). Vestiaire : 27 en vente, 2 vendus, inchangé.
 - Prix changés par Guillaume (respectés, Excel à jour) : **183 4,24 → 3,24 · 219 19,24 → 15,24 · 222 Suzuki 16,24 → 12,24 · 223 Homage 16,24 → 12,24 · 227 Billabong 12,24 → 7,24**.
