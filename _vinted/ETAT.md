@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 09/12/2026 (passe quotidienne, 12h38)
+# État CNCRT DROP — mis à jour le 10/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -32,6 +32,11 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Publiées le 10/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261210soir ; dossiers HP écrits)
+- Suppression croisée : nouvelle vente Vinted **226 Hoodie Naketano L 12,24 €** (09/12 20h48, déjà expédiée). Pas sur Vestiaire (Naketano refusée) → aucune suppression. Excel Vendu (I 12,24, N 09/12), dossier copié dans Vendus\226_… (l'ancien En ligne\226_… reste à mettre à la corbeille). Vestiaire : 28 en vente, 2 vendus, inchangé.
+- 007 Sweat Rêver Paris Made in Italy bordeaux S 8,24 — 19h47 — items/11166371567 (Hommes > Sweats et pulls > Sweats ; marque Rever Paris dans la liste ; Bordeaux + Noir ; Coton ; Vinted présélectionnait Petit → Moyen). Vestiaire : Rêver Paris refusée → pas de dépôt. Dossier HP En ligne\007_Sweat-col-rond-Rever-Paris-Made-in-Italy-bord\ (l'ancien En stock\007_… reste à mettre à la corbeille).
+- Prochains soirs : 12/12 049 19h34 · 145 20h17 ; 13/12 097 19h52 · 195 20h26. Rien d'autre d'automne-hiver en attente → nouvelles photos nécessaires.
 
 ## Soir du 09/12 (tâche du soir : AUCUNE publication — rien de dû dans a_publier.json avant 007 le 10/12 19h47 ; réserve été 020/031/032 supprimée le 07/12 → pas avant le 10/12 ; Excel inchangé)
 - Suppression croisée : aucune nouvelle vente (Vinted : dernière = 147 du 08/12, aucune annonce fermée inconnue, 59 actives ; Vestiaire : 28 en vente — 130bis visible —, 2 vendus, inchangé).
