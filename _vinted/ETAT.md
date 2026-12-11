@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 10/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 11/12/2026 (passe quotidienne)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -33,10 +33,18 @@
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
 
+## Passe quotidienne 11/12 (3 actions Vinted ; veille 4 ; Excel + Journal à jour : Inventaire_v20261211 ; dossiers HP écrits)
+- Ventes : aucune nouvelle (Vinted : dernière = 226 du 09/12 ; 147 Russell Athletic désormais EXPÉDIÉE ; aucune annonce fermée inconnue, 59 actives avant suppressions). Vestiaire : 28 en vente, 2 vendus, inchangé. Aucune suppression croisée.
+- Prix changés par Guillaume : aucun (Vinted = Excel partout).
+- Baisses : aucune éligible (≥5 fav >10 j jamais baissés : 219 pile 10 j + prix Guillaume ; 169 Palace prix Guillaume 24/11 ; 005 183 083 prix Guillaume ; 118 150 au plancher ; 140 jamais).
+- Suppressions (vrai clic + 404 vérifié) : **040 Jean Royal Wear** (<30 vues, 23 j) · **143 Hoodie Hélas** (<30 vues, 23 j ; reste sur Vestiaire 74556405) · **096 Hoodie Kaotiko Bcn** (baisse unique 01/12 + 7 j). Photos 040r 143r 096r (2e en 1re), dossiers HP copiés dans En stock\ (anciens En ligne\040_… 143_… 096_… à mettre à la corbeille), Excel « À republier ». a_publier.json : **040 le 14/12 19h41 · 143 le 14/12 20h23 · 096 le 15/12 19h38** (titres retravaillés).
+- Prochains candidats suppression (baisse unique + 7 j) : 191 et 202 (baisse 03/12, éligibles maintenant), 199 et 083 (prix Guillaume), 140 ; 075 022 198 dès 14/12. Penser au quota (max 4/jour, nombre ≠ veille).
+- Vestiaire : aucun dépôt (aucun candidat : marques restantes refusées ; 204/186/225 toujours absents du profil ; 205 Lancel dimensions manquantes ; 228 Hauts Dixie marque perso).
+
 ## Publiées le 10/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261210soir ; dossiers HP écrits)
 - Suppression croisée : nouvelle vente Vinted **226 Hoodie Naketano L 12,24 €** (09/12 20h48, déjà expédiée). Pas sur Vestiaire (Naketano refusée) → aucune suppression. Excel Vendu (I 12,24, N 09/12), dossier copié dans Vendus\226_… (l'ancien En ligne\226_… reste à mettre à la corbeille). Vestiaire : 28 en vente, 2 vendus, inchangé.
 - 007 Sweat Rêver Paris Made in Italy bordeaux S 8,24 — 19h47 — items/11166371567 (Hommes > Sweats et pulls > Sweats ; marque Rever Paris dans la liste ; Bordeaux + Noir ; Coton ; Vinted présélectionnait Petit → Moyen). Vestiaire : Rêver Paris refusée → pas de dépôt. Dossier HP En ligne\007_Sweat-col-rond-Rever-Paris-Made-in-Italy-bord\ (l'ancien En stock\007_… reste à mettre à la corbeille).
-- Prochains soirs : 12/12 049 19h34 · 145 20h17 ; 13/12 097 19h52 · 195 20h26. Rien d'autre d'automne-hiver en attente → nouvelles photos nécessaires.
+- Prochains soirs : 12/12 049 19h34 · 145 20h17 ; 13/12 097 19h52 · 195 20h26 ; 14/12 040 19h41 · 143 20h23 ; 15/12 096 19h38. Rien d'autre d'automne-hiver en attente → nouvelles photos nécessaires.
 
 ## Soir du 09/12 (tâche du soir : AUCUNE publication — rien de dû dans a_publier.json avant 007 le 10/12 19h47 ; réserve été 020/031/032 supprimée le 07/12 → pas avant le 10/12 ; Excel inchangé)
 - Suppression croisée : aucune nouvelle vente (Vinted : dernière = 147 du 08/12, aucune annonce fermée inconnue, 59 actives ; Vestiaire : 28 en vente — 130bis visible —, 2 vendus, inchangé).
@@ -269,7 +277,7 @@ Excel à jour : Inventaire_v20261125 (vues/favoris rafraîchis).
 Après publication : `python3 mark_online.py src dst ref url [repub]` si la ligne existe dans l'Excel ; sinon créer la ligne (copier le style de la dernière ligne, formules Marge et Jours en ligne) + ligne Journal.
 
 ## Colis
-**À envoyer : 147 T-shirt Russell Athletic (vendu 08/12 21h11, 3,20 €).** (221 Pull de Noël : expédié.) (04/12 : 144, 218, 220, 027 tous « colis envoyé ».)
+Aucun colis à envoyer (147 Russell Athletic expédié, constaté 11/12 ; 221 Pull de Noël expédié). (04/12 : 144, 218, 220, 027 tous « colis envoyé ».)
 
 ## Vestiaire Collective
 Connecté dans le **Chrome du HP via l'extension Claude in Chrome** (connexion Google). Le navigateur intégré de l'app Claude NE MARCHE PAS pour Vestiaire. Les captures d'écran Chrome peuvent planter (HP capot fermé) : tout faire en JS/find. Procédure + fonctions : `_vinted/vestiaire_helpers.js`. Mode femme : catégories différentes (21 Vestes, 611 Blousons, 20 Manteaux > Doudoune, 56 Pulls & Gilets) et norme de taille par défaut FR → choisir « International » (valeur 5). Recherche prix : API POST https://search.vestiairecollective.com/v1/product/search (filtre `sold:["1"]` = vendus), à lancer depuis une page de recherche Vestiaire.
