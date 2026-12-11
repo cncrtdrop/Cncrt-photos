@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 11/12/2026 (passe quotidienne)
+# État CNCRT DROP — mis à jour le 11/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -32,6 +32,16 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Publiées le 11/12 (tâche du soir, bouche-trou réserve été : aucun article automne-hiver dû ; Excel + Journal à jour : Inventaire_v20261211soir ; dossiers HP écrits)
+- Suppression croisée : aucune nouvelle vente (Vinted : dernière = 226 du 09/12 ; Vestiaire : 28 en vente, 2 vendus, inchangé).
+- 020 T-shirt Nike noir grand logo Futura blanc XL 5,24 — 19h37 — items/11177763354 (Hommes > Hauts et t-shirts > T-shirts ; Noir + Blanc ; Coton ; Petit)
+- 031 T-shirt Kulte Made in Portugal bleu marine « Ça caille » M 12,24 — 19h53 — items/11177958231
+- 032 T-shirt Kulte Shelter « Home Sweet Home » vert sapin M 12,24 — 20h14 — items/11178194952
+- Dossiers HP écrits dans En ligne\020_… 031_… 032_… (les anciens En stock\020_… 031_… 032_… restent à mettre à la corbeille). Réserve été désormais vide.
+- Vestiaire : **020 déposé 30 € (net 15 ; reco 20, vendus 19-23 → plancher 30), brouillon 96759373 — product_id non relevé** (page de confirmation non affichée : onglet Chrome du HP figé en arrière-plan ; astuce : après chaque « Continuer », recharger l'URL avec le nouveau #/hash pour que la page s'affiche). À vérifier sur le profil à la prochaine passe et noter l'id (colonne U). Kulte refusée.
+- Accès au dossier CNCRT_DROP redemandé (device_request_folder_access) : accordé.
+- Prochains soirs : 12/12 049 19h34 · 145 20h17 ; 13/12 097 19h52 · 195 20h26 ; 14/12 040 19h41 · 143 20h23 ; 15/12 096 19h38. Plus rien en réserve → nouvelles photos nécessaires.
 
 ## Passe quotidienne 11/12 (3 actions Vinted ; veille 4 ; Excel + Journal à jour : Inventaire_v20261211 ; dossiers HP écrits)
 - Ventes : aucune nouvelle (Vinted : dernière = 226 du 09/12 ; 147 Russell Athletic désormais EXPÉDIÉE ; aucune annonce fermée inconnue, 59 actives avant suppressions). Vestiaire : 28 en vente, 2 vendus, inchangé. Aucune suppression croisée.
@@ -282,6 +292,8 @@ Aucun colis à envoyer (147 Russell Athletic expédié, constaté 11/12 ; 221 Pu
 ## Vestiaire Collective
 Connecté dans le **Chrome du HP via l'extension Claude in Chrome** (connexion Google). Le navigateur intégré de l'app Claude NE MARCHE PAS pour Vestiaire. Les captures d'écran Chrome peuvent planter (HP capot fermé) : tout faire en JS/find. Procédure + fonctions : `_vinted/vestiaire_helpers.js`. Mode femme : catégories différentes (21 Vestes, 611 Blousons, 20 Manteaux > Doudoune, 56 Pulls & Gilets) et norme de taille par défaut FR → choisir « International » (valeur 5). Recherche prix : API POST https://search.vestiairecollective.com/v1/product/search (filtre `sold:["1"]` = vendus), à lancer depuis une page de recherche Vestiaire.
 Règle (27/11) : tout nouvel article ≥ ~35 € est étudié pour Vestiaire au moment de sa préparation (prix vendus comparables, rentable après 15 € de frais) et proposé à Guillaume. **Prix Vestiaire (règle Guillaume 27/11) : jamais le même prix que Vinted → au moins +10 € par rapport au prix Vinted, ou plus selon les prix vendus comparables sur Vestiaire.**
+### Déposé le 11/12 (soir)
+- 020 T-shirt Nike noir XL 30 € (net 15) — brouillon 96759373, product_id à relever
 ### Déposé le 09/12
 - 130bis T-shirt Nike bordeaux M 30 € (net 15) — 74813715
 ### Déposés le 08/12
