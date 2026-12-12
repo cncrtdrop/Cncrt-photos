@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 11/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 12/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -32,6 +32,14 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Publiées le 12/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261212soir ; dossiers HP écrits)
+- Suppression croisée : nouvelle vente Vinted **007 Sweat Rêver Paris S 8,24 €** (12/12 02h07, paiement validé → **COLIS À ENVOYER**). Pas sur Vestiaire (Rêver Paris refusée) → aucune suppression. Excel Vendu (I 8,24, N 12/12), dossier copié dans Vendus\007_… (l'ancien En ligne\007_… reste à mettre à la corbeille). Vestiaire : 28 en vente, 2 vendus, inchangé ; 020 (brouillon 96759373) toujours absent du profil → product_id à relever plus tard.
+- 049 Veste technique Gaastra bleue imperméable M 17,24 — 19h34 — items/11190018876 (Hommes > Vestes de ski et snowboard ; Vinted proposait Marine → Bleu ; colis Moyen)
+- 145 Cardigan Adidas vintage 80s Made in West Germany bleu et vert M 17,24 — 20h17 — items/11190554395 (Hommes > Cardigans ; Vinted proposait Turquoise → Vert ; Vinted présélectionnait Petit → Moyen). Reste sur Vestiaire 74171077.
+- Vestiaire : aucun dépôt (Gaastra refusée ; 145 déjà en vente).
+- Dossiers HP écrits dans En ligne\049_Veste-technique-Gaastra-bleue-impermeable-M\ et En ligne\145_Cardigan-Adidas-vintage-80s-Made-in-West-Germa\ (les anciens En stock\049_… 145_… restent à mettre à la corbeille).
+- Prochains soirs : 13/12 097 19h52 · 195 20h26 ; 14/12 040 19h41 · 143 20h23 ; 15/12 096 19h38. Plus rien en réserve → nouvelles photos nécessaires.
 
 ## Publiées le 11/12 (tâche du soir, bouche-trou réserve été : aucun article automne-hiver dû ; Excel + Journal à jour : Inventaire_v20261211soir ; dossiers HP écrits)
 - Suppression croisée : aucune nouvelle vente (Vinted : dernière = 226 du 09/12 ; Vestiaire : 28 en vente, 2 vendus, inchangé).
@@ -287,7 +295,7 @@ Excel à jour : Inventaire_v20261125 (vues/favoris rafraîchis).
 Après publication : `python3 mark_online.py src dst ref url [repub]` si la ligne existe dans l'Excel ; sinon créer la ligne (copier le style de la dernière ligne, formules Marge et Jours en ligne) + ligne Journal.
 
 ## Colis
-Aucun colis à envoyer (147 Russell Athletic expédié, constaté 11/12 ; 221 Pull de Noël expédié). (04/12 : 144, 218, 220, 027 tous « colis envoyé ».)
+**007 Sweat Rêver Paris S (vendu 12/12 02h07, 8,24 €) : COLIS À ENVOYER.** Avant : (147 Russell Athletic expédié, constaté 11/12 ; 221 Pull de Noël expédié). (04/12 : 144, 218, 220, 027 tous « colis envoyé ».)
 
 ## Vestiaire Collective
 Connecté dans le **Chrome du HP via l'extension Claude in Chrome** (connexion Google). Le navigateur intégré de l'app Claude NE MARCHE PAS pour Vestiaire. Les captures d'écran Chrome peuvent planter (HP capot fermé) : tout faire en JS/find. Procédure + fonctions : `_vinted/vestiaire_helpers.js`. Mode femme : catégories différentes (21 Vestes, 611 Blousons, 20 Manteaux > Doudoune, 56 Pulls & Gilets) et norme de taille par défaut FR → choisir « International » (valeur 5). Recherche prix : API POST https://search.vestiairecollective.com/v1/product/search (filtre `sold:["1"]` = vendus), à lancer depuis une page de recherche Vestiaire.
