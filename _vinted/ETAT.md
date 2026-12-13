@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 13/12/2026 (passe quotidienne)
+# État CNCRT DROP — mis à jour le 13/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -32,6 +32,14 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Publiées le 13/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261213soir ; dossiers HP écrits)
+- Suppression croisée : aucune nouvelle vente (Vinted : dernière = 007 du 12/12 ; aucune annonce fermée inconnue ; Vestiaire : 28 en vente, 2 vendus, inchangé).
+- 097 Sweat à capuche Poetic Collective noir graphisme au dos S — 19h51 — items/11204360548 (Pulls et pulls à capuche ; Vinted proposait Pretty Green → corrigé ; Noir ; colis Moyen). Publiée à 10,24 → **prix changé par Guillaume à 15,24 le soir même** (respecter ; Excel H = 15,24).
+- 195 Sacoche bandoulière Desigual brodée multicolore — 20h24 — 6,24 — items/11204913169 (Femmes > Sacs à bandoulière ; couleur Multicolore proposée par Vinted et gardée ; colis Petit).
+- Vestiaire : aucun dépôt (Poetic Collective refusée ; Desigual = sac → dimensions inconnues).
+- Dossiers HP écrits dans En ligne\097_Sweat-a-capuche-Poetic-Collective-noir-graphism\ et En ligne\195_Sacoche-bandouliere-Desigual-brodee-multicolor\ (les anciens En stock\097_… 195_… restent à mettre à la corbeille).
+- Prochains soirs : 14/12 040 19h41 · 143 20h23 ; 15/12 096 19h38 ; 16/12 204 19h46 · 191 20h31 ; 17/12 202 19h37 · 199 20h22.
 
 ## Passe quotidienne 13/12 (4 actions Vinted ; veille 3 ; Excel + Journal à jour : Inventaire_v20261213 ; dossiers HP écrits)
 - Ventes : aucune nouvelle (Vinted : dernière = 007 du 12/12, paiement validé → colis toujours à envoyer ; aucune annonce fermée inconnue, 60 actives avant suppressions). Vestiaire : 28 en vente, 2 vendus, inchangé ; 020 (brouillon 96759373) toujours absent du profil. Aucune suppression croisée.
