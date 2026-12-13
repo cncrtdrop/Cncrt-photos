@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 12/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 13/12/2026 (passe quotidienne)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -32,6 +32,15 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Passe quotidienne 13/12 (4 actions Vinted ; veille 3 ; Excel + Journal à jour : Inventaire_v20261213 ; dossiers HP écrits)
+- Ventes : aucune nouvelle (Vinted : dernière = 007 du 12/12, paiement validé → colis toujours à envoyer ; aucune annonce fermée inconnue, 60 actives avant suppressions). Vestiaire : 28 en vente, 2 vendus, inchangé ; 020 (brouillon 96759373) toujours absent du profil. Aucune suppression croisée.
+- Prix changés par Guillaume : aucun (Vinted = Excel partout). Vues/favoris rafraîchis. NB : 145 Cardigan Adidas republié = 67 vues / 18 fav en 1 jour.
+- Baisses : aucune éligible (219 20 fav mais prix Guillaume ; 183 prix Guillaume sous plancher ; 169 005 083 prix Guillaume ; 150 118 au plancher ; 145 049 déjà baissés jadis ; 140 jamais).
+- Suppressions (vrai clic + 404 vérifié) : **204 Hoodie Le Coq Sportif** (<30 vues, 22 j ; Vestiaire 74737522 toujours absent du profil) · **191 Surchemise Gotcha** (baisse unique 03/12 + 10 j) · **202 Veste ski Quiksilver** (baisse unique 03/12 + 10 j) · **199 Parka Petrol Industries** (notre baisse 27/11 puis prix Guillaume ; 27 j). Photos 204r 202r 199r (2e en 1re) et 191r (01/02 inversées), dossiers HP écrits dans En stock\ (anciens En ligne\191_… 199_… 202_… 204_… à mettre à la corbeille), Excel « À republier ». a_publier.json : **204 le 16/12 19h46 · 191 le 16/12 20h31 · 202 le 17/12 19h37 · 199 le 17/12 20h22** (titres retravaillés ; 204 : « Made in Portugal » ajouté au titre).
+- Prochains candidats suppression : 075 022 198 (baisse 07/12 → dès 14/12) ; 205 Lancel, 207 béret, 208 Fila (<10 vues, 22/11 → >21 j dès 14/12) ; 192 Levi's, 130bis, 210 John Baner (<30 vues, 23-24/11 → dès 15-16/12) ; 083 140 (circuit, prix Guillaume / jamais baisser → prudence).
+- Vestiaire : aucun dépôt (aucun candidat : toutes les annonces Vinted de marque acceptée y sont déjà ; 205 Lancel dimensions manquantes).
+- Prochains soirs : 13/12 097 19h52 · 195 20h26 ; 14/12 040 19h41 · 143 20h23 ; 15/12 096 19h38 ; 16/12 204 19h46 · 191 20h31 ; 17/12 202 19h37 · 199 20h22.
 
 ## Publiées le 12/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261212soir ; dossiers HP écrits)
 - Suppression croisée : nouvelle vente Vinted **007 Sweat Rêver Paris S 8,24 €** (12/12 02h07, paiement validé → **COLIS À ENVOYER**). Pas sur Vestiaire (Rêver Paris refusée) → aucune suppression. Excel Vendu (I 8,24, N 12/12), dossier copié dans Vendus\007_… (l'ancien En ligne\007_… reste à mettre à la corbeille). Vestiaire : 28 en vente, 2 vendus, inchangé ; 020 (brouillon 96759373) toujours absent du profil → product_id à relever plus tard.
