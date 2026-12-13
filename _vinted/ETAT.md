@@ -44,8 +44,8 @@
 ## Publiées le 13/12 à la main (conversation « Vinted 13/12 », après la tâche du soir ; Excel + Journal à jour : Inventaire_v20261213soir2 ; dossiers HP écrits)
 - 229 Casquette plate vintage Tous Sports Tergal beige Made in France 5,24 (prix Guillaume) — 20h40 — items/11205127177 (Hommes > Chapeaux et casquettes > Casquettes ; Vinted mettait la marque « Tous » (bijoutier espagnol) → marque perso « Tous Sports » ; Made in France affirmé par Guillaume, pas d'étiquette). Achat 0,50.
 - 230 Veste de chasse Orvis vintage beige coudières cuir M 29,24 — 20h47 — items/11205159146 (Hommes > Costumes et blazers > Blazers ; étiquette 40 US ; Beige + Marron ; Coton ; Vinted présélectionnait Grand → Moyen ; Vinted reco 12-28 €). Achat 0,50. **Vestiaire : candidat à déposer à la prochaine passe (Orvis acceptée, vendus 40-80 €) → ≥ 39 €.**
-- Prix d'achat H001-H032 renseignés par Guillaume (H029 lot = 1 €) ; date de vente 056 corrigée (2025 → 2026). **Reste à demander : H033-H063** (Guillaume les donne au fil de l'eau).
-- Bilan au 13/12 midi : CA 2 713 € (194 ventes) ; bénéfice 1 393 € sur les 131 ventes à prix d'achat connu.
+- Prix d'achat H001-H032 renseignés par Guillaume (H029 lot = 1 €) ; date de vente 056 corrigée (2025 → 2026). H033-H063 renseignés aussi à 21h16 → plus aucune vente sans prix d'achat (H049 lot = 5 €).
+- Bilan au 13/12 : CA 2 713 € (194 ventes), achats des vendus 727 €, **bénéfice 1 986 €** (les 63 ventes H : 645 € de CA pour 52 € d'achat).
 
 ## Passe quotidienne 13/12 (4 actions Vinted ; veille 3 ; Excel + Journal à jour : Inventaire_v20261213 ; dossiers HP écrits)
 - Ventes : aucune nouvelle (Vinted : dernière = 007 du 12/12, paiement validé → colis toujours à envoyer ; aucune annonce fermée inconnue, 60 actives avant suppressions). Vestiaire : 28 en vente, 2 vendus, inchangé ; 020 (brouillon 96759373) toujours absent du profil. Aucune suppression croisée.
