@@ -3,6 +3,7 @@
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
 ## RÈGLES PERMANENTES (à respecter dans toute conversation et toute tâche)
+- **VENTES RATÉES (incident 14/12)** : les passes du 12 et 13/12 ont raté 219 (vendue 11/12), 145 (13/12) et 230 (14/12). À CHAQUE passe/tâche du soir : lire TOUTE la liste /my_orders onglet Ventes « Toutes » (get_page_text) et comparer CHAQUE titre à l'Excel (statut ≠ Vendu → vente nouvelle), en plus du contrôle is_closed de l'API wardrobe. Date de vente = horodatage de l'id de conversation (/inbox/<uuid v7> : 12 premiers hex = ms).
 - **NOUVEAUX ARTICLES = PROGRAMMATION DIRECTE (Guillaume 14/12)** : tout article que Guillaume envoie en photos est programmé SANS attendre de « go », le plus tôt possible (le soir même, sinon les soirs suivants : aujourd'hui, demain…), en priorité les pièces d'hiver/ski. Proposer l'annonce en un message, puis l'ajouter directement à a_publier.json. Demander seulement le prix d'achat (sans bloquer).
 - **FORMAT DU COLIS (Guillaume 14/12, REMPLACE la règle de la compétence « Moyen pour sweats/vestes »)** : **Petit** pour tout ce qui est léger et tient dans une enveloppe : T-shirts, polos, chemises, gilets, polaires, pulls, petits sweats, jeans, accessoires. **Moyen** UNIQUEMENT pour blousons, manteaux, grosses vestes, parkas, gros sweats à capuche imposante, combinaisons de ski. Jamais Grand ni Volumineux. Vinted présélectionne souvent Moyen/Grand → toujours vérifier.
 - **PHOTOS DROITES (Guillaume 07/12, incident gilet 222)** : les photos de l'iPhone prises à plat au sol ont souvent une mauvaise orientation EXIF → après exif_transpose, faire une planche de TOUTES les photos et regarder chacune : le vêtement doit être debout (col/capuche en haut). Tourner celles qui sont de travers AVANT de pousser. Jamais de vêtement couché sur Vinted.
@@ -44,7 +45,7 @@
 - Prochains soirs : 14/12 040 19h41 · **233 Killy 19h53 · 232 Tommy 20h08** · 143 20h23 · **231 Lafuma 20h37** · **234 K-Way Albertville 20h51** ; 15/12 096 19h38 ; 16/12 204 19h46 · 191 20h31 ; 17/12 202 19h37 · 199 20h22.
 
 ## Conversation 14/12 après-midi
-- Ventes ratées par les passes (trouvées à 16h35) : **230 Orvis 19,24 €** (14/12 13h33, paiement validé) · **145 Cardigan Adidas 17,24 €** (13/12 23h09, bordereau envoyé ; Vestiaire 74171077 déjà absent du profil → rien à retirer) · **219 Mousqueton 9,24 €** (11/12 18h48, bordereau envoyé). COLIS À ENVOYER : 230 145 219 (+ 007). Excel à mettre à jour (Vendu + dossiers Vendus\).
+- Ventes ratées par les passes (trouvées à 16h35) : **230 Orvis 19,24 €** (14/12 13h33, paiement validé) · **145 Cardigan Adidas 17,24 €** (13/12 23h09, bordereau envoyé ; Vestiaire 74171077 déjà absent du profil → rien à retirer) · **219 Mousqueton 9,24 €** (11/12 18h48, bordereau envoyé). COLIS À ENVOYER : 230 145 219 (+ 007). Excel mis à jour (Inventaire_v20261214) ; dossiers à déplacer dans Vendus\ à la prochaine passe.
 - Vestiaire : **232 Gilet Tommy Hilfiger 30 € (net 15) — 75036032** (6 photos gardées sur 8). **Killy REFUSÉE** (« n'acceptons plus »).
 - Nouveaux : 231 Lafuma, 232 Tommy, 233 Killy, 234 K-Way Albertville 92 (10 ans) programmés ce soir.
 
