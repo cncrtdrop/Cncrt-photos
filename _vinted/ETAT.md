@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 13/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 14/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -36,6 +36,18 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Publiées le 14/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261214soir ; dossiers HP écrits)
+- Suppression croisée : aucune nouvelle vente (Vinted : en cours = 230 Orvis, 145, 219 déjà connues ; aucune annonce fermée inconnue ; Vestiaire : 28 en vente, 2 vendus, inchangé ; 235 Columbia 75036825 pas encore visible sur le profil).
+- **Anomalie : 195 Sacoche Desigual (items/11204913169) et 229 Casquette Tous Sports (items/11205127177) sont en 404 sans aucune vente** → supprimées par Guillaume ou par Vinted ? Excel laissé « En ligne » + note ; à vérifier à la passe de midi (dossiers à passer en En stock\ si confirmé).
+- 040 Jean Royal Wear W30 14,24 — 19h41 — items/11216719233 (Hommes > Jeans coupe droite : « Jeans troués » n'existe qu'en Femmes ; Vinted proposait Japan Style → Royal Wear ; colis Petit)
+- 233 Veste de ski Killy Made in France M 24,24 — 19h53 — items/11216882906 (Vinted proposait Doudounes → Vestes de ski et snowboard ; Rouge + Marine ; Grand présélectionné → Moyen)
+- 232 Gilet zippé Tommy Hilfiger M 14,24 — 20h07 — items/11217076174 (Cardigans ; Marine → Bleu ; colis Petit ; Vinted rappelle les photos d'authenticité pour Tommy). Reste sur Vestiaire 75037724.
+- 239 Veste Ultras Marseille CU84 XXL 159,24 — 20h19 — items/11217238661 (Vestes coupe-vent, suggestion Vinted ; Vinted mettait adidas → marque perso « Ultras Marseille » ; Bleu + Blanc ; Coton ; Grand → Moyen)
+- 143 Sweat à capuche Hélas S 19,24 — 20h31 — items/11217404460 (Pulls et pulls à capuche ; Ivory Ella → Hélas ; Noir + Rouge ; Grand → Moyen). Reste sur Vestiaire 74556405.
+- **NON PUBLIÉES : 231 Lafuma (formulaire complet) — le clic « Ajouter » a été refusé par le contrôle de sécurité de la session (mode auto) à 20h43** → 231 reportée au 15/12 20h49 et 234 K-Way au 16/12 20h09 (a_publier.json). Pour 231 : catégorie Hommes > Vestes polaires proposée par Vinted, Gris + Bleu (Vinted proposait Vert foncé), Polyester, Petit.
+- Vestiaire : aucun dépôt (Royal Wear et Killy refusées, 232/143 déjà en ligne, 239 marque non référencée).
+- Prochains soirs : 15/12 096 19h38 · 236 19h57 · 235 20h14 · 238 20h36 · 231 20h49 ; 16/12 204 19h46 · 234 20h09 · 191 20h31 · 237 20h52 ; 17/12 202 19h37 · 199 20h22.
 
 ## Publiées le 13/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261213soir ; dossiers HP écrits)
 - Suppression croisée : aucune nouvelle vente (Vinted : dernière = 007 du 12/12 ; aucune annonce fermée inconnue ; Vestiaire : 28 en vente, 2 vendus, inchangé).

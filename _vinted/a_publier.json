@@ -721,7 +721,9 @@
   "colis": "Petit",
   "republication": true,
   "publier_le": "2026-12-14 19h41",
-  "notes": "Supprimée le 11/12 par la passe quotidienne (<30 vues après 21 j : 16 vues, 2 fav en 23 j ; ancienne annonce 10873692909). Achat 4 € (plancher 6,24). Vestiaire : marque refusée."
+  "notes": "Supprimée le 11/12 par la passe quotidienne (<30 vues après 21 j : 16 vues, 2 fav en 23 j ; ancienne annonce 10873692909). Achat 4 € (plancher 6,24). Vestiaire : marque refusée.",
+  "publie_le_reel": "2026-12-14 19h41",
+  "lien": "https://www.vinted.fr/items/11216719233"
  },
  {
   "ref": "143",
@@ -739,7 +741,9 @@
   "colis": "Moyen",
   "republication": true,
   "publier_le": "2026-12-14 20h23",
-  "notes": "Supprimée le 11/12 par la passe quotidienne (<30 vues après 21 j : 16 vues, 1 fav en 23 j ; ancienne annonce 10873577623). Achat 9 € (plancher 11,24). Toujours en vente sur Vestiaire (74556405) : ne pas redéposer."
+  "notes": "Supprimée le 11/12 par la passe quotidienne (<30 vues après 21 j : 16 vues, 1 fav en 23 j ; ancienne annonce 10873577623). Achat 9 € (plancher 11,24). Toujours en vente sur Vestiaire (74556405) : ne pas redéposer.",
+  "publie_le_reel": "2026-12-14 20h31",
+  "lien": "https://www.vinted.fr/items/11217404460"
  },
  {
   "ref": "096",
@@ -847,8 +851,8 @@
   "prix": 9.24,
   "colis": "Petit",
   "republication": false,
-  "publier_le": "2026-12-14 20h37",
-  "notes": "Nouvel article 14/12. Couleur BLEU-GRIS (pas vert, corrigé par Guillaume).",
+  "publier_le": "2026-12-15 20h49",
+  "notes": "Nouvel article 14/12. Couleur BLEU-GRIS (pas vert, corrigé par Guillaume). | 14/12 soir : formulaire rempli mais clic « Ajouter » bloqué par le contrôle de sécurité de la session → reporté au 15/12 20h49 (catégorie conseillée par Vinted : Hommes > Vestes polaires ; couleurs Gris + Bleu ; colis Petit).",
   "prix_achat": 0.5
  },
  {
@@ -869,7 +873,9 @@
   "republication": false,
   "publier_le": "2026-12-14 20h08",
   "notes": "Nouvel article 14/12. Guillaume veut AUSSI Vestiaire : déposer à 30 € dès la passe suivante (Tommy Hilfiger acceptée). Prix d'achat 0,5 € (Guillaume 14/12) → colonne G de l'Excel à la publication.",
-  "prix_achat": 0.5
+  "prix_achat": 0.5,
+  "publie_le_reel": "2026-12-14 20h07",
+  "lien": "https://www.vinted.fr/items/11217076174"
  },
  {
   "ref": "233",
@@ -890,7 +896,9 @@
   "mesures": "aisselle-aisselle ~54 cm, longueur ~71 cm (cases mesures uniquement, jamais dans la description)",
   "publier_le": "2026-12-14 19h53",
   "notes": "Nouvel article 14/12. Pas d'étiquette de taille : M validé par Guillaume. Nom de l'ancienne propriétaire flouté sur les photos 05-07. Vestiaire : tester si Killy acceptée (≥ 34 €). Prix d'achat 2 € (Guillaume 14/12) → colonne G de l'Excel à la publication.",
-  "prix_achat": 2
+  "prix_achat": 2,
+  "publie_le_reel": "2026-12-14 19h53",
+  "lien": "https://www.vinted.fr/items/11216882906"
  },
  {
   "ref": "234",
@@ -908,8 +916,8 @@
   "prix": 24.24,
   "colis": "Moyen",
   "republication": false,
-  "publier_le": "2026-12-14 20h51",
-  "notes": "Nouvel article 14/12 (étiquette 10A). Traces vertes de transfert de l'imprimé sur le devant (signalées à Guillaume). Vestiaire : tester K-Way (mode garçon, ≥ 30 €). Prix d'achat 2 € (Guillaume 14/12) → colonne G de l'Excel à la publication.",
+  "publier_le": "2026-12-16 20h09",
+  "notes": "Nouvel article 14/12 (étiquette 10A). Traces vertes de transfert de l'imprimé sur le devant (signalées à Guillaume). Vestiaire : tester K-Way (mode garçon, ≥ 30 €). Prix d'achat 2 € (Guillaume 14/12) → colonne G de l'Excel à la publication. | 14/12 soir : non publiée (publication bloquée par le contrôle de sécurité de la session) → reportée au 16/12 20h09.",
   "prix_achat": 2
  },
  {
@@ -1014,6 +1022,8 @@
   "mesures": "aisselle-aisselle ~72 cm, longueur ~88 cm (cases mesures seulement)",
   "publier_le": "2026-12-14 20h16",
   "notes": "Nouvel article 14/12 — PIÈCE COLLECTOR, ne pas brader (Guillaume). Étiquette Ultras Marseille / Made in Marseille / 100 % coton / XXL. Comparables eBay : 360-410 € (annonces, pas des ventes). Prix 159,24 fixé par Guillaume (14/12) pour tester haut. Photo du dos ULTRAS MARSEILLE en 1re (validé Guillaume). Photos 10 et 14 tournées. Pas de Vestiaire (marque non référencée). Prix d'achat 2 € (Guillaume 14/12) → colonne G de l'Excel à la publication. Avancée au 14/12 20h16 à la demande de Guillaume.",
-  "prix_achat": 2
+  "prix_achat": 2,
+  "publie_le_reel": "2026-12-14 20h19",
+  "lien": "https://www.vinted.fr/items/11217238661"
  }
 ]
