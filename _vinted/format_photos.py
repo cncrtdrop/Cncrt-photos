@@ -13,12 +13,8 @@ def fmt(src, dst):
     else:
         W, H = 1200, 1600
     r_img, r_tgt = w / h, W / H
-    if abs(r_img - r_tgt) / r_tgt <= 0.15:      # proche du bon format : léger recadrage
-        out = ImageOps.fit(im, (W, H), Image.LANCZOS)
-    else:                                         # trop étroit/large : photo entière sur fond flouté
-        out = ImageOps.fit(im, (W // 4, H // 4)).filter(ImageFilter.GaussianBlur(12)).resize((W, H))
-        k = min(W / w, H / h); fg = im.resize((round(w * k), round(h * k)), Image.LANCZOS)
-        out.paste(fg, ((W - fg.width) // 2, (H - fg.height) // 2))
+    # TOUJOURS un recadrage net au centre (comme l'outil Recadrer de Vinted). JAMAIS de fond flouté (refusé par Guillaume 14/12).
+    out = ImageOps.fit(im, (W, H), Image.LANCZOS, centering=(0.5, 0.5))
     out.save(dst, 'JPEG', quality=87)
     return (w, h), out.size
 if __name__ == '__main__':
