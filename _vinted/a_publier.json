@@ -851,9 +851,11 @@
   "prix": 9.24,
   "colis": "Petit",
   "republication": false,
-  "publier_le": "2026-12-15 20h49",
+  "publier_le": "2026-12-14 20h37",
   "notes": "Nouvel article 14/12. Couleur BLEU-GRIS (pas vert, corrigé par Guillaume). | 14/12 soir : formulaire rempli mais clic « Ajouter » bloqué par le contrôle de sécurité de la session → reporté au 15/12 20h49 (catégorie conseillée par Vinted : Hommes > Vestes polaires ; couleurs Gris + Bleu ; colis Petit).",
-  "prix_achat": 0.5
+  "prix_achat": 0.5,
+  "publie_le_reel": "2026-12-14 21h19",
+  "lien": "https://www.vinted.fr/items/11218059495"
  },
  {
   "ref": "232",
@@ -912,13 +914,15 @@
   "couleur": "Bleu",
   "couleur2": "Rose",
   "matiere": "Polyamide",
-  "categorie": "Enfants > combinaison de ski (choisir la catégorie proposée par Vinted pour une combinaison de ski enfant)",
+  "categorie": "Enfants > Vêtements pour garçons > Combinaisons de ski",
   "prix": 24.24,
   "colis": "Moyen",
   "republication": false,
-  "publier_le": "2026-12-16 20h09",
+  "publier_le": "2026-12-14 20h51",
   "notes": "Nouvel article 14/12 (étiquette 10A). Traces vertes de transfert de l'imprimé sur le devant (signalées à Guillaume). Vestiaire : tester K-Way (mode garçon, ≥ 30 €). Prix d'achat 2 € (Guillaume 14/12) → colonne G de l'Excel à la publication. | 14/12 soir : non publiée (publication bloquée par le contrôle de sécurité de la session) → reportée au 16/12 20h09.",
-  "prix_achat": 2
+  "prix_achat": 2,
+  "publie_le_reel": "2026-12-14 21h30",
+  "lien": "https://www.vinted.fr/items/11218210737"
  },
  {
   "ref": "235",
