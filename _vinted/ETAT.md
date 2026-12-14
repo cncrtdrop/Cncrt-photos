@@ -3,6 +3,7 @@
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
 ## RÈGLES PERMANENTES (à respecter dans toute conversation et toute tâche)
+- **NOUVEAUX ARTICLES = PROGRAMMATION DIRECTE (Guillaume 14/12)** : tout article que Guillaume envoie en photos est programmé SANS attendre de « go », le plus tôt possible (le soir même, sinon les soirs suivants : aujourd'hui, demain…), en priorité les pièces d'hiver/ski. Proposer l'annonce en un message, puis l'ajouter directement à a_publier.json. Demander seulement le prix d'achat (sans bloquer).
 - **FORMAT DU COLIS (Guillaume 14/12, REMPLACE la règle de la compétence « Moyen pour sweats/vestes »)** : **Petit** pour tout ce qui est léger et tient dans une enveloppe : T-shirts, polos, chemises, gilets, polaires, pulls, petits sweats, jeans, accessoires. **Moyen** UNIQUEMENT pour blousons, manteaux, grosses vestes, parkas, gros sweats à capuche imposante, combinaisons de ski. Jamais Grand ni Volumineux. Vinted présélectionne souvent Moyen/Grand → toujours vérifier.
 - **PHOTOS DROITES (Guillaume 07/12, incident gilet 222)** : les photos de l'iPhone prises à plat au sol ont souvent une mauvaise orientation EXIF → après exif_transpose, faire une planche de TOUTES les photos et regarder chacune : le vêtement doit être debout (col/capuche en haut). Tourner celles qui sont de travers AVANT de pousser. Jamais de vêtement couché sur Vinted.
 - **TAILLE = ÉTIQUETTE (Guillaume 07/12)** : quand une étiquette de taille existe, mettre CETTE taille, même si les mesures semblent plus grandes. Une tache légère reste « Bon état » et n'est pas signalée.
@@ -40,7 +41,7 @@
 - 195 Sacoche bandoulière Desigual brodée multicolore — 20h24 — 6,24 — items/11204913169 (Femmes > Sacs à bandoulière ; couleur Multicolore proposée par Vinted et gardée ; colis Petit).
 - Vestiaire : aucun dépôt (Poetic Collective refusée ; Desigual = sac → dimensions inconnues).
 - Dossiers HP écrits dans En ligne\097_Sweat-a-capuche-Poetic-Collective-noir-graphism\ et En ligne\195_Sacoche-bandouliere-Desigual-brodee-multicolor\ (les anciens En stock\097_… 195_… restent à mettre à la corbeille).
-- Prochains soirs : 14/12 040 19h41 · 143 20h23 ; 15/12 096 19h38 ; 16/12 204 19h46 · 191 20h31 ; 17/12 202 19h37 · 199 20h22.
+- Prochains soirs : 14/12 040 19h41 · **233 Killy 19h53 · 232 Tommy 20h08** · 143 20h23 · **231 Lafuma 20h37** ; 15/12 096 19h38 ; 16/12 204 19h46 · 191 20h31 ; 17/12 202 19h37 · 199 20h22.
 
 ## Publiées le 13/12 à la main (conversation « Vinted 13/12 », après la tâche du soir ; Excel + Journal à jour : Inventaire_v20261213soir2 ; dossiers HP écrits)
 - 229 Casquette plate vintage Tous Sports Tergal beige Made in France 5,24 (prix Guillaume) — 20h40 — items/11205127177 (Hommes > Chapeaux et casquettes > Casquettes ; Vinted mettait la marque « Tous » (bijoutier espagnol) → marque perso « Tous Sports » ; Made in France affirmé par Guillaume, pas d'étiquette). Achat 0,50.

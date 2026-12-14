@@ -847,7 +847,46 @@
   "prix": 9.24,
   "colis": "Petit",
   "republication": false,
-  "publier_le": null,
-  "notes": "Nouvel article 14/12. EN ATTENTE du go de Guillaume (prévu ce soir ~20h02) et du prix d'achat. Couleur BLEU-GRIS (pas vert, corrigé par Guillaume)."
+  "publier_le": "2026-12-14 20h37",
+  "notes": "Nouvel article 14/12. Couleur BLEU-GRIS (pas vert, corrigé par Guillaume). Prix d'achat inconnu (à demander)."
+ },
+ {
+  "ref": "232",
+  "dossier_photos": "232",
+  "n": 8,
+  "titre": "Gilet zippé Tommy Hilfiger coton Pima et cachemire bleu chiné M",
+  "description": "Gilet zippé Tommy Hilfiger en coton Pima et cachemire, col montant et petit drapeau brodé.",
+  "marque": "Tommy Hilfiger",
+  "taille": "M",
+  "etat": "Bon état",
+  "couleur": "Bleu",
+  "couleur2": null,
+  "matiere": "Coton",
+  "categorie": "Hommes > Vêtements > Sweats et pulls > Cardigans",
+  "prix": 14.24,
+  "colis": "Petit",
+  "republication": false,
+  "publier_le": "2026-12-14 20h08",
+  "notes": "Nouvel article 14/12. Guillaume veut AUSSI Vestiaire : déposer à 30 € dès la passe suivante (Tommy Hilfiger acceptée). Prix d'achat inconnu."
+ },
+ {
+  "ref": "233",
+  "dossier_photos": "233",
+  "n": 9,
+  "titre": "Veste de ski Killy vintage Made in France bleu marine et rouge M",
+  "description": "Veste de ski vintage Killy, la marque de Jean-Claude Killy, fabriquée en France. Empiècement rouge façon western, boutons pression gravés et doublure matelassée.",
+  "marque": "Killy",
+  "taille": "M",
+  "etat": "Bon état",
+  "couleur": "Marine",
+  "couleur2": "Rouge",
+  "matiere": "Polyester",
+  "categorie": "Hommes > Vêtements > Manteaux et vestes > Vestes > Vestes de ski et snowboard",
+  "prix": 24.24,
+  "colis": "Moyen",
+  "republication": false,
+  "mesures": "aisselle-aisselle ~54 cm, longueur ~71 cm (cases mesures uniquement, jamais dans la description)",
+  "publier_le": "2026-12-14 19h53",
+  "notes": "Nouvel article 14/12. Pas d'étiquette de taille : M validé par Guillaume. Nom de l'ancienne propriétaire flouté sur les photos 05-07. Vestiaire : tester si Killy acceptée (≥ 34 €). Prix d'achat inconnu."
  }
 ]
