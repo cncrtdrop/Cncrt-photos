@@ -718,7 +718,7 @@
   "matiere": "Denim",
   "categorie": "Hommes > Jeans > Jeans troués",
   "prix": 14.24,
-  "colis": "Moyen",
+  "colis": "Petit",
   "republication": true,
   "publier_le": "2026-12-14 19h41",
   "notes": "Supprimée le 11/12 par la passe quotidienne (<30 vues après 21 j : 16 vues, 2 fav en 23 j ; ancienne annonce 10873692909). Achat 4 € (plancher 6,24). Vestiaire : marque refusée."
@@ -830,5 +830,24 @@
   "republication": true,
   "publier_le": "2026-12-17 20h22",
   "notes": "Supprimée le 13/12 (notre baisse 27/11 puis prix Guillaume 15,24 le 29/11 ; 107 vues, 5 fav en 27 j ; ancienne annonce 10844015693, 404 vérifié). 11 photos dans le dépôt (l'annonce en avait 12). Achat 7 €. Vestiaire : Petrol Industries refusée."
+ },
+ {
+  "ref": "231",
+  "dossier_photos": "231",
+  "n": 7,
+  "titre": "Polaire Lafuma vintage demi-zip bleu-gris S",
+  "description": "Polaire légère Lafuma vintage, la marque française de montagne, col montant et demi-zip, gamme Comfort System.",
+  "marque": "Lafuma",
+  "taille": "S",
+  "etat": "Très bon état",
+  "couleur": "Bleu",
+  "couleur2": "Gris",
+  "matiere": "Polyester",
+  "categorie": "Hommes > Vêtements > Sweats et pulls > Sweats",
+  "prix": 9.24,
+  "colis": "Petit",
+  "republication": false,
+  "publier_le": null,
+  "notes": "Nouvel article 14/12. EN ATTENTE du go de Guillaume (prévu ce soir ~20h02) et du prix d'achat. Couleur BLEU-GRIS (pas vert, corrigé par Guillaume)."
  }
 ]

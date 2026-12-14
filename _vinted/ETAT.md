@@ -3,6 +3,7 @@
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
 ## RÈGLES PERMANENTES (à respecter dans toute conversation et toute tâche)
+- **FORMAT DU COLIS (Guillaume 14/12, REMPLACE la règle de la compétence « Moyen pour sweats/vestes »)** : **Petit** pour tout ce qui est léger et tient dans une enveloppe : T-shirts, polos, chemises, gilets, polaires, pulls, petits sweats, jeans, accessoires. **Moyen** UNIQUEMENT pour blousons, manteaux, grosses vestes, parkas, gros sweats à capuche imposante, combinaisons de ski. Jamais Grand ni Volumineux. Vinted présélectionne souvent Moyen/Grand → toujours vérifier.
 - **PHOTOS DROITES (Guillaume 07/12, incident gilet 222)** : les photos de l'iPhone prises à plat au sol ont souvent une mauvaise orientation EXIF → après exif_transpose, faire une planche de TOUTES les photos et regarder chacune : le vêtement doit être debout (col/capuche en haut). Tourner celles qui sont de travers AVANT de pousser. Jamais de vêtement couché sur Vinted.
 - **TAILLE = ÉTIQUETTE (Guillaume 07/12)** : quand une étiquette de taille existe, mettre CETTE taille, même si les mesures semblent plus grandes. Une tache légère reste « Bon état » et n'est pas signalée.
 - **FABRICATION DANS LE TITRE (Guillaume 07/12, TRÈS IMPORTANT)** : quand l'article est fabriqué en Europe (France, Italie, Portugal…) ou aux États-Unis, l'origine va TOUJOURS dans le TITRE (ex. « Made in USA », « Made in France », « Made in Italy »), en plus de la description. Vérifier chaque titre avant publication et republication.
