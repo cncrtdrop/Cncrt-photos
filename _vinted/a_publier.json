@@ -848,7 +848,8 @@
   "colis": "Petit",
   "republication": false,
   "publier_le": "2026-12-14 20h37",
-  "notes": "Nouvel article 14/12. Couleur BLEU-GRIS (pas vert, corrigé par Guillaume). Prix d'achat inconnu (à demander)."
+  "notes": "Nouvel article 14/12. Couleur BLEU-GRIS (pas vert, corrigé par Guillaume).",
+  "prix_achat": 0.5
  },
  {
   "ref": "232",
@@ -867,7 +868,8 @@
   "colis": "Petit",
   "republication": false,
   "publier_le": "2026-12-14 20h08",
-  "notes": "Nouvel article 14/12. Guillaume veut AUSSI Vestiaire : déposer à 30 € dès la passe suivante (Tommy Hilfiger acceptée). Prix d'achat inconnu."
+  "notes": "Nouvel article 14/12. Guillaume veut AUSSI Vestiaire : déposer à 30 € dès la passe suivante (Tommy Hilfiger acceptée). Prix d'achat 0,5 € (Guillaume 14/12) → colonne G de l'Excel à la publication.",
+  "prix_achat": 0.5
  },
  {
   "ref": "233",
@@ -887,7 +889,8 @@
   "republication": false,
   "mesures": "aisselle-aisselle ~54 cm, longueur ~71 cm (cases mesures uniquement, jamais dans la description)",
   "publier_le": "2026-12-14 19h53",
-  "notes": "Nouvel article 14/12. Pas d'étiquette de taille : M validé par Guillaume. Nom de l'ancienne propriétaire flouté sur les photos 05-07. Vestiaire : tester si Killy acceptée (≥ 34 €). Prix d'achat inconnu."
+  "notes": "Nouvel article 14/12. Pas d'étiquette de taille : M validé par Guillaume. Nom de l'ancienne propriétaire flouté sur les photos 05-07. Vestiaire : tester si Killy acceptée (≥ 34 €). Prix d'achat 2 € (Guillaume 14/12) → colonne G de l'Excel à la publication.",
+  "prix_achat": 2
  },
  {
   "ref": "234",
@@ -906,7 +909,8 @@
   "colis": "Moyen",
   "republication": false,
   "publier_le": "2026-12-14 20h51",
-  "notes": "Nouvel article 14/12 (étiquette 10A). Traces vertes de transfert de l'imprimé sur le devant (signalées à Guillaume). Vestiaire : tester K-Way (mode garçon, ≥ 30 €). Prix d'achat inconnu."
+  "notes": "Nouvel article 14/12 (étiquette 10A). Traces vertes de transfert de l'imprimé sur le devant (signalées à Guillaume). Vestiaire : tester K-Way (mode garçon, ≥ 30 €). Prix d'achat 2 € (Guillaume 14/12) → colonne G de l'Excel à la publication.",
+  "prix_achat": 2
  },
  {
   "ref": "235",
@@ -925,7 +929,8 @@
   "colis": "Petit",
   "republication": false,
   "publier_le": "2026-12-15 20h14",
-  "notes": "Nouvel article 14/12 (étiquette Women's M). Légères traces grises à l'entrejambe (photo 07). Colis Petit (règle Guillaume 14/12 : Moyen seulement blousons/manteaux/combinaisons). Vestiaire DÉPOSÉ 14/12 : 34 € (net 19) — 75036825 (Columbia acceptée ; vendus 31-39). Noter colonne U à la publication. Prix d'achat inconnu."
+  "notes": "Nouvel article 14/12 (étiquette Women's M). Légères traces grises à l'entrejambe (photo 07). Colis Petit (règle Guillaume 14/12 : Moyen seulement blousons/manteaux/combinaisons). Vestiaire DÉPOSÉ 14/12 : 34 € (net 19) — 75036825 (Columbia acceptée ; vendus 31-39). Noter colonne U à la publication. Prix d'achat 2 € (Guillaume 14/12) → colonne G de l'Excel à la publication.",
+  "prix_achat": 2
  },
  {
   "ref": "236",
@@ -945,7 +950,8 @@
   "republication": false,
   "mesures": "aisselle-aisselle ~70 cm, longueur ~72 cm (cases mesures seulement)",
   "publier_le": "2026-12-15 19h57",
-  "notes": "Nouvel article 14/12 (étiquette XL). Défauts visibles sur les photos de Guillaume : accroc manche (07), tache au dos (11), petite tache blanche près de la poche → mentionnés. Photos 10 et 11 tournées. Coupe-vent léger → colis Petit. Prix d'achat inconnu. Vestiaire DÉPOSÉ 14/12 : 35 € (net 20) — 75037152 (Redskins acceptée ; vendus comparables = cuir, non pertinents). Prix Vinted fixé à 17,24 par Guillaume (14/12)."
+  "notes": "Nouvel article 14/12 (étiquette XL). Défauts visibles sur les photos de Guillaume : accroc manche (07), tache au dos (11), petite tache blanche près de la poche → mentionnés. Photos 10 et 11 tournées. Coupe-vent léger → colis Petit. Prix d'achat 0,5 € (Guillaume 14/12) → colonne G de l'Excel à la publication. Vestiaire DÉPOSÉ 14/12 : 35 € (net 20) — 75037152 (Redskins acceptée ; vendus comparables = cuir, non pertinents). Prix Vinted fixé à 17,24 par Guillaume (14/12).",
+  "prix_achat": 0.5
  },
  {
   "ref": "237",
@@ -965,7 +971,8 @@
   "republication": false,
   "mesures": "aisselle-aisselle ~62 cm, longueur ~85 cm (cases mesures seulement)",
   "publier_le": "2026-12-16 20h52",
-  "notes": "Nouvel article 14/12. État Satisfaisant + défauts signalés (demande Guillaume). VINTED UNIQUEMENT : pas de Vestiaire (demande Guillaume). Made in Bangladesh (ne pas mentionner). Photo 12 tournée. Prix d'achat inconnu. Prix fixé à 9,24 par Guillaume (14/12)."
+  "notes": "Nouvel article 14/12. État Satisfaisant + défauts signalés (demande Guillaume). VINTED UNIQUEMENT : pas de Vestiaire (demande Guillaume). Made in Bangladesh (ne pas mentionner). Photo 12 tournée. Prix d'achat 2 € (Guillaume 14/12) → colonne G de l'Excel à la publication. Prix fixé à 9,24 par Guillaume (14/12).",
+  "prix_achat": 2
  },
  {
   "ref": "238",
@@ -985,7 +992,8 @@
   "republication": false,
   "mesures": "aisselle-aisselle ~68 cm, longueur ~75 cm (cases mesures seulement)",
   "publier_le": "2026-12-15 20h36",
-  "notes": "Nouvel article 14/12. Pas d'étiquette de taille : XL déduit des mesures (68 cm aisselle-aisselle, coupe oversize 90s). Bon état demandé par Guillaume MAIS tous les défauts signalés. Marque ADN Sportswear : perso si absente de Vinted. Prix d'achat inconnu. Description corrigée 14/12 (pas de trou sur le devant, accroc sur la manche — Guillaume)."
+  "notes": "Nouvel article 14/12. Pas d'étiquette de taille : XL déduit des mesures (68 cm aisselle-aisselle, coupe oversize 90s). Bon état demandé par Guillaume MAIS tous les défauts signalés. Marque ADN Sportswear : perso si absente de Vinted. Prix d'achat 0,5 € (Guillaume 14/12) → colonne G de l'Excel à la publication. Description corrigée 14/12 (pas de trou sur le devant, accroc sur la manche — Guillaume).",
+  "prix_achat": 0.5
  },
  {
   "ref": "239",
@@ -1005,6 +1013,7 @@
   "republication": false,
   "mesures": "aisselle-aisselle ~72 cm, longueur ~88 cm (cases mesures seulement)",
   "publier_le": "2026-12-14 20h16",
-  "notes": "Nouvel article 14/12 — PIÈCE COLLECTOR, ne pas brader (Guillaume). Étiquette Ultras Marseille / Made in Marseille / 100 % coton / XXL. Comparables eBay : 360-410 € (annonces, pas des ventes). Prix 159,24 fixé par Guillaume (14/12) pour tester haut. Photo du dos ULTRAS MARSEILLE en 1re (validé Guillaume). Photos 10 et 14 tournées. Pas de Vestiaire (marque non référencée). Prix d'achat inconnu. Avancée au 14/12 20h16 à la demande de Guillaume."
+  "notes": "Nouvel article 14/12 — PIÈCE COLLECTOR, ne pas brader (Guillaume). Étiquette Ultras Marseille / Made in Marseille / 100 % coton / XXL. Comparables eBay : 360-410 € (annonces, pas des ventes). Prix 159,24 fixé par Guillaume (14/12) pour tester haut. Photo du dos ULTRAS MARSEILLE en 1re (validé Guillaume). Photos 10 et 14 tournées. Pas de Vestiaire (marque non référencée). Prix d'achat 2 € (Guillaume 14/12) → colonne G de l'Excel à la publication. Avancée au 14/12 20h16 à la demande de Guillaume.",
+  "prix_achat": 2
  }
 ]
