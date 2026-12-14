@@ -46,7 +46,7 @@
 
 ## Conversation 14/12 après-midi
 - Ventes ratées par les passes (trouvées à 16h35) : **230 Orvis 19,24 €** (14/12 13h33, paiement validé) · **145 Cardigan Adidas 17,24 €** (13/12 23h09, bordereau envoyé ; Vestiaire 74171077 déjà absent du profil → rien à retirer) · **219 Mousqueton 9,24 €** (11/12 18h48, bordereau envoyé). COLIS À ENVOYER : 230 145 219 (+ 007). Excel mis à jour (Inventaire_v20261214) ; dossiers à déplacer dans Vendus\ à la prochaine passe.
-- Vestiaire : **232 Gilet Tommy Hilfiger 30 € (net 15) — 75036032** (6 photos gardées sur 8). **Killy REFUSÉE** (« n'acceptons plus »). **235 Pantalon de ski Columbia femme M 34 € (net 19) — 75036825** (déposé avant la publication Vinted du 15/12).
+- Vestiaire : **232 Gilet Tommy Hilfiger 30 € (net 15) — 75036032** (6 photos gardées sur 8). **Killy REFUSÉE** (« n'acceptons plus »). **235 Pantalon de ski Columbia femme M 34 € (net 19) — 75036825** (déposé avant la publication Vinted du 15/12). **236 Coupe-vent Redskins XL 35 € (net 20) — 75037152**.
 - Nouveaux : 231 Lafuma, 232 Tommy, 233 Killy, 234 K-Way Albertville 92 (10 ans) programmés ce soir ; 235 Pantalon de ski Columbia femme M le 15/12 20h14 ; 236 Coupe-vent Redskins XL le 15/12 19h57.
 
 ## Publiées le 13/12 à la main (conversation « Vinted 13/12 », après la tâche du soir ; Excel + Journal à jour : Inventaire_v20261213soir2 ; dossiers HP écrits)
