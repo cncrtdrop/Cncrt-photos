@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 15/12/2026 (passe quotidienne)
+# État CNCRT DROP — mis à jour le 15/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -37,6 +37,16 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Publiées le 15/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261215soir ; dossiers HP écrits)
+- Suppression croisée : aucune nouvelle vente (Vinted : en cours = 040 expédiée, 230 Orvis bordereau envoyé, 145 219 007 expédiées ; aucune annonce fermée inconnue ; Vestiaire : 29 en vente — 234 K-Way 75069726 visible —, 2 vendus, inchangé). **235 Columbia 75036825 toujours absent du profil Vestiaire** (modération ou refus ? à vérifier).
+- 096 Sweat à capuche Kaotiko Barcelona écru imprimé japonais M 14,24 — 19h36 — items/11228265892 (Pulls et pulls à capuche Hommes ; Vinted mettait Kartika → Kaotiko ; Crème ; colis Moyen)
+- 236 Coupe-vent Redskins vintage 90s vert XL 17,24 — 19h57 — items/11228525683 (Hommes > Vestes coupe-vent ; Vert foncé + Gris ; Nylon ; Moyen présélectionné → Petit). Reste sur Vestiaire 75037152.
+- 235 Pantalon de ski Columbia femme crème M 14,24 — 20h13 — items/11228735763 (pas de « Pantalons de ski » adulte sur Vinted → Femmes > Vêtements de sport > Pantalons & leggings, suggestion Vinted ; Gris proposé → Crème ; Nylon (pas de Polyamide) ; Moyen → Petit). Vestiaire 75036825.
+- 238 Veste de survêtement vintage 90s colorblock XL 12,24 — 20h35 — items/11229003736 (Hommes > Vestes coupe-vent, suggestion Vinted ; Vinted mettait Vintage Dressing → marque perso « ADN Sportswear » ; Bleu + Jaune ; Polyester ; Moyen → Petit).
+- Vestiaire : aucun dépôt (235/236 déjà déposés ; Kaotiko refusée ; **ADN Sportswear REFUSÉE**, absente du champ Marque).
+- Dossiers HP écrits dans En ligne\096_… 235_… 236_… 238_… (l'ancien En stock\096_… reste à mettre à la corbeille).
+- Prochains soirs : 16/12 204 19h46 · 191 20h31 · 237 20h52 ; 17/12 202 19h37 · 199 20h22 ; 18/12 022 19h44 · 198 20h18 ; 19/12 208 19h52 · 207 20h27.
 
 ## Passe quotidienne 15/12 (5 actions Vinted ; veille 4 ; Excel + Journal à jour : Inventaire_v20261215 ; dossiers HP écrits)
 - Ventes : **040 Jean Royal Wear 9,00 € (offre, 14/12 23h13, bordereau envoyé → COLIS À ENVOYER)** — republiée le soir même à 19h41. Pas sur Vestiaire → aucune suppression croisée. Dossier écrit dans Vendus\040_… (l'ancien En ligne\040_… et le doublon En ligne\040_Jean-Royal-Wear-Y2K-… restent à mettre à la corbeille). 230 Orvis, 145, 219 toujours « bordereau envoyé » ; 007 expédiée. Vestiaire : 28 en vente, 2 vendus, inchangé.

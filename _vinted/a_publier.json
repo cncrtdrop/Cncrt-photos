@@ -760,7 +760,9 @@
   "colis": "Moyen",
   "republication": true,
   "publier_le": "2026-12-15 19h38",
-  "notes": "Supprimée le 11/12 par la passe quotidienne (baisse unique du 01/12 + 7 j sans vente ; 65 vues, 7 fav en 67 j ; ancienne annonce 10254287669). Achat 8 € (plancher 10,24). Vestiaire : Kaotiko refusée."
+  "notes": "Supprimée le 11/12 par la passe quotidienne (baisse unique du 01/12 + 7 j sans vente ; 65 vues, 7 fav en 67 j ; ancienne annonce 10254287669). Achat 8 € (plancher 10,24). Vestiaire : Kaotiko refusée.",
+  "publie_le_reel": "2026-12-15 19h36",
+  "lien": "https://www.vinted.fr/items/11228265892"
  },
  {
   "ref": "204",
@@ -942,7 +944,9 @@
   "republication": false,
   "publier_le": "2026-12-15 20h14",
   "notes": "Nouvel article 14/12 (étiquette Women's M). Légères traces grises à l'entrejambe (photo 07). Colis Petit (règle Guillaume 14/12 : Moyen seulement blousons/manteaux/combinaisons). Vestiaire DÉPOSÉ 14/12 : 34 € (net 19) — 75036825 (Columbia acceptée ; vendus 31-39). Noter colonne U à la publication. Prix d'achat 2 € (Guillaume 14/12) → colonne G de l'Excel à la publication.",
-  "prix_achat": 2
+  "prix_achat": 2,
+  "publie_le_reel": "2026-12-15 20h13",
+  "lien": "https://www.vinted.fr/items/11228735763"
  },
  {
   "ref": "236",
@@ -963,7 +967,9 @@
   "mesures": "aisselle-aisselle ~70 cm, longueur ~72 cm (cases mesures seulement)",
   "publier_le": "2026-12-15 19h57",
   "notes": "Nouvel article 14/12 (étiquette XL). Seul défaut : accroc sur la manche (photo 07) — PAS de tache au dos (corrigé par Guillaume 14/12). Photos 10 et 11 tournées. Coupe-vent léger → colis Petit. Prix d'achat 0,5 € (Guillaume 14/12) → colonne G de l'Excel à la publication. Vestiaire DÉPOSÉ 14/12 : 35 € (net 20) — 75037152 (Redskins acceptée ; vendus comparables = cuir, non pertinents). Prix Vinted fixé à 17,24 par Guillaume (14/12).",
-  "prix_achat": 0.5
+  "prix_achat": 0.5,
+  "publie_le_reel": "2026-12-15 19h57",
+  "lien": "https://www.vinted.fr/items/11228525683"
  },
  {
   "ref": "237",
@@ -1005,7 +1011,9 @@
   "mesures": "aisselle-aisselle ~68 cm, longueur ~75 cm (cases mesures seulement)",
   "publier_le": "2026-12-15 20h36",
   "notes": "Nouvel article 14/12. Pas d'étiquette de taille : XL déduit des mesures (68 cm aisselle-aisselle, coupe oversize 90s). Bon état demandé par Guillaume MAIS tous les défauts signalés. Marque ADN Sportswear : perso si absente de Vinted. Prix d'achat 0,5 € (Guillaume 14/12) → colonne G de l'Excel à la publication. Description corrigée 14/12 (pas de trou sur le devant, accroc sur la manche — Guillaume).",
-  "prix_achat": 0.5
+  "prix_achat": 0.5,
+  "publie_le_reel": "2026-12-15 20h35",
+  "lien": "https://www.vinted.fr/items/11229003736"
  },
  {
   "ref": "239",
