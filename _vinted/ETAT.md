@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 14/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 15/12/2026 (passe quotidienne)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -37,6 +37,16 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Passe quotidienne 15/12 (5 actions Vinted ; veille 4 ; Excel + Journal à jour : Inventaire_v20261215 ; dossiers HP écrits)
+- Ventes : **040 Jean Royal Wear 9,00 € (offre, 14/12 23h13, bordereau envoyé → COLIS À ENVOYER)** — republiée le soir même à 19h41. Pas sur Vestiaire → aucune suppression croisée. Dossier écrit dans Vendus\040_… (l'ancien En ligne\040_… et le doublon En ligne\040_Jean-Royal-Wear-Y2K-… restent à mettre à la corbeille). 230 Orvis, 145, 219 toujours « bordereau envoyé » ; 007 expédiée. Vestiaire : 28 en vente, 2 vendus, inchangé.
+- **195 Desigual et 229 Casquette Tous Sports : toujours 404 sans vente → Excel « Retiré »** (à confirmer avec Guillaume ; ne pas republier sans son avis).
+- Prix changés par Guillaume (respectés, Excel à jour) : **224 Cotélac 29,24 → 19,24 · 225 Aigle 6,24 → 3,24 · 189 Doudoune Tommy 17,24 → 12,24**.
+- Baisse unique : **131 Aidek Mabrouk 9,24 → 7,24** (5 fav, 18 j). → suppression possible dès 22/12 si pas vendu.
+- Suppressions (vrai clic + 404 vérifié) : **198 Com8** et **022 Diesel** (baisse unique 07/12 + 8 j ; 022 reste sur Vestiaire 74470776) · **208 Fila** et **207 béret** (<30 vues, 23 j). Photos 198r 022r (= ordre d'origine, l'annonce supprimée avait la 2e en 1re) et 207r 208r (2e en 1re) ; dossiers HP dans En stock\ (anciens En ligne\… à mettre à la corbeille) ; Excel « À republier ». a_publier.json : **022 le 18/12 19h44 · 198 le 18/12 20h18 · 208 le 19/12 19h52 · 207 le 19/12 20h27**.
+- Prochains candidats suppression : 075 (baisse 07/12 + 8 j, 99 vues 9 fav, sur Vestiaire 74171142), 205 Lancel (7 vues, 23 j), 192 Levi's (5 vues, 22 j), 130bis (1 vue) et 210 John Baner (3 vues) dès 16/12 ; 080 (5 vues, 27/11) dès 19/12 ; 071 088 185 190 (peu de vues) fin décembre. 083/140 prudence.
+- Vestiaire : **234 Combinaison de ski K-Way 10 ans déposée 35 € (net 20) — 75069726** (mode garçon, Blousons & Manteaux > Autre, Bon état, vintage, traces mentionnées ; vendus K-Way 25-33 €, reco 29). **Lafuma REFUSÉE** (231). Plus d'autre candidat (233 Killy, 239 Ultras, 097 refusées/perso).
+- Prochains soirs : 15/12 096 19h38 · 236 19h57 · 235 20h14 · 238 20h36 ; 16/12 204 19h46 · 191 20h31 · 237 20h52 ; 17/12 202 19h37 · 199 20h22 ; 18/12 022 19h44 · 198 20h18 ; 19/12 208 19h52 · 207 20h27.
 
 ## Publiées le 14/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261214soir2 ; dossiers HP écrits)
 - Suppression croisée : aucune nouvelle vente (Vinted : en cours = 230 Orvis, 145, 219 déjà connues ; aucune annonce fermée inconnue ; Vestiaire : 28 en vente, 2 vendus, inchangé ; 235 Columbia 75036825 pas encore visible sur le profil).
@@ -342,11 +352,14 @@ Excel à jour : Inventaire_v20261125 (vues/favoris rafraîchis).
 Après publication : `python3 mark_online.py src dst ref url [repub]` si la ligne existe dans l'Excel ; sinon créer la ligne (copier le style de la dernière ligne, formules Marge et Jours en ligne) + ligne Journal.
 
 ## Colis
+**040 Jean Royal Wear W30 (vendu 14/12 23h13, 9,00 €) · 230 Orvis · 145 Cardigan Adidas · 219 Mousqueton : COLIS À ENVOYER (bordereaux envoyés, état 15/12).** 007 expédiée.
 **007 Sweat Rêver Paris S (vendu 12/12 02h07, 8,24 €) : COLIS À ENVOYER.** Avant : (147 Russell Athletic expédié, constaté 11/12 ; 221 Pull de Noël expédié). (04/12 : 144, 218, 220, 027 tous « colis envoyé ».)
 
 ## Vestiaire Collective
 Connecté dans le **Chrome du HP via l'extension Claude in Chrome** (connexion Google). Le navigateur intégré de l'app Claude NE MARCHE PAS pour Vestiaire. Les captures d'écran Chrome peuvent planter (HP capot fermé) : tout faire en JS/find. Procédure + fonctions : `_vinted/vestiaire_helpers.js`. Mode femme : catégories différentes (21 Vestes, 611 Blousons, 20 Manteaux > Doudoune, 56 Pulls & Gilets) et norme de taille par défaut FR → choisir « International » (valeur 5). Recherche prix : API POST https://search.vestiairecollective.com/v1/product/search (filtre `sold:["1"]` = vendus), à lancer depuis une page de recherche Vestiaire.
 Règle (27/11) : tout nouvel article ≥ ~35 € est étudié pour Vestiaire au moment de sa préparation (prix vendus comparables, rentable après 15 € de frais) et proposé à Guillaume. **Prix Vestiaire (règle Guillaume 27/11) : jamais le même prix que Vinted → au moins +10 € par rapport au prix Vinted, ou plus selon les prix vendus comparables sur Vestiaire.**
+### Déposé le 15/12
+- 234 Combinaison de ski K-Way Albertville 92 10 ans 35 € (net 20) — 75069726
 ### Déposé le 11/12 (soir)
 - 020 T-shirt Nike noir XL 30 € (net 15) — brouillon 96759373, product_id à relever
 ### Déposé le 09/12
@@ -393,7 +406,7 @@ Règle Guillaume : se caler sur les prix Vestiaire en comparant ce qui est compa
 Excel à jour pour ces 6 dépôts (24/11). **203 VENDU sur Vinted le 23/11 → retirer de Vestiaire (74171192).**
 Rappel : dès qu'un article se vend sur une plateforme, retirer l'annonce de l'autre (tous sont aussi sur Vinted).
 
-### Marques non acceptées par Vestiaire : Magenta, Wear A Loud, Gotcha, Cleptomanicx (testées 29/11), Mousqueton, Calamar (01/12), Russell Athletic (02/12), Wrüng, Com8, Kaotiko, Gaastra, Quiksilver, Petrol Industries (03/12), La Maison du Jersey, Royal Wear, John Baner, Kulte, Poetic Collective, Aidek Mabrouk, Rêver Paris (05/12), Benetton, Ecko (07/12), Homage, Suzuki (07/12 soir), Naketano (08/12). Anciens écartés (avant la règle auto du 28/11) : Stüssy x Nike 140, Kulte, Lancel 205, Diesel 022 → désormais à déposer automatiquement.
+### Marques non acceptées par Vestiaire : Magenta, Wear A Loud, Gotcha, Cleptomanicx (testées 29/11), Mousqueton, Calamar (01/12), Russell Athletic (02/12), Wrüng, Com8, Kaotiko, Gaastra, Quiksilver, Petrol Industries (03/12), La Maison du Jersey, Royal Wear, John Baner, Kulte, Poetic Collective, Aidek Mabrouk, Rêver Paris (05/12), Benetton, Ecko (07/12), Homage, Suzuki (07/12 soir), Naketano (08/12), Killy (14/12), Lafuma (15/12). Anciens écartés (avant la règle auto du 28/11) : Stüssy x Nike 140, Kulte, Lancel 205, Diesel 022 → désormais à déposer automatiquement.
 
 ## Astuces techniques
 - **Colis : Vinted repasse en « Grand » APRÈS la saisie du prix** (vu 25/11 sur le Diesel) → recliquer Moyen/Petit après le prix et revérifier juste avant « Ajouter ».
