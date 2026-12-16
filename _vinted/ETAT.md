@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 15/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 16/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -37,6 +37,13 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Publiées le 16/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261216soir ; dossiers HP écrits)
+- Suppression croisée : 2 nouvelles ventes Vinted → **096 Sweat Kaotiko M 10,00 €** (16/12 08h20, offre, bordereau envoyé) et **235 Pantalon de ski Columbia M 14,24 €** (15/12 20h35, 22 min après publication, bordereau envoyé) → **COLIS À ENVOYER**. 096 pas sur Vestiaire ; 235 Vestiaire 75036825 absent du profil ET de l'espace vendeur « Annonces » (29 annonces) → rien à retirer (jamais validé ?). Excel Vendu ; dossiers écrits dans Vendus\096_… et Vendus\235_… (anciens En ligne\096_… 235_… à mettre à la corbeille). Retirés de a_publier.json. Vestiaire : 29 en vente, 2 vendus, inchangé.
+- 204 Sweat à capuche Le Coq Sportif Made in Portugal L — 19h46 — items/11239468659 (Pulls et pulls à capuche Hommes, suggestion Vinted ; Marine + Vert ; Coton ; Moyen). Publiée à 9,24 → **prix changé par Guillaume à 5,24 dans la foulée** (respecter ; Excel H = 5,24). **Vestiaire redéposé 30 € (net 15) — 75130339** (l'ancien 74737522 n'était plus en ligne ; reco 27, vendus ~30).
+- 191 Surchemise Gotcha années 2000 XL 19,24 — 20h07 — items/11239724247 (Vestes chemises, suggestion Vinted ; Vinted mettait Bleu + Gris → Bleu + Noir ; marque Gotcha ; Grand présélectionné → Moyen ; matière laissée vide). Vestiaire : Gotcha refusée.
+- 237 Parka de ski Scott USA vintage beige L 9,24 — 20h27 — items/11239966841 (Vestes de ski et snowboard Hommes ; Scott proposé par Vinted ; Satisfaisant ; Beige ; Polyester ; Grand → Moyen). Vinted seulement (demande Guillaume). Nouvelle ligne Excel (achat 2 €).
+- Prochains soirs : 17/12 202 19h37 · 199 20h22 ; 18/12 022 19h44 · 198 20h18 ; 19/12 208 19h52 · 207 20h27.
 
 ## Publiées le 15/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261215soir ; dossiers HP écrits)
 - Suppression croisée : aucune nouvelle vente (Vinted : en cours = 040 expédiée, 230 Orvis bordereau envoyé, 145 219 007 expédiées ; aucune annonce fermée inconnue ; Vestiaire : 29 en vente — 234 K-Way 75069726 visible —, 2 vendus, inchangé). **235 Columbia 75036825 toujours absent du profil Vestiaire** (modération ou refus ? à vérifier).
@@ -362,10 +369,12 @@ Excel à jour : Inventaire_v20261125 (vues/favoris rafraîchis).
 Après publication : `python3 mark_online.py src dst ref url [repub]` si la ligne existe dans l'Excel ; sinon créer la ligne (copier le style de la dernière ligne, formules Marge et Jours en ligne) + ligne Journal.
 
 ## Colis
-**040 Jean Royal Wear W30 (vendu 14/12 23h13, 9,00 €) · 230 Orvis · 145 Cardigan Adidas · 219 Mousqueton : COLIS À ENVOYER (bordereaux envoyés, état 15/12).** 007 expédiée.
+**096 Sweat Kaotiko M (vendu 16/12 08h20, 10,00 €) · 235 Pantalon de ski Columbia M (vendu 15/12 20h35, 14,24 €) : COLIS À ENVOYER (bordereaux envoyés, état 16/12).** 040 230 145 219 007 : expédiées (état 16/12).
 **007 Sweat Rêver Paris S (vendu 12/12 02h07, 8,24 €) : COLIS À ENVOYER.** Avant : (147 Russell Athletic expédié, constaté 11/12 ; 221 Pull de Noël expédié). (04/12 : 144, 218, 220, 027 tous « colis envoyé ».)
 
 ## Vestiaire Collective
+### Déposé le 16/12 (soir)
+- 204 Sweat à capuche Le Coq Sportif L 30 € (net 15) — 75130339
 Connecté dans le **Chrome du HP via l'extension Claude in Chrome** (connexion Google). Le navigateur intégré de l'app Claude NE MARCHE PAS pour Vestiaire. Les captures d'écran Chrome peuvent planter (HP capot fermé) : tout faire en JS/find. Procédure + fonctions : `_vinted/vestiaire_helpers.js`. Mode femme : catégories différentes (21 Vestes, 611 Blousons, 20 Manteaux > Doudoune, 56 Pulls & Gilets) et norme de taille par défaut FR → choisir « International » (valeur 5). Recherche prix : API POST https://search.vestiairecollective.com/v1/product/search (filtre `sold:["1"]` = vendus), à lancer depuis une page de recherche Vestiaire.
 Règle (27/11) : tout nouvel article ≥ ~35 € est étudié pour Vestiaire au moment de sa préparation (prix vendus comparables, rentable après 15 € de frais) et proposé à Guillaume. **Prix Vestiaire (règle Guillaume 27/11) : jamais le même prix que Vinted → au moins +10 € par rapport au prix Vinted, ou plus selon les prix vendus comparables sur Vestiaire.**
 ### Déposé le 15/12
