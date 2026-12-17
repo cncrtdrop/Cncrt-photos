@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 16/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 17/12/2026 (passe quotidienne)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -37,6 +37,18 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Passe quotidienne 17/12 (4 actions Vinted ; veille 5 ; Excel + Journal à jour : Inventaire_v20261217 ; dossiers HP écrits)
+- Ventes (4 nouvelles) : **191 Surchemise Gotcha XL 15,00 €** (offre, 17/12 07h59, bordereau envoyé) · **183 Maillot Lakers 10 ans 3,24 €** (17/12 09h17, bordereau envoyé) · **204 Hoodie Le Coq Sportif L 4,00 €** (offre, 16/12 21h07, bordereau envoyé) · **237 Parka Scott L 8,30 €** (offre, 16/12 22h01, déjà expédiée). → COLIS À ENVOYER : 191 183 204 (+ 096 235).
+- Suppression croisée : **204 retiré de Vestiaire (75130339)** via /listings → « Voir plus d'options » → « Retirer de la vente » → motif « J'ai déjà vendu mon article ailleurs » → « Supprimer définitivement de la vente » → fenêtre : bouton **« Valider »** (primaire ; « Supprimer » = secondaire). Vérifié : 29 annonces, plus de Le Coq Sportif. 183 Vestiaire 74575679 déjà absent depuis le 07/12 ; 191 Gotcha refusée ; 237 Vinted seulement. Vestiaire : 29 en vente, 2 vendus (inchangé, aucune vente Vestiaire).
+- Dossiers HP écrits dans Vendus\191_… 183_… 204_Sweat-a-capuche-… 237_… (anciens En ligne\… à mettre à la corbeille). 183 191 204 237 retirés de a_publier.json.
+- Prix changés par Guillaume (respectés, Excel à jour) : **234 K-Way 24,24 → 19,24 · 238 ADN 12,24 → 7,24**.
+- Baisses : aucune éligible (005 169 083 prix Guillaume ; 118 150 au plancher ; 075 131 049 déjà baissés ; 140 jamais).
+- Suppressions (vrai clic + « Supprimer » de confirmation + 404 vérifié) : **075 Ventex** (baisse unique 07/12 + 10 j ; 104 vues 11 fav ; reste sur Vestiaire 74171142) · **205 Lancel** (7 vues, 25 j) · **210 John Baner** (3 vues, 23 j) · **130bis T-shirt Nike** (1 vue, 23 j ; reste sur Vestiaire 74813715). Photos 075r (depuis photos.zip 600x800 agrandies) 205r 210r (2e en 1re) et 130bisr (01/02 inversées) ; dossiers HP dans En stock\ (anciens En ligne\… à mettre à la corbeille) ; Excel « À republier ». a_publier.json : **075 le 20/12 19h41 · 210 le 20/12 20h13 · 205 le 21/12 19h48 · 130bis réserve été**.
+- NB clic confirmation Vinted : la fenêtre « Supprimer l'article ? » a son bouton `[data-testid=item-delete-confirmation-button]` à (465,349) dans le repère des captures 800x600 (fenêtre 1024x768) — calculer x*800/innerWidth, y*600/innerHeight.
+- Prochains candidats suppression : 192 Levi's (6 vues, 24 j), 004 Hélas (12 vues, 22 j), 160 Reebok (10 vues, 22 j), 209 Gotcha (28 vues, 24 j) ; 131 Aidek dès 22/12 (baisse 15/12 + 7 j) ; 139 Wrüng (16 vues) dès 18/12 ; 080 (5 vues) dès 18/12.
+- Vestiaire : aucun dépôt. Candidats écartés : 186 (74737749), 192 (74737663), 225 (74743711) et 020 (brouillon 96759373) déposés mais jamais visibles (refus probable, cause inconnue) → ne pas redéposer sans savoir pourquoi ; autres marques refusées ou déjà en ligne.
+- Prochains soirs : 17/12 202 19h37 · 199 20h22 ; 18/12 022 19h44 · 198 20h18 ; 19/12 208 19h52 · 207 20h27 ; 20/12 075 19h41 · 210 20h13 ; 21/12 205 19h48.
 
 ## Publiées le 16/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261216soir ; dossiers HP écrits)
 - Suppression croisée : 2 nouvelles ventes Vinted → **096 Sweat Kaotiko M 10,00 €** (16/12 08h20, offre, bordereau envoyé) et **235 Pantalon de ski Columbia M 14,24 €** (15/12 20h35, 22 min après publication, bordereau envoyé) → **COLIS À ENVOYER**. 096 pas sur Vestiaire ; 235 Vestiaire 75036825 absent du profil ET de l'espace vendeur « Annonces » (29 annonces) → rien à retirer (jamais validé ?). Excel Vendu ; dossiers écrits dans Vendus\096_… et Vendus\235_… (anciens En ligne\096_… 235_… à mettre à la corbeille). Retirés de a_publier.json. Vestiaire : 29 en vente, 2 vendus, inchangé.
@@ -369,12 +381,13 @@ Excel à jour : Inventaire_v20261125 (vues/favoris rafraîchis).
 Après publication : `python3 mark_online.py src dst ref url [repub]` si la ligne existe dans l'Excel ; sinon créer la ligne (copier le style de la dernière ligne, formules Marge et Jours en ligne) + ligne Journal.
 
 ## Colis
+**17/12 : 191 Surchemise Gotcha (vendu 17/12, 15,00 €) · 183 Maillot Lakers (17/12, 3,24 €) · 204 Hoodie Le Coq Sportif (16/12, 4,00 €) : COLIS À ENVOYER (bordereaux envoyés).** 237 Parka Scott : déjà expédiée.
 **096 Sweat Kaotiko M (vendu 16/12 08h20, 10,00 €) · 235 Pantalon de ski Columbia M (vendu 15/12 20h35, 14,24 €) : COLIS À ENVOYER (bordereaux envoyés, état 16/12).** 040 230 145 219 007 : expédiées (état 16/12).
 **007 Sweat Rêver Paris S (vendu 12/12 02h07, 8,24 €) : COLIS À ENVOYER.** Avant : (147 Russell Athletic expédié, constaté 11/12 ; 221 Pull de Noël expédié). (04/12 : 144, 218, 220, 027 tous « colis envoyé ».)
 
 ## Vestiaire Collective
 ### Déposé le 16/12 (soir)
-- 204 Sweat à capuche Le Coq Sportif L 30 € (net 15) — 75130339
+- 204 Sweat à capuche Le Coq Sportif L 30 € (net 15) — 75130339 — **RETIRÉ le 17/12 (vendu sur Vinted le 16/12)**
 Connecté dans le **Chrome du HP via l'extension Claude in Chrome** (connexion Google). Le navigateur intégré de l'app Claude NE MARCHE PAS pour Vestiaire. Les captures d'écran Chrome peuvent planter (HP capot fermé) : tout faire en JS/find. Procédure + fonctions : `_vinted/vestiaire_helpers.js`. Mode femme : catégories différentes (21 Vestes, 611 Blousons, 20 Manteaux > Doudoune, 56 Pulls & Gilets) et norme de taille par défaut FR → choisir « International » (valeur 5). Recherche prix : API POST https://search.vestiairecollective.com/v1/product/search (filtre `sold:["1"]` = vendus), à lancer depuis une page de recherche Vestiaire.
 Règle (27/11) : tout nouvel article ≥ ~35 € est étudié pour Vestiaire au moment de sa préparation (prix vendus comparables, rentable après 15 € de frais) et proposé à Guillaume. **Prix Vestiaire (règle Guillaume 27/11) : jamais le même prix que Vinted → au moins +10 € par rapport au prix Vinted, ou plus selon les prix vendus comparables sur Vestiaire.**
 ### Déposé le 15/12
