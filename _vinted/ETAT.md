@@ -40,6 +40,7 @@
 
 ## Conversation 18/12 (13h)
 - **Tâche du soir du 17/12 ÉCHOUÉE (limite d'utilisation atteinte, 19h21)** : 202 et 199 non publiées (vérifié sur l'API wardrobe : absentes). Pas de report (règle 14/12) → programmées ce soir avec 022 et 198 : **202 19h31 · 022 19h53 · 198 20h14 · 199 20h38**. 022 ≠ 005 Diesel J-Rocket (deux vestes distinctes, déjà en ligne ensemble avant le 15/12) → pas un doublon.
+- **COLIS : tous envoyés par Guillaume le 18/12 à 16h16** (191 183 204 096 235 et les précédents) → plus aucun colis en attente.
 
 ## Passe quotidienne 17/12 (4 actions Vinted ; veille 5 ; Excel + Journal à jour : Inventaire_v20261217 ; dossiers HP écrits)
 - Ventes (4 nouvelles) : **191 Surchemise Gotcha XL 15,00 €** (offre, 17/12 07h59, bordereau envoyé) · **183 Maillot Lakers 10 ans 3,24 €** (17/12 09h17, bordereau envoyé) · **204 Hoodie Le Coq Sportif L 4,00 €** (offre, 16/12 21h07, bordereau envoyé) · **237 Parka Scott L 8,30 €** (offre, 16/12 22h01, déjà expédiée). → COLIS À ENVOYER : 191 183 204 (+ 096 235).
