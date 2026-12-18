@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 17/12/2026 (passe quotidienne)
+# État CNCRT DROP — mis à jour le 18/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -37,6 +37,16 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Publiées le 18/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261218soir ; dossiers HP écrits)
+- Suppression croisée : aucune nouvelle vente depuis le 17/12 (Vinted : en cours = 191 183 204 237 096 235 040, toutes connues ; aucune annonce fermée inconnue ; Vestiaire : 29 en vente, 2 vendus, inchangé).
+- 202 Veste de ski Quiksilver vintage années 2000 noire bandes rouges S 13,24 — 19h31 — items/11258909507 (Hommes > Vestes de ski et snowboard, suggestion Vinted ; Noir + Rouge ; matière vide ; Grand présélectionné → Moyen)
+- 022 Veste Diesel années 2000 nylon noir brillant matelassé col bomber S 17,24 — 19h53 — items/11259114469 (Hommes > Vestes matelassées ; Noir + Gris ; Polyester ; Moyen). Reste sur Vestiaire 74470776.
+- 198 Veste militaire Com8 Y2K grise broderies roses tête de mort M 17,24 — 20h14 — items/11259308197 (Hommes > Vestes militaires et utilitaires ; Vinted mettait Camp → Com8 ; Kaki → Gris + Rose ; Coton ; Grand → Moyen)
+- 199 Parka Petrol Industries vert armée à capuche doublure matelassée L 15,24 — 20h38 — items/11259528613 (Hommes > Parkas ; Vert foncé → Kaki ; Polyester ; **Volumineux présélectionné** → Moyen)
+- Vestiaire : aucun dépôt (Quiksilver, Com8, Petrol Industries refusées ; 022 déjà en ligne 74470776).
+- Dossiers HP écrits dans En ligne\202_… 022_… 198_… 199_… (anciens En stock\202_… 022_… 198_… 199_… à mettre à la corbeille). Dossier CNCRT_DROP ré-accordé à la session (connectedFolders était vide).
+- Prochains soirs : 19/12 208 19h52 · 207 20h27 ; 20/12 075 19h41 · 210 20h13 ; 21/12 205 19h48.
 
 ## Conversation 18/12 (13h)
 - **Tâche du soir du 17/12 ÉCHOUÉE (limite d'utilisation atteinte, 19h21)** : 202 et 199 non publiées (vérifié sur l'API wardrobe : absentes). Pas de report (règle 14/12) → programmées ce soir avec 022 et 198 : **202 19h31 · 022 19h53 · 198 20h14 · 199 20h38**. 022 ≠ 005 Diesel J-Rocket (deux vestes distinctes, déjà en ligne ensemble avant le 15/12) → pas un doublon.
