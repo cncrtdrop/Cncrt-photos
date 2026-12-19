@@ -92,6 +92,18 @@ def traiter(src, dst, seed=None, sol=None):
         ms = cv2.resize(m, (w // 4, h // 4)) < 0.1
         q = (lab[ms] // 12).astype(np.int32)
         ressemble = float(sol[q[:, 0], q[:, 1], q[:, 2]].mean()) if len(q) else 1.0
+    if m is not None and sol is not None and ressemble >= 0.85:
+        # Sécurité anti-membre coupé : tout ce qui n'a PAS la couleur du sol et touche le vêtement = vêtement
+        labf = cv2.cvtColor(np.array(im), cv2.COLOR_RGB2LAB)
+        q = (labf // 12).astype(np.int32)
+        pas_sol = (~sol[q[..., 0], q[..., 1], q[..., 2]]).astype(np.uint8)
+        pas_sol = cv2.morphologyEx(pas_sol, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))
+        pas_sol = cv2.morphologyEx(pas_sol, cv2.MORPH_CLOSE, np.ones((15, 15), np.uint8))
+        noyau = (m > 0.5).astype(np.uint8)
+        n3, l3 = cv2.connectedComponents(pas_sol | noyau)
+        garde = np.unique(l3[noyau > 0]); garde = garde[garde > 0]
+        ajout = np.isin(l3, garde) & (pas_sol > 0)
+        m = np.maximum(m, cv2.GaussianBlur(ajout.astype(np.float32), (0, 0), 1.5))
     if m is None or part < 0.08 or part > 0.85 or (cotes >= 3 and ressemble < 0.95) or ressemble < 0.85:
         # gros plan : pas de fond visible → éclairage seul
         out = eclairage(a, np.ones((h, w), bool))
