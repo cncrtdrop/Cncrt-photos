@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 19/12/2026 (passe quotidienne)
+# État CNCRT DROP — mis à jour le 19/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -48,6 +48,17 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Publiées le 19/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261219soir2 ; dossiers HP écrits)
+- Suppression croisée : **vente Vinted 199 Parka Petrol Industries 12,00 €** (19/12 ~15h45, commande déjà « expédiée ») → Petrol refusée par Vestiaire, rien à retirer ; Excel Vendu, dossier HP Vendus\199_… (ancien En ligne\199_… à mettre à la corbeille). Vestiaire : 27 en vente, 3 vendus (le 3e = 140, déjà connu) → aucune nouvelle vente.
+- Contrôle doublon 207 : la casquette 194 (items/10432516844, « Béret/casquette vintage gris noir et rouge ») est un AUTRE article (tissu plus sombre/brun, photos sur drap blanc ; 207 gris clair à carreaux rouges) → publiée.
+- 208 Coupe-vent Fila vintage à enfiler capuche bleu marine rouge M 9,24 — 19h52 — items/11268946069 (Vestes coupe-vent Hommes ; FILA ; Rouge + Marine ; Petit). Vestiaire : non (retiré par Guillaume).
+- 207 Casquette plate vintage tweed pied-de-poule gris doublée hiver 5,24 — 20h27 — items/11269290670 (Hommes > Casquettes ; Sans marque ; Gris + Rouge ; Petit).
+- 243 Doudoune de ski vintage Pierre Cardin Ski Team années 80 blanche capuche bleue L 19,24 — 20h39 — items/11269407828 (Hommes > Vestes de ski ; Crème proposé → Blanc + Bleu ; Nylon ; Grand présélectionné → Moyen).
+- 240 Sweat Obey N°89 tête de mort brodée gris S 12,24 — 20h52 (décalé de 20h48 pour espacer) — items/11269532704 (Femmes > Sweats & sweats à capuche ; Très bon état ; Moyen présélectionné → Petit).
+- **Vestiaire : 243 Doudoune Pierre Cardin 45 € (net 30) — 75241088** (homme, Manteaux > Doudoune, Polyamide, Blanc, L, vintage ; vendus comparables 29-56 €, reco 47) · **240 Sweat Obey 30 € (net 15) — 75241131** (femme, Pulls & Gilets > Sweat, Coton, Gris, S). Pierre Cardin et Obey acceptées.
+- Dossiers HP écrits dans En ligne\208_… 207_… 243_… 240_… (anciens En stock\208_… 207_… à mettre à la corbeille).
+- Prochains soirs : 20/12 075 19h41 · 210 20h13 · 241 20h34 · 242 20h51 ; 21/12 205 19h48 ; 22/12 080 19h46 · 160 20h22 ; 23/12 192 19h39.
 
 ## Passe quotidienne 19/12 (3 actions Vinted ; veille 4 ; Excel + Journal à jour : Inventaire_v20261219 ; dossiers HP écrits)
 - Ventes Vinted (2 nouvelles) : **118 Polo Ecko XL 4,50 €** (offre, 18/12 22h45, bordereau envoyé) · **022 Veste Diesel matelassée S 12,00 €** (offre, 19/12 00h23, bordereau envoyé, 4 h après sa republication) → **COLIS À ENVOYER : 118 022**. NB : /api/v2/conversations/<id> renvoie désormais 404 → dates tirées de l'uuid v7 du lien /inbox.
@@ -424,7 +435,10 @@ Après publication : `python3 mark_online.py src dst ref url [repub]` si la lign
 **007 Sweat Rêver Paris S (vendu 12/12 02h07, 8,24 €) : COLIS À ENVOYER.** Avant : (147 Russell Athletic expédié, constaté 11/12 ; 221 Pull de Noël expédié). (04/12 : 144, 218, 220, 027 tous « colis envoyé ».)
 
 ## Vestiaire Collective
+- **19/12 soir : 2 dépôts (243, 240) → 29 en vente (en vérification).**
 - **19/12 : 140 (74470662) VENDU sur Vestiaire 42 € ; 022 (74470776) RETIRÉ (vendu sur Vinted). 27 en vente.**
+### Déposés le 19/12 (soir)
+- 243 Doudoune de ski Pierre Cardin L 45 € (net 30) — 75241088 · 240 Sweat Obey N°89 S (femme) 30 € (net 15) — 75241131
 ### Déposé le 16/12 (soir)
 - 204 Sweat à capuche Le Coq Sportif L 30 € (net 15) — 75130339 — **RETIRÉ le 17/12 (vendu sur Vinted le 16/12)**
 Connecté dans le **Chrome du HP via l'extension Claude in Chrome** (connexion Google). Le navigateur intégré de l'app Claude NE MARCHE PAS pour Vestiaire. Les captures d'écran Chrome peuvent planter (HP capot fermé) : tout faire en JS/find. Procédure + fonctions : `_vinted/vestiaire_helpers.js`. Mode femme : catégories différentes (21 Vestes, 611 Blousons, 20 Manteaux > Doudoune, 56 Pulls & Gilets) et norme de taille par défaut FR → choisir « International » (valeur 5). Recherche prix : API POST https://search.vestiairecollective.com/v1/product/search (filtre `sold:["1"]` = vendus), à lancer depuis une page de recherche Vestiaire.
