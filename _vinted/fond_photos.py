@@ -103,7 +103,12 @@ def traiter(src, dst, seed=None, sol=None):
         n3, l3 = cv2.connectedComponents(pas_sol | noyau)
         garde = np.unique(l3[noyau > 0]); garde = garde[garde > 0]
         ajout = np.isin(l3, garde) & (pas_sol > 0)
-        m = np.maximum(m, cv2.GaussianBlur(ajout.astype(np.float32), (0, 0), 1.5))
+        m = np.maximum(m, ajout.astype(np.float32))
+        # contour lissé : on supprime les dents de scie (bords déchiquetés du 19/12)
+        dur = cv2.morphologyEx((m > 0.5).astype(np.uint8), cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8))
+        dur = cv2.morphologyEx(dur, cv2.MORPH_OPEN, np.ones((7, 7), np.uint8))
+        lisse = cv2.GaussianBlur(dur.astype(np.float32), (0, 0), 5)
+        m = cv2.GaussianBlur((lisse > 0.5).astype(np.float32), (0, 0), 1.6)
     if m is None or part < 0.08 or part > 0.85 or (cotes >= 3 and ressemble < 0.95) or ressemble < 0.85:
         # gros plan : pas de fond visible → éclairage seul
         out = eclairage(a, np.ones((h, w), bool))
@@ -115,7 +120,8 @@ def traiter(src, dst, seed=None, sol=None):
     d = np.sqrt(((xx - w / 2) / w) ** 2 + ((yy - h / 2) / h) ** 2)
     bg *= (1.02 - 0.14 * d)[..., None]  # vignettage studio doux
     sh = cv2.GaussianBlur(m, (0, 0), max(w, h) / 92)
-    sh = np.roll(sh, (round(h / 140), round(w / 190)), (0, 1))
+    dy, dx = round(h / 140), round(w / 190)
+    sh = cv2.warpAffine(sh, np.float32([[1, 0, dx], [0, 1, dy]]), (w, h), borderMode=cv2.BORDER_REPLICATE)  # pas de np.roll : il renvoyait l'ombre sur le bord opposé
     bg *= (1 - 0.38 * sh[..., None])  # ombre portée douce
     out = f * m[..., None] + bg * (1 - m[..., None])
     Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)).save(dst, 'JPEG', quality=92)
