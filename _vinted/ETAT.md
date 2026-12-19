@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 18/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 19/12/2026 (passe quotidienne)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -38,6 +38,18 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Passe quotidienne 19/12 (3 actions Vinted ; veille 4 ; Excel + Journal à jour : Inventaire_v20261219 ; dossiers HP écrits)
+- Ventes Vinted (2 nouvelles) : **118 Polo Ecko XL 4,50 €** (offre, 18/12 22h45, bordereau envoyé) · **022 Veste Diesel matelassée S 12,00 €** (offre, 19/12 00h23, bordereau envoyé, 4 h après sa republication) → **COLIS À ENVOYER : 118 022**. NB : /api/v2/conversations/<id> renvoie désormais 404 → dates tirées de l'uuid v7 du lien /inbox.
+- **Vente Vestiaire : 140 T-shirt Nike x Stüssy 42 € (net 27), annonce 74470662** — trouvée dans /listings (« Expédiez l'article rapidement, avant le 25 déc. », étiquette à télécharger) ; date exacte inconnue (~18/12) ; compteur profil encore « 2 vendus ». **COLIS VESTIAIRE À ENVOYER avant le 25/12.** L'annonce Vinted 140 (9977012541) était déjà en 404 (retirée par Guillaume ou Vinted) → rien à supprimer. Excel Vendu.
+- Suppression croisée : **022 retiré de Vestiaire (74470776)** (/listings → afficher 20 par page → « Voir plus d'options » de la carte Diesel du 1 déc. → Retirer de la vente → motif « déjà vendu ailleurs » → Supprimer définitivement → « Valider ») ; vérifié : page produit « n'est plus disponible », profil 27 en vente.
+- Prix changés par Guillaume : aucun (Vinted = Excel partout). Vues/favoris rafraîchis.
+- Baisses : aucune éligible (005 169 083 prix Guillaume ; 150 au plancher ; 131 049 déjà baissés ; 049 234 <10 j).
+- Suppressions (vrai clic + « Supprimer » de confirmation + 404 vérifié) : **192 Levi's** (6 vues, 26 j ; Vestiaire 74737663 jamais visible) · **080 Coupe-vent Nike** (5 vues, 22 j ; reste sur Vestiaire 74470865) · **160 Blouson Reebok** (10 vues, 24 j). Photos 080r 160r 192r (2e en 1re, depuis les dossiers r = photos de l'annonce, 12 chacune) ; dossiers HP dans En stock\ (anciens En ligne\080_… 160_… 192_… à mettre à la corbeille) ; Excel « À republier ». a_publier.json : **080 le 22/12 19h46 · 160 le 22/12 20h22 · 192 le 23/12 19h39**.
+- Dossiers HP écrits dans Vendus\022_… 118_… 140_… (anciens En ligne\… à mettre à la corbeille).
+- Prochains candidats suppression : 004 Hélas (13 vues, 24 j ; Vestiaire 74382134), 109 Polo Adidas (8 vues, 22 j), 139 Wrüng (17 vues, 23 j) ; 037 047 071 088 185 (<30 vues) dès 21-22/12 ; 131 Aidek dès 22/12 (baisse 15/12 + 7 j).
+- Vestiaire : aucun dépôt (aucun candidat : marques des annonces récentes refusées ou déjà en ligne). 28 → 27 en vente.
+- Prochains soirs : 19/12 208 19h52 · 207 20h27 ; 20/12 075 19h41 · 210 20h13 ; 21/12 205 19h48 ; 22/12 080 19h46 · 160 20h22 ; 23/12 192 19h39.
 
 ## Publiées le 18/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261218soir ; dossiers HP écrits)
 - Suppression croisée : aucune nouvelle vente depuis le 17/12 (Vinted : en cours = 191 183 204 237 096 235 040, toutes connues ; aucune annonce fermée inconnue ; Vestiaire : 29 en vente, 2 vendus, inchangé).
@@ -396,11 +408,13 @@ Excel à jour : Inventaire_v20261125 (vues/favoris rafraîchis).
 Après publication : `python3 mark_online.py src dst ref url [repub]` si la ligne existe dans l'Excel ; sinon créer la ligne (copier le style de la dernière ligne, formules Marge et Jours en ligne) + ligne Journal.
 
 ## Colis
+**19/12 : 118 Polo Ecko (vendu 18/12, 4,50 €) · 022 Veste Diesel (19/12, 12,00 €) : COLIS VINTED À ENVOYER (bordereaux envoyés). 140 T-shirt Nike x Stüssy : COLIS VESTIAIRE À ENVOYER avant le 25/12 (étiquette dans l'espace vendeur Vestiaire, 42 €).**
 **17/12 : 191 Surchemise Gotcha (vendu 17/12, 15,00 €) · 183 Maillot Lakers (17/12, 3,24 €) · 204 Hoodie Le Coq Sportif (16/12, 4,00 €) : COLIS À ENVOYER (bordereaux envoyés).** 237 Parka Scott : déjà expédiée.
 **096 Sweat Kaotiko M (vendu 16/12 08h20, 10,00 €) · 235 Pantalon de ski Columbia M (vendu 15/12 20h35, 14,24 €) : COLIS À ENVOYER (bordereaux envoyés, état 16/12).** 040 230 145 219 007 : expédiées (état 16/12).
 **007 Sweat Rêver Paris S (vendu 12/12 02h07, 8,24 €) : COLIS À ENVOYER.** Avant : (147 Russell Athletic expédié, constaté 11/12 ; 221 Pull de Noël expédié). (04/12 : 144, 218, 220, 027 tous « colis envoyé ».)
 
 ## Vestiaire Collective
+- **19/12 : 140 (74470662) VENDU sur Vestiaire 42 € ; 022 (74470776) RETIRÉ (vendu sur Vinted). 27 en vente.**
 ### Déposé le 16/12 (soir)
 - 204 Sweat à capuche Le Coq Sportif L 30 € (net 15) — 75130339 — **RETIRÉ le 17/12 (vendu sur Vinted le 16/12)**
 Connecté dans le **Chrome du HP via l'extension Claude in Chrome** (connexion Google). Le navigateur intégré de l'app Claude NE MARCHE PAS pour Vestiaire. Les captures d'écran Chrome peuvent planter (HP capot fermé) : tout faire en JS/find. Procédure + fonctions : `_vinted/vestiaire_helpers.js`. Mode femme : catégories différentes (21 Vestes, 611 Blousons, 20 Manteaux > Doudoune, 56 Pulls & Gilets) et norme de taille par défaut FR → choisir « International » (valeur 5). Recherche prix : API POST https://search.vestiairecollective.com/v1/product/search (filtre `sold:["1"]` = vendus), à lancer depuis une page de recherche Vestiaire.
