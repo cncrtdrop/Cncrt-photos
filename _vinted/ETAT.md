@@ -3,6 +3,7 @@
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
 ## RÈGLES PERMANENTES (à respecter dans toute conversation et toute tâche)
+- **Colis (Guillaume 19/12)** : un sweat fin/léger (pas épais) = **Petit**, pas Moyen. Moyen seulement pour les pièces épaisses (gros sweats, vestes, parkas, jeans).
 - **FOND BÉTON SUR LES PHOTOS (Guillaume 19/12, règle révisée à 18h39 — RAISONNER, ne pas appliquer bêtement)** :
   1. Vues d'ensemble posées à plat : `python3 _vinted/fond_photos.py dossier_src dossier_dst` (fond `_vinted/fond_dalles_beton.jpg` pivoté différemment à chaque photo + éclairage studio, couleurs d'origine, plis jamais lissés ; rembg isnet-general-use, `pip install --break-system-packages rembg`).
   2. **Vérifier chaque photo en grand, avant/après, contour par contour** (manches, capuche, bords, bords de l'image). Erreurs du 19/12 à ne jamais refaire : bras supprimé, bord de manche déchiqueté.
