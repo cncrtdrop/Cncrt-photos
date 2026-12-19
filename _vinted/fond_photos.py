@@ -6,7 +6,8 @@
 # La photo reste entière, mêmes proportions, aucun recadrage. Gros plans (étiquette, détail sans fond visible) :
 # seulement l'éclairage, pas de détourage.
 # Prérequis (une fois par session) : pip install --break-system-packages rembg  (modèle isnet-general-use ~170 Mo, GitHub)
-# Usage : python3 _vinted/fond_photos.py source.jpg sortie.jpg   puis   python3 _vinted/format_photos.py sortie.jpg sortie.jpg
+# Usage : python3 _vinted/fond_photos.py dossier_source dossier_sortie (détecte les gros plans)   puis format_photos.py ;
+# ou fichier seul : python3 _vinted/fond_photos.py source.jpg sortie.jpg   puis   python3 _vinted/format_photos.py sortie.jpg sortie.jpg
 import sys, os, random
 import numpy as np, cv2
 from PIL import Image, ImageOps
@@ -27,26 +28,30 @@ def masque(im):
     if n < 2:
         return None
     k = 1 + np.argmax(st[1:, 4])
-    ff = ((l == k) * 255).astype(np.uint8)
-    cv2.floodFill(ff, np.zeros((h + 2, w + 2), np.uint8), (0, 0), 255)
+    g = (l == k).astype(np.uint8)
+    n2, l2, st2, _ = cv2.connectedComponentsWithStats(1 - g, connectivity=4)
+    trous = np.zeros_like(g, bool)
+    for i in range(1, n2):
+        x, y, bw, bh, _a = st2[i]
+        if x > 0 and y > 0 and x + bw < w and y + bh < h:  # zone fermée, ne touche aucun bord
+            trous |= (l2 == i)
     m = np.where(l == k, m, 0)
-    m[ff == 0] = 1  # trous intérieurs (étiquette du col…) = vêtement
+    m = np.clip(m * 1.5, 0, 1)  # zones incertaines du vêtement (manche…) rendues opaques
+    m[trous] = 1  # trous intérieurs (étiquette du col…) = vêtement
     return cv2.GaussianBlur(m, (0, 0), 1.2)
 
 def eclairage(a, sel):
-    """Éclairage studio : blancs neutres sur le vêtement, éclaircissement, léger contraste."""
-    mean = a[sel].mean(0)
-    a = a * (mean.mean() / np.maximum(mean, 1))
-    L = a[sel].mean(1)
-    lo, mid, hi = np.percentile(L, 1), np.percentile(L, 50), np.percentile(L, 99.5)
-    base = lo * 0.6
-    x = np.clip((a - base) / max(hi - base, 1), 0, 1)
-    p = np.clip((mid - base) / max(hi - base, 1), 0.05, 0.95)
-    cible = 192 if mid > 110 else 150  # vêtements foncés : on éclaircit moins pour garder la vraie couleur
-    x = x ** (np.log(cible / 255) / np.log(p))
+    """Éclairage studio : on ne touche qu'à la luminosité (canal L), jamais aux couleurs du vêtement."""
+    lab = cv2.cvtColor(np.clip(a, 0, 255).astype(np.uint8), cv2.COLOR_RGB2LAB).astype(np.float32)
+    L = lab[..., 0] / 255
+    med = float(np.median(L[sel]))
+    cible = min(0.80, med + 0.10 + 0.08 * (1 - med))  # éclaircit un peu, davantage les photos sombres
+    g = np.log(cible) / np.log(max(min(med, 0.97), 0.03))
+    x = L ** g
     s = x * x * (3 - 2 * x)
-    x = 0.75 * x + 0.25 * s
-    return np.clip(x * 245, 0, 255)
+    x = 0.82 * x + 0.18 * s  # léger contraste
+    lab[..., 0] = np.clip(x * 255, 0, 255)
+    return cv2.cvtColor(lab.astype(np.uint8), cv2.COLOR_LAB2RGB).astype(np.float32)
 
 def fond(w, h, rng):
     B = Image.open(FOND).convert('RGB')
@@ -70,14 +75,24 @@ def fond(w, h, rng):
     bg = np.array(B.crop((box[0], box[1], box[0] + w, box[1] + h))).astype(np.float32)
     return bg * rng.uniform(0.93, 1.0)
 
-def traiter(src, dst, seed=None):
+def traiter(src, dst, seed=None, sol=None):
     rng = random.Random(seed)
     im = ImageOps.exif_transpose(Image.open(src)).convert('RGB')
     w, h = im.size
     a = np.array(im).astype(np.float32)
     m = masque(im)
     part = 0 if m is None else float((m > 0.5).mean())
-    if m is None or part < 0.08 or part > 0.88:
+    cotes = 0
+    if m is not None:
+        b = m > 0.5
+        cotes = sum(float(e.mean()) > 0.10 for e in (b[0], b[-1], b[:, 0], b[:, -1]))
+    ressemble = 1.0
+    if m is not None and sol is not None:
+        lab = cv2.cvtColor(np.array(im.resize((w // 4, h // 4))), cv2.COLOR_RGB2LAB)
+        ms = cv2.resize(m, (w // 4, h // 4)) < 0.1
+        q = (lab[ms] // 12).astype(np.int32)
+        ressemble = float(sol[q[:, 0], q[:, 1], q[:, 2]].mean()) if len(q) else 1.0
+    if m is None or part < 0.08 or part > 0.85 or (cotes >= 3 and ressemble < 0.95) or ressemble < 0.85:
         # gros plan : pas de fond visible → éclairage seul
         out = eclairage(a, np.ones((h, w), bool))
         Image.fromarray(out.astype(np.uint8)).save(dst, 'JPEG', quality=92)
@@ -94,5 +109,39 @@ def traiter(src, dst, seed=None):
     Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)).save(dst, 'JPEG', quality=92)
     return 'fond + eclairage'
 
+def sol_reference(fichiers):
+    """Couleurs du sol (fond d'origine) prises sur la vue d'ensemble : la photo dont le fond retiré touche les 4 bords."""
+    best = None
+    for f in fichiers:
+        im = ImageOps.exif_transpose(Image.open(f)).convert('RGB')
+        m = masque(im)
+        if m is None:
+            continue
+        b = m < 0.1
+        if all(float(e.mean()) > 0.2 for e in (b[0], b[-1], b[:, 0], b[:, -1])):
+            w, h = im.size
+            lab = cv2.cvtColor(np.array(im.resize((w // 4, h // 4))), cv2.COLOR_RGB2LAB)
+            ms = cv2.resize(m, (w // 4, h // 4)) < 0.1
+            q = (lab[ms] // 12).astype(np.int32)
+            H = np.zeros((22, 22, 22), np.uint8)
+            np.add.at(H, (q[:, 0], q[:, 1], q[:, 2]), 1)
+            H = H > max(2, len(q) * 0.0005)
+            # tolérance : cases voisines
+            Hd = H.copy()
+            for ax in range(3):
+                Hd |= np.roll(H, 1, ax) | np.roll(H, -1, ax)
+            best = Hd
+            break
+    return best
+
 if __name__ == '__main__':
-    print(traiter(sys.argv[1], sys.argv[2]))
+    # Usage : fond_photos.py src.jpg dst.jpg   ou   fond_photos.py dossier_src dossier_dst (recommandé : détecte les gros plans)
+    if os.path.isdir(sys.argv[1]):
+        import glob
+        fs = sorted(glob.glob(os.path.join(sys.argv[1], '*.jpg')))
+        os.makedirs(sys.argv[2], exist_ok=True)
+        sol = sol_reference(fs)
+        for f in fs:
+            print(os.path.basename(f), traiter(f, os.path.join(sys.argv[2], os.path.basename(f)), sol=sol))
+    else:
+        print(traiter(sys.argv[1], sys.argv[2]))
