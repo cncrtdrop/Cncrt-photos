@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 19/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 20/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -48,6 +48,19 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Publiées le 20/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261220soir ; dossiers HP écrits)
+- Suppression croisée : aucune nouvelle vente depuis le 19/12 (Vinted : en cours = 199 118 022 191 183 237…, toutes connues ; aucune annonce fermée inconnue ; Vestiaire : 29 en vente, 3 vendus, inchangé ; NB 240 Obey a « 1 offre active » sur Vestiaire).
+- Contrôle 209 : ancienne annonce 10944875388 bien en 404 avant publication. Aucun doublon actif (Ventex, Gotcha, John Baner, Pontcarral, Busch).
+- 075 Coupe-vent Adidas Ventex vintage Made in France bleu M 15,24 — 19h41 — items/11279658607 (Femmes > Vestes coupe-vent ; Vintage Dressing proposé → adidas ; Beige + Bleu clair proposés → Bleu ; Petit). Reste sur Vestiaire 74171142.
+- 209 Veste Gotcha vintage années 90 imprimé aztèque bleu doublure polaire S 25,24 — 19h58 — items/11279860841 (Hommes > Vestes coupe-vent ; Vintage Dressing → Gotcha ; Multicolore → Bleu clair + Violet ; Polyester ; Moyen).
+- 210 Veste en jean John Baner vintage bleu clair délavé L 14,24 — 20h13 — items/11280046250 (Hommes > Vestes en jean ; Bleu clair ; Grand présélectionné → Petit).
+- 241 Pull vintage Pontcarral col châle Made in France M 12,24 — 20h34 — items/11280294006 (Hommes > Pulls et pulls à capuche ; marque perso « Pontcarral » ; Crème + Beige ; Laine ; Moyen → Petit). Nouvelle ligne Excel (achat 0,50).
+- 242 Blouson vintage Busch Sportline années 80 laine L 19,24 — 20h51 — items/11280491243 (pas de « Bombers » : Hommes > Blousons aviateur ; Vinted proposait Pardessus et manteaux longs ; marque Busch existe sur Vinted ; Noir → Marine + Bordeaux ; Laine ; Grand → Moyen). Nouvelle ligne Excel (achat 0,50).
+- Vestiaire : aucun dépôt — **Pontcarral et Busch REFUSÉES** (seul « Walbusch » existe) ; Gotcha et John Baner déjà refusées ; 075 déjà en ligne.
+- Dossiers HP écrits dans En ligne\075_… 209_… 210_… 241_… 242_… (anciens En stock\075_… et En stock\210_… à mettre à la corbeille).
+- NB formulaire Vinted (nouvelle interface couleurs) : pastilles rondes, clic ~12 px au-dessus du libellé ; recliquer une pastille la décoche.
+- Prochains soirs : 21/12 205 19h48 ; 22/12 080 19h46 · 160 20h22 ; 23/12 192 19h39.
 
 ## Publiées le 19/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261219soir2 ; dossiers HP écrits)
 - Suppression croisée : **vente Vinted 199 Parka Petrol Industries 12,00 €** (19/12 ~15h45, commande déjà « expédiée ») → Petrol refusée par Vestiaire, rien à retirer ; Excel Vendu, dossier HP Vendus\199_… (ancien En ligne\199_… à mettre à la corbeille). Vestiaire : 27 en vente, 3 vendus (le 3e = 140, déjà connu) → aucune nouvelle vente.
@@ -491,7 +504,7 @@ Règle Guillaume : se caler sur les prix Vestiaire en comparant ce qui est compa
 Excel à jour pour ces 6 dépôts (24/11). **203 VENDU sur Vinted le 23/11 → retirer de Vestiaire (74171192).**
 Rappel : dès qu'un article se vend sur une plateforme, retirer l'annonce de l'autre (tous sont aussi sur Vinted).
 
-### Marques non acceptées par Vestiaire : Magenta, Wear A Loud, Gotcha, Cleptomanicx (testées 29/11), Mousqueton, Calamar (01/12), Russell Athletic (02/12), Wrüng, Com8, Kaotiko, Gaastra, Quiksilver, Petrol Industries (03/12), La Maison du Jersey, Royal Wear, John Baner, Kulte, Poetic Collective, Aidek Mabrouk, Rêver Paris (05/12), Benetton, Ecko (07/12), Homage, Suzuki (07/12 soir), Naketano (08/12), Killy (14/12), Lafuma (15/12). Anciens écartés (avant la règle auto du 28/11) : Stüssy x Nike 140, Kulte, Lancel 205, Diesel 022 → désormais à déposer automatiquement.
+### Marques non acceptées par Vestiaire : Magenta, Wear A Loud, Gotcha, Cleptomanicx (testées 29/11), Mousqueton, Calamar (01/12), Russell Athletic (02/12), Wrüng, Com8, Kaotiko, Gaastra, Quiksilver, Petrol Industries (03/12), La Maison du Jersey, Royal Wear, John Baner, Kulte, Poetic Collective, Aidek Mabrouk, Rêver Paris (05/12), Benetton, Ecko (07/12), Homage, Suzuki (07/12 soir), Naketano (08/12), Killy (14/12), Lafuma (15/12), Pontcarral, Busch (20/12). Anciens écartés (avant la règle auto du 28/11) : Stüssy x Nike 140, Kulte, Lancel 205, Diesel 022 → désormais à déposer automatiquement.
 
 ## Astuces techniques
 - **Colis : Vinted repasse en « Grand » APRÈS la saisie du prix** (vu 25/11 sur le Diesel) → recliquer Moyen/Petit après le prix et revérifier juste avant « Ajouter ».
