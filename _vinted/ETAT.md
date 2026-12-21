@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 20/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 21/12/2026 (passe quotidienne)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -52,6 +52,17 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Passe quotidienne 21/12 (4 actions Vinted ; veille 3 ; Excel + Journal à jour : Inventaire_v20261221 ; dossiers HP écrits)
+- Vente Vinted (1 nouvelle) : **075 Coupe-vent Adidas Ventex 13,00 €** (offre, 20/12 22h07, 2 h après sa republication, bordereau envoyé) → **COLIS À ENVOYER : 075**. 118 et 022 expédiés. Vestiaire : aucune vente (3 vendus) ; 1 offre reçue sur 240 Obey, offres actives sur Schott 188 et Boss 212.
+- Suppression croisée : **075 retiré de Vestiaire (74171142)** (/listings page 3, motif « déjà vendu ailleurs », « Valider ») ; vérifié : page introuvable, 28 en vente. NB : la carte /listings contient l'image p-<product_id>… → identification sûre ; « Retirer de la vente » ouvre /remove-from-sale/?id_produit=<id>.
+- Prix changé par Guillaume (respecté, Excel à jour) : **202 Quiksilver 13,24 → 11,24**. Vues/favoris rafraîchis.
+- **216 Gilet La Maison du Jersey : annonce 10970310276 en 404**, pas dans les ventes, pas supprimée par nous → Excel « Retiré », signalé à Guillaume ; ne pas republier sans son avis.
+- Baisses : aucune éligible (005 169 083 prix Guillaume ; 150 au plancher ; 131 049 déjà baissés ; 234 <10 j).
+- Suppressions (vrai clic + confirmation + 404 vérifié) : **004 Hélas** (14 vues, 26 j ; reste sur Vestiaire 74382134) · **139 Wrüng** (18 vues, 25 j) · **071 Cleptomanicx** (5 vues, 22 j) · **109 Polo Adidas** (8 vues, 24 j ; reste sur Vestiaire 74639635). Photos 139r 071r 109r : 2e en 1re ; 004r : couverture fond béton gardée. Dossiers HP dans En stock\ (anciens En ligne\… à mettre à la corbeille). a_publier.json : **139 le 24/12 19h37 · 004 le 26/12 19h34 · 071 le 26/12 20h18 · 109 réserve été**.
+- Prochains candidats suppression : 081 Wrüng (12 vues), 088 Reebok (4 vues), 037 047 185 (<30 vues) ; 131 Aidek (baisse 15/12 + 7 j) dès 22/12 ; 106 dès 24/12.
+- Vestiaire : aucun dépôt (aucun candidat : marques restantes refusées, ou déjà en ligne). 28 en vente.
+- Prochains soirs : 21/12 205 19h48 ; 22/12 080 19h46 · 160 20h22 ; 23/12 192 19h39 ; 24/12 139 19h37 ; 26/12 004 19h34 · 071 20h18.
 
 ## Publiées le 20/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261220soir ; dossiers HP écrits)
 - Suppression croisée : aucune nouvelle vente depuis le 19/12 (Vinted : en cours = 199 118 022 191 183 237…, toutes connues ; aucune annonce fermée inconnue ; Vestiaire : 29 en vente, 3 vendus, inchangé ; NB 240 Obey a « 1 offre active » sur Vestiaire).
@@ -446,12 +457,14 @@ Excel à jour : Inventaire_v20261125 (vues/favoris rafraîchis).
 Après publication : `python3 mark_online.py src dst ref url [repub]` si la ligne existe dans l'Excel ; sinon créer la ligne (copier le style de la dernière ligne, formules Marge et Jours en ligne) + ligne Journal.
 
 ## Colis
+**21/12 : 075 Coupe-vent Adidas Ventex (vendu 20/12, 13,00 €) : COLIS VINTED À ENVOYER. 118 et 022 : expédiés.**
 **19/12 : 118 Polo Ecko (vendu 18/12, 4,50 €) · 022 Veste Diesel (19/12, 12,00 €) : COLIS VINTED À ENVOYER (bordereaux envoyés). 140 T-shirt Nike x Stüssy : COLIS VESTIAIRE À ENVOYER avant le 25/12 (étiquette dans l'espace vendeur Vestiaire, 42 €).**
 **17/12 : 191 Surchemise Gotcha (vendu 17/12, 15,00 €) · 183 Maillot Lakers (17/12, 3,24 €) · 204 Hoodie Le Coq Sportif (16/12, 4,00 €) : COLIS À ENVOYER (bordereaux envoyés).** 237 Parka Scott : déjà expédiée.
 **096 Sweat Kaotiko M (vendu 16/12 08h20, 10,00 €) · 235 Pantalon de ski Columbia M (vendu 15/12 20h35, 14,24 €) : COLIS À ENVOYER (bordereaux envoyés, état 16/12).** 040 230 145 219 007 : expédiées (état 16/12).
 **007 Sweat Rêver Paris S (vendu 12/12 02h07, 8,24 €) : COLIS À ENVOYER.** Avant : (147 Russell Athletic expédié, constaté 11/12 ; 221 Pull de Noël expédié). (04/12 : 144, 218, 220, 027 tous « colis envoyé ».)
 
 ## Vestiaire Collective
+- **21/12 : 075 (74171142) RETIRÉ (vendu sur Vinted). 28 en vente.**
 - **19/12 soir : 2 dépôts (243, 240) → 29 en vente (en vérification).**
 - **19/12 : 140 (74470662) VENDU sur Vestiaire 42 € ; 022 (74470776) RETIRÉ (vendu sur Vinted). 27 en vente.**
 ### Déposés le 19/12 (soir)
