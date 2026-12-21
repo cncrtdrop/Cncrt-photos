@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 21/12/2026 (passe quotidienne)
+# État CNCRT DROP — mis à jour le 21/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -53,6 +53,16 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Publiées le 21/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261221soir2 ; dossier HP 130bis écrit)
+- Suppression croisée : aucune nouvelle vente (Vinted : dernière = 075 du 20/12, désormais expédiée ; aucune annonce fermée inconnue ; Vestiaire : 28 en vente, 3 vendus, inchangé).
+- 205 Sacoche Lancel x Roland Garros 9,24 — 19h47 — items/11289204311 (Hommes > Sacs à bandoulière ; Marron + Jaune ; Toile ; Petit). **Supprimée par Guillaume à 19h55 → STAND-BY** (revoit sa DA ; ne republier ni Vinted ni Vestiaire sans son feu vert). Excel « À republier » + note stand-by ; dossier resté dans En stock.
+- 130bis T-shirt Nike bordeaux M 3,24 — 20h09 — items/11289409949 (bouche-trou réserve été : aucun article automne-hiver dû ; Hommes > T-shirts ; « T-shirts imprimés » n'existe plus ; Bordeaux ; matière vide ; Petit). Reste sur Vestiaire 74813715. Ancien En stock\130bis_… à mettre à la corbeille.
+- Prix changé par Guillaume (Excel à jour) : 234 K-Way 19,24 → 17,24.
+- Vestiaire : aucun dépôt (205 en stand-by ; 130bis déjà en ligne).
+- Astuce formulaire : les listes État / Taille / Couleur / Matière ne s'ouvrent qu'avec un vrai clic (pas en JS) ; l'option se choisit ensuite en JS.
+- Réserve été restante : 109 (supprimée le 21/12 → pas avant le 24/12).
+- Prochains soirs : 22/12 080 19h46 · 160 20h22 ; 23/12 192 19h39 ; 24/12 139 19h37 ; 26/12 004 19h34 · 071 20h18.
 
 ## Passe quotidienne 21/12 (4 actions Vinted ; veille 3 ; Excel + Journal à jour : Inventaire_v20261221 ; dossiers HP écrits)
 - Vente Vinted (1 nouvelle) : **075 Coupe-vent Adidas Ventex 13,00 €** (offre, 20/12 22h07, 2 h après sa republication, bordereau envoyé) → **COLIS À ENVOYER : 075**. 118 et 022 expédiés. Vestiaire : aucune vente (3 vendus) ; 1 offre reçue sur 240 Obey, offres actives sur Schott 188 et Boss 212.
