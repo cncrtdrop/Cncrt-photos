@@ -2,6 +2,9 @@
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
+## 21/12 midi
+- **239 Veste Ultras Marseille** : les 15 photos remplacées sur l'annonce en ligne (items/11217238661) par le zip ChatGPT de Guillaume (fond béton) ; photo 10 redressée. Prix/titre/champs inchangés. Anciennes photos : _originaux/239_avant_chatgpt.
+
 ## RÈGLES PERMANENTES (à respecter dans toute conversation et toute tâche)
 - **PHOTOS DÉTOURÉES PAR CHATGPT (Guillaume 21/12)** : Guillaume fait désormais le détourage/fond avec ChatGPT et envoie un ZIP par article (en pièce jointe dans la conversation). Ces photos sont DÉFINITIVES : NE PAS repasser fond_photos.py ni eclairer.py, ne pas recadrer ; SEULE exception : redresser une photo couchée ou à l envers (rotation par 90° pour la remettre à l endroit, en portrait si le vêtement est vertical — Guillaume 21/12), sans rien couper ; seulement dézipper, garder l'ordre du zip (nom de fichier), format_photos.py (≤1600 px, sans métadonnées), vérifier qu'aucune photo n'est abîmée, puis circuit normal (annonce proposée, dossier dépôt <réf>/, a_publier.json, Excel). fond_photos.py ne sert plus que si Guillaume envoie des photos brutes et le demande.
 - **Colis (Guillaume 19/12)** : un sweat fin/léger (pas épais) = **Petit**, pas Moyen. Moyen seulement pour les pièces épaisses (gros sweats, vestes, parkas, jeans).
