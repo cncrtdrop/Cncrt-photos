@@ -2,6 +2,9 @@
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
+## 22/12 00h
+- **240 Sweat Obey** : 11 anciennes photos remplacées en ligne (items/11269532704) par les 10 photos ChatGPT ; photo 10 redressée. Champs inchangés. Anciennes : _originaux/240_avant_chatgpt.
+
 ## 21/12 midi
 - **205 Sacoche Lancel : STAND-BY** (Guillaume 21/12 19h55, il a supprimé l'annonce et revoit sa DA). Ne pas publier, ni sur Vinted ni sur Vestiaire, jusqu'à son feu vert.
 - **239 Veste Ultras Marseille** : les 15 photos remplacées sur l'annonce en ligne (items/11217238661) par le zip ChatGPT de Guillaume (fond béton) ; photo 10 redressée. Prix/titre/champs inchangés. Anciennes photos : _originaux/239_avant_chatgpt.
