@@ -1002,9 +1002,10 @@
   "prix": 9.24,
   "colis": "Petit",
   "republication": true,
-  "publier_le": "2026-12-21 19h48",
+  "publier_le": null,
   "prix_achat": 2,
-  "notes": "Supprimée le 17/12 par la passe quotidienne (<30 vues après 25 j : 7 vues, 2 fav ; ancienne annonce 10929712725, 404 vérifié). 205r : 2e photo en 1re. Vestiaire : dimensions manquantes."
+  "notes": "Supprimée le 17/12 par la passe quotidienne (<30 vues après 25 j : 7 vues, 2 fav ; ancienne annonce 10929712725, 404 vérifié). 205r : 2e photo en 1re. Vestiaire : dimensions manquantes. | STAND-BY 21/12 19h55 (Guillaume a supprimé l'annonce, il revoit sa DA) : NE PAS publier, ne pas déposer sur Vestiaire, attendre son feu vert.",
+  "standby": true
  },
  {
   "ref": "130bis",
