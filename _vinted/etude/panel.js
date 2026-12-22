@@ -111,4 +111,23 @@ P.analyse = (tagA, tagB) => {
   }
   return { jours, vendeurs, rows };
 };
+
+// Agrégats : taux d'écoulement estimé = sorties hors republication x (ventes réelles du vendeur / ses sorties)
+// Les ventes confirmées par un avis comptent pour 1.
+P.agg = (tagA, tagB, minN = 50) => {
+  const { jours, vendeurs, rows } = P.analyse(tagA, tagB);
+  const ratio = {};
+  for (const v of vendeurs) { const s = v.sortis - v.republies; ratio[v.id] = (v.ventes == null || s <= 0) ? 0 : Math.min(1, v.ventes / s); }
+  const w = r => r.vendu ? 1 : (r.sorti && !r.repub ? ratio[r.v] : 0);
+  const med = a => { a = a.filter(x => x != null).sort((x, y) => x - y); return a.length ? a[Math.floor(a.length / 2)] : null; };
+  const grp = (keyf) => { const g = {}; for (const r of rows) { if (r.s === 'controle') continue; const k = keyf(r); if (k == null) continue; (g[k] = g[k] || []).push(r); }
+    return Object.entries(g).filter(([k, a]) => a.length >= minN).map(([k, a]) => ({ k, n: a.length, str: +(a.reduce((s, r) => s + w(r), 0) / a.length * 100).toFixed(1), prix: med(a.map(r => r.p)), fav: med(a.map(r => r.f)) })).sort((x, y) => y.str - x.str); };
+  const N = s => (s || '').toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');
+  const pb = p => p < 10 ? 'a <10' : p < 15 ? 'b 10-15' : p < 20 ? 'c 15-20' : p < 30 ? 'd 20-30' : p < 50 ? 'e 30-50' : 'f 50+';
+  const fb = f => f === 0 ? 'a 0' : f <= 2 ? 'b 1-2' : f <= 5 ? 'c 3-5' : f <= 10 ? 'd 6-10' : 'e 11+';
+  const ctl = vendeurs.find(v => v.strate === 'controle');
+  return { jours: +jours.toFixed(1), vendeurs: vendeurs.length,
+    total: { n: rows.filter(r => r.s !== 'controle').length, sortis: vendeurs.reduce((s, v) => s + (v.strate !== 'controle' ? v.sortis : 0), 0), ventes: vendeurs.reduce((s, v) => s + (v.strate !== 'controle' && v.ventes > 0 ? v.ventes : 0), 0) },
+    controleCNCRT: ctl, parStrate: grp(r => r.s), parMarque: grp(r => N(r.br) || null), parPrix: grp(r => pb(r.p)), parFavoris: grp(r => fb(r.f)) };
+};
 })();
