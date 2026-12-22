@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 21/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 22/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -56,6 +56,14 @@
 - Sélection des articles à publier : comparer la DATE de « publier_le » (format « AAAA-MM-JJ HHhMM »), pas la chaîne entière.
 
 - RANGEMENT SUR LE HP (oublié par les tâches jusqu'au 28/11) : après chaque publication, écrire avec device_commit_files `C:\Users\guillaume\Documents\CNCRT_DROP\En ligne\<réf>_<slug titre 45 car>\` annonce.txt (réf, titre, marque, catégorie, taille, état, prix, lien) + photos.zip (photos GitHub) et mettre la colonne T de l'Excel à ce chemin ; après chaque vente, même chose dans `Vendus\<réf>_<slug>\`. Le 28/11 : dossiers 202-217 créés (203 206 213 214 215 dans Vendus) ; colonne T à jour. 066 070 158 179 rangés dans Vendus et doublons 007 020 022 193 195 mis à la corbeille (28/11, via l'Explorateur en computer use : seul le clic est permis ; « Couper/Coller » ne marche pas → copier avec device_commit_files puis bouton Supprimer). Colonne T à jour.
+
+## Publiées le 22/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261222soir ; dossiers HP écrits)
+- Suppression croisée : **vente Vinted 081 Hoodie Wrüng couronne XL 12,24 €** (22/12 13h02 ; bordereau envoyé → COLIS À ENVOYER) → Wrüng refusé par Vestiaire, rien à retirer ; Excel Vendu, dossier HP Vendus\081_Hoodie-Wrung-crown-vert-XL (ancien En ligne\081_… et En stock\081_… à mettre à la corbeille). Vestiaire : 27 en vente (28 le 21/12), 3 vendus inchangé → aucune nouvelle vente.
+- 080 Coupe-vent Nike vintage Y2K L 19,24 — 19h46 — items/11297715038 (Vestes coupe-vent ; Jaune + Marine (couleurs Vinted) ; Bon état ; matière vide ; Petit). Reste sur Vestiaire 74470865.
+- 160 Blouson Reebok vintage Y2K XL 19,24 — 20h22 — items/11298026340 (Vestes coupe-vent ; Marine + Blanc ; Très bon état ; Moyen présélectionné → Petit selon a_publier.json). Pas de Vestiaire (retiré par Guillaume, ne pas redéposer).
+- Vestiaire : aucun dépôt. L'extension Chrome a cessé de répondre en fin de passe (profil non relu après la 1re lecture).
+- Anciens dossiers En stock\080_… et En stock\160_… à mettre à la corbeille.
+- Prochains soirs : 23/12 192 19h39 ; 24/12 139 19h37 (+ 109 réserve été possible dès le 24/12) ; 26/12 004 19h34 · 071 20h18.
 
 ## Publiées le 21/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261221soir2 ; dossier HP 130bis écrit)
 - Suppression croisée : aucune nouvelle vente (Vinted : dernière = 075 du 20/12, désormais expédiée ; aucune annonce fermée inconnue ; Vestiaire : 28 en vente, 3 vendus, inchangé).
@@ -471,6 +479,7 @@ Excel à jour : Inventaire_v20261125 (vues/favoris rafraîchis).
 Après publication : `python3 mark_online.py src dst ref url [repub]` si la ligne existe dans l'Excel ; sinon créer la ligne (copier le style de la dernière ligne, formules Marge et Jours en ligne) + ligne Journal.
 
 ## Colis
+**22/12 : 081 Hoodie Wrüng XL (vendu 22/12, 12,24 €) : COLIS VINTED À ENVOYER (bordereau envoyé).**
 **21/12 : 075 Coupe-vent Adidas Ventex (vendu 20/12, 13,00 €) : COLIS VINTED À ENVOYER. 118 et 022 : expédiés.**
 **19/12 : 118 Polo Ecko (vendu 18/12, 4,50 €) · 022 Veste Diesel (19/12, 12,00 €) : COLIS VINTED À ENVOYER (bordereaux envoyés). 140 T-shirt Nike x Stüssy : COLIS VESTIAIRE À ENVOYER avant le 25/12 (étiquette dans l'espace vendeur Vestiaire, 42 €).**
 **17/12 : 191 Surchemise Gotcha (vendu 17/12, 15,00 €) · 183 Maillot Lakers (17/12, 3,24 €) · 204 Hoodie Le Coq Sportif (16/12, 4,00 €) : COLIS À ENVOYER (bordereaux envoyés).** 237 Parka Scott : déjà expédiée.
