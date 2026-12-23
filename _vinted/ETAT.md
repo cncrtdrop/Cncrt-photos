@@ -568,3 +568,5 @@ Fait le 28/11 pour la 139 : 14 photos dans `139r/` et `En ligne\139_Veste-matela
 - Relevés : J0 = 22/12 ; J3 = 25/12 ; J7 = 29/12 ; J14 = 05/01 (tâches programmées vers 14h).
 - RÈGLES DE SÉCURITÉ : 1 requête toutes les 5-9 s, uniquement API wardrobe/users/user_feedbacks ; JAMAIS de pages d'annonces une par une (le 22/12, ~300 pages d'annonces rapides = blocage 429 temporaire). Arrêt immédiat au premier 429/403, ne pas relancer le jour même.
 - Niche selon Guillaume : PAS LSA ni Narkotic ; OUI Patta, Fleurs de Bagne, Avirex (mais Avirex a ~108 nouvelles annonces/jour = offre large).
+- 22/12 16h46 : relevé J0 FAIT sans blocage. Panel 150 vendeurs (60 niche, 90 général ; 83 FR, 25 IT, 15 DE, 13 ES, 7 NL…), médiane 89 articles en ligne et 190 ventes, + CNCRT en contrôle. 7 903 annonces suivies. Tâches programmées : J3 25/12 14h07, J7 29/12 14h13 (premiers résultats dans le doc), J14 05/01 14h19 (avis + résultats finaux).
+- Limite connue : Fleurs de Bagne et Patta n'ont fourni aucun vendeur éligible au panel ; les mesures par marque de niche seront minces, les mesures par strate/prix/favoris seront solides.
