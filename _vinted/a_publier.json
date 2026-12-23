@@ -16,11 +16,11 @@
   "colis": "Petit",
   "republication": true,
   "publier_le": null,
-  "notes": "Supprimée le 25/11 (16 vues, 1 favori en 85 j ; ancienne annonce 9858528756). Achat 7 €. | Non publiée le 26/11 (pas de tâche du soir) → reprogrammée 2026-11-27 20h52. | Décalée au 29/11 20h05 pour laisser la place au nouvel article 217 le 27/11. | 29/11 : mis en RÉSERVE (article d'été) — ne sortir qu'en bouche-trou, voir ETAT. | 30/11 : publié en bouche-trou (aucun article automne-hiver prévu). | Supprimée le 23/12 (7 vues, 1 favori(s), 23 j ; ancienne annonce 11036546522) ; photos 2e en 1re dans 037r.",
+  "notes": "Supprimée le 25/11 (16 vues, 1 favori en 85 j ; ancienne annonce 9858528756). Achat 7 €. | Non publiée le 26/11 (pas de tâche du soir) → reprogrammée 2026-11-27 20h52. | Décalée au 29/11 20h05 pour laisser la place au nouvel article 217 le 27/11. | 29/11 : mis en RÉSERVE (article d'été) — ne sortir qu'en bouche-trou, voir ETAT. | 30/11 : publié en bouche-trou (aucun article automne-hiver prévu). | Supprimée le 23/12 (7 vues, 1 favori(s), 23 j ; ancienne annonce 11036546522) ; photos 2e en 1re dans 037r. | 23/12 soir : publie_le_reel/lien renommés en ancien_* pour que la republication soit sélectionnée.",
   "reserve": "été",
-  "publie_le_reel": "2026-11-30 19h28",
-  "lien": "https://www.vinted.fr/items/11036546522",
-  "vestiaire": "74444695 (30 €, 30/11)"
+  "vestiaire": "74444695 (30 €, 30/11)",
+  "ancien_publie_le_reel": "2026-11-30 19h28",
+  "ancien_lien": "https://www.vinted.fr/items/11036546522"
  },
  {
   "ref": "185",
@@ -104,11 +104,11 @@
   "colis": "Petit",
   "republication": true,
   "publier_le": null,
-  "notes": "Supprimée le 25/11 (25 vues, 3 favoris en 89 j ; ancienne annonce 9809418798). Achat 5 €. | Non publiée le 26/11 (pas de tâche du soir) → reprogrammée 2026-11-28 20h53. | 29/11 : mis en RÉSERVE (article d'été) — ne sortir qu'en bouche-trou, voir ETAT. | 30/11 : publié en bouche-trou (aucun article automne-hiver prévu). | Supprimée le 23/12 (20 vues, 2 favori(s), 23 j ; ancienne annonce 11036741773) ; photos 2e en 1re dans 047r.",
+  "notes": "Supprimée le 25/11 (25 vues, 3 favoris en 89 j ; ancienne annonce 9809418798). Achat 5 €. | Non publiée le 26/11 (pas de tâche du soir) → reprogrammée 2026-11-28 20h53. | 29/11 : mis en RÉSERVE (article d'été) — ne sortir qu'en bouche-trou, voir ETAT. | 30/11 : publié en bouche-trou (aucun article automne-hiver prévu). | Supprimée le 23/12 (20 vues, 2 favori(s), 23 j ; ancienne annonce 11036741773) ; photos 2e en 1re dans 047r. | 23/12 soir : publie_le_reel/lien renommés en ancien_* pour que la republication soit sélectionnée.",
   "reserve": "été",
-  "publie_le_reel": "2026-11-30 19h42",
-  "lien": "https://www.vinted.fr/items/11036741773",
-  "vestiaire": "74445181 (30 €, 30/11)"
+  "vestiaire": "74445181 (30 €, 30/11)",
+  "ancien_publie_le_reel": "2026-11-30 19h42",
+  "ancien_lien": "https://www.vinted.fr/items/11036741773"
  },
  {
   "ref": "081",
@@ -189,10 +189,10 @@
   "colis": "Moyen",
   "republication": true,
   "publier_le": "2026-12-27 19h43",
-  "notes": "Supprimée le 28/11 (18 vues, 4 favoris en 43 j ; ancienne annonce 10404690835). Achat 0 €. ATTENTION : la taille était vide dans le formulaire → bien choisir XS. | Publication à midi le dimanche 29/11 (demande de Guillaume), faite depuis la conversation. | Supprimée le 23/12 (4 vues, 0 favori(s), 24 j ; ancienne annonce 11014478377) ; photos 2e en 1re dans 088r.",
-  "publie_le_reel": "2026-11-29 12h23",
-  "lien": "https://www.vinted.fr/items/11014478377",
-  "reserve": null
+  "notes": "Supprimée le 28/11 (18 vues, 4 favoris en 43 j ; ancienne annonce 10404690835). Achat 0 €. ATTENTION : la taille était vide dans le formulaire → bien choisir XS. | Publication à midi le dimanche 29/11 (demande de Guillaume), faite depuis la conversation. | Supprimée le 23/12 (4 vues, 0 favori(s), 24 j ; ancienne annonce 11014478377) ; photos 2e en 1re dans 088r. | 23/12 soir : publie_le_reel/lien renommés en ancien_* pour que la republication soit sélectionnée.",
+  "reserve": null,
+  "ancien_publie_le_reel": "2026-11-29 12h23",
+  "ancien_lien": "https://www.vinted.fr/items/11014478377"
  },
  {
   "ref": "144",
@@ -1079,13 +1079,15 @@
   "taille": "XS",
   "etat": "Très bon état",
   "couleur": "Noir + Gris",
-  "categorie": "Hommes > Vêtements > Hauts et t-shirts > T-shirts > T-shirts imprimés",
+  "categorie": "Hommes > Vêtements > Hauts et t-shirts > T-shirts > T-shirts à manches longues",
   "prix": 5.24,
   "colis": "Petit",
   "republication": true,
   "publier_le": "2026-12-23 19h39",
   "prix_achat": 0.5,
-  "notes": "Supprimée le 19/12 par la passe quotidienne (<30 vues après 26 j : 6 vues, 1 fav ; ancienne annonce 10943898841). 192r : 2e photo en 1re. Vestiaire 74737663 jamais visible."
+  "notes": "Supprimée le 19/12 par la passe quotidienne (<30 vues après 26 j : 6 vues, 1 fav ; ancienne annonce 10943898841). 192r : 2e photo en 1re. Vestiaire 74737663 jamais visible. | Republiée le 23/12 19h39 (T-shirts à manches longues ; Noir + Gris). Vestiaire : pas de redépôt (74737663 jamais visible, statut inconnu).",
+  "publie_le_reel": "2026-12-23 19h39",
+  "lien": "https://www.vinted.fr/items/11305205214"
  },
  {
   "ref": "240",

@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 23/12/2026 (passe quotidienne)
+# État CNCRT DROP — mis à jour le 23/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -11,6 +11,14 @@
 - Vestiaire : aucun dépôt (aucun candidat : marques refusées ou déjà en ligne ; 020 brouillon jamais visible).
 - Prochains candidats suppression : 196 lot (39 vues, 24 j) et 095 Kaotiko (46 vues) non éligibles (>30 vues) ; 190 Petrol (0 vue, 16 j) dès 29/12 ; 020 031 032 (12 j) dès 02/01.
 - Prochains soirs : 23/12 192 19h39 ; 24/12 139 19h37 (+ 109 réserve été possible) ; 26/12 004 19h34 · 071 20h18 ; 27/12 088 19h43.
+
+## Publiée le 23/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261223soir ; dossier HP écrit)
+- Suppression croisée : aucune nouvelle vente (Vinted : dernière = 081 du 22/12 ; aucune annonce fermée inconnue. Vestiaire : 27 en vente, 3 vendus, inchangé).
+- 192 T-shirt manches longues réversible Levi's Red Tab XS 5,24 — 19h39 — items/11305205214 (Hommes > T-shirts > T-shirts à manches longues ; Noir + Gris ; Très bon état ; matière vide ; Petit). Dossier HP En ligne\192_T-shirt-manches-longues-reversible-Levis-Red (ancien En stock\192_… à mettre à la corbeille).
+- Vestiaire : pas de dépôt. 192 : ancien dépôt 74737663 jamais visible (l'URL redirige vers la catégorie garçon-enfant Levi's) → statut inconnu, pas de redépôt pour éviter un doublon.
+- a_publier.json : 088, 037, 047 avaient encore « publie_le_reel » de leur ancienne publication → renommé en ancien_publie_le_reel/ancien_lien, sinon la tâche du soir les ignorait (088 le 27/12 19h43).
+- Le dossier CNCRT_DROP n'était plus connecté à la session : accès redemandé et accordé à 19h39.
+- Prochains soirs : 24/12 139 19h37 (+ 109 réserve été possible) ; 26/12 004 19h34 · 071 20h18 ; 27/12 088 19h43.
 
 ## 22/12 00h
 - **240 Sweat Obey** : 11 anciennes photos remplacées en ligne (items/11269532704) par les 10 photos ChatGPT ; photo 10 redressée. Champs inchangés. Anciennes : _originaux/240_avant_chatgpt.
