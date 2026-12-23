@@ -126,8 +126,15 @@ P.agg = (tagA, tagB, minN = 50) => {
   const pb = p => p < 10 ? 'a <10' : p < 15 ? 'b 10-15' : p < 20 ? 'c 15-20' : p < 30 ? 'd 20-30' : p < 50 ? 'e 30-50' : 'f 50+';
   const fb = f => f === 0 ? 'a 0' : f <= 2 ? 'b 1-2' : f <= 5 ? 'c 3-5' : f <= 10 ? 'd 6-10' : 'e 11+';
   const ctl = vendeurs.find(v => v.strate === 'controle');
+  // Époque : une même marque mélange pièces vintage recherchées et production récente sans intérêt (Chevignon, Avirex…)
+  const titre = {}; { const d = P.load(); for (const v of Object.values(d.snaps[tagA].v)) for (const i of v.it) titre[i[0]] = i[4]; }
+  const VINT = /vintage|\b(19)?[5-9]0'?s\b|ann[ée]es?\s?[5-9]0|\b19[5-9]\d\b|y2k|made in (usa|u\.s\.a|italy|england|uk)|fabriqu[ée]e? en (italie|france)|old ?school|r[ée]tro|archive|deadstock/i;
+  const ep = r => VINT.test(titre[r.id] || '') ? 'vintage' : 'recent';
+  const parMarqueVintage = grp(r => ep(r) === 'vintage' ? (N(r.br) || null) : null);
+  const parMarqueRecent = grp(r => ep(r) === 'recent' ? (N(r.br) || null) : null);
+  const parEpoque = grp(r => ep(r));
   return { jours: +jours.toFixed(1), vendeurs: vendeurs.length,
     total: { n: rows.filter(r => r.s !== 'controle').length, sortis: vendeurs.reduce((s, v) => s + (v.strate !== 'controle' ? v.sortis : 0), 0), ventes: vendeurs.reduce((s, v) => s + (v.strate !== 'controle' && v.ventes > 0 ? v.ventes : 0), 0) },
-    controleCNCRT: ctl, parStrate: grp(r => r.s), parMarque: grp(r => N(r.br) || null), parPrix: grp(r => pb(r.p)), parFavoris: grp(r => fb(r.f)) };
+    controleCNCRT: ctl, parStrate: grp(r => r.s), parMarque: grp(r => N(r.br) || null), parEpoque, parMarqueVintage, parMarqueRecent, parPrix: grp(r => pb(r.p)), parFavoris: grp(r => fb(r.f)) };
 };
 })();
