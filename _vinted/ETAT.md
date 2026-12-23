@@ -1,6 +1,16 @@
-# État CNCRT DROP — mis à jour le 22/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 23/12/2026 (passe quotidienne)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
+
+## Passe quotidienne 23/12 (4 actions Vinted ; veille 0 (pas de passe le 22/12) ; Excel + Journal à jour : Inventaire_v20261223 ; dossiers HP écrits)
+- Ventes : aucune nouvelle (Vinted : dernière = 081 du 22/12, bordereau envoyé ; 075 désormais expédiée ; aucune annonce fermée inconnue. Vestiaire : 27 en vente, 3 vendus, rien dans /listings) → aucune suppression croisée.
+- **8 annonces Vinted introuvables (404, absentes de la garde-robe, non vendues, pas supprimées par nous)** : 106 Adidas (11062672666), 150 Benetton (10943578051), 185 New Era (11037004662), 186 Le Coq Sportif bas (10599570520), 194 béret (10432516844), 225 Aigle (11128871814), 236 Redskins (11228525683), 238 ADN (11229003736) → Excel « Retiré » (comme 216), signalé à Guillaume ; NE PAS republier sans son avis. Elles restent sur Vestiaire si elles y sont (106 74532262, 185 74445814, 186/225/236 jamais visibles).
+- Prix changés par Guillaume (respectés, Excel à jour) : **189 Tommy 12,24 → 9,24 · 202 Quiksilver 11,24 → 9,24**. Vues/favoris rafraîchis. NB : sur Vestiaire plusieurs prix ont baissé (130bis 19 €, 109 25 €, 227 25 €, 224 48 €) — pas par nous.
+- Baisses : aucune éligible (005 169 083 234 prix Guillaume ; 049 097 déjà baissés ; autres <5 fav).
+- Suppressions (vrai clic + confirmation + 404 vérifié) : **131 Aidek** (19 vues, 5 fav ; baisse 15/12 + 7 j) · **088 Reebok x La Haine** (4 vues, 24 j ; reste sur Vestiaire 74382033) · **037 Lacoste** (7 vues, 23 j ; reste sur Vestiaire 74444695) · **047 DC Shoes** (20 vues, 23 j ; reste sur Vestiaire 74445181). Photos 037r 047r 088r 131r : 2e en 1re. Dossiers HP dans En stock\ (anciens En ligne\037_… 047_… 088_… 131_… à mettre à la corbeille). a_publier.json : **088 le 27/12 19h43** ; 037, 047, 131 en réserve été.
+- Vestiaire : aucun dépôt (aucun candidat : marques refusées ou déjà en ligne ; 020 brouillon jamais visible).
+- Prochains candidats suppression : 196 lot (39 vues, 24 j) et 095 Kaotiko (46 vues) non éligibles (>30 vues) ; 190 Petrol (0 vue, 16 j) dès 29/12 ; 020 031 032 (12 j) dès 02/01.
+- Prochains soirs : 23/12 192 19h39 ; 24/12 139 19h37 (+ 109 réserve été possible) ; 26/12 004 19h34 · 071 20h18 ; 27/12 088 19h43.
 
 ## 22/12 00h
 - **240 Sweat Obey** : 11 anciennes photos remplacées en ligne (items/11269532704) par les 10 photos ChatGPT ; photo 10 redressée. Champs inchangés. Anciennes : _originaux/240_avant_chatgpt.
@@ -479,6 +489,7 @@ Excel à jour : Inventaire_v20261125 (vues/favoris rafraîchis).
 Après publication : `python3 mark_online.py src dst ref url [repub]` si la ligne existe dans l'Excel ; sinon créer la ligne (copier le style de la dernière ligne, formules Marge et Jours en ligne) + ligne Journal.
 
 ## Colis
+**23/12 : 081 Hoodie Wrüng XL : COLIS VINTED TOUJOURS À ENVOYER (bordereau envoyé). 075 : expédié.**
 **22/12 : 081 Hoodie Wrüng XL (vendu 22/12, 12,24 €) : COLIS VINTED À ENVOYER (bordereau envoyé).**
 **21/12 : 075 Coupe-vent Adidas Ventex (vendu 20/12, 13,00 €) : COLIS VINTED À ENVOYER. 118 et 022 : expédiés.**
 **19/12 : 118 Polo Ecko (vendu 18/12, 4,50 €) · 022 Veste Diesel (19/12, 12,00 €) : COLIS VINTED À ENVOYER (bordereaux envoyés). 140 T-shirt Nike x Stüssy : COLIS VESTIAIRE À ENVOYER avant le 25/12 (étiquette dans l'espace vendeur Vestiaire, 42 €).**
@@ -487,6 +498,7 @@ Après publication : `python3 mark_online.py src dst ref url [repub]` si la lign
 **007 Sweat Rêver Paris S (vendu 12/12 02h07, 8,24 €) : COLIS À ENVOYER.** Avant : (147 Russell Athletic expédié, constaté 11/12 ; 221 Pull de Noël expédié). (04/12 : 144, 218, 220, 027 tous « colis envoyé ».)
 
 ## Vestiaire Collective
+- **23/12 : 27 en vente, 3 vendus (inchangé).**
 - **21/12 : 075 (74171142) RETIRÉ (vendu sur Vinted). 28 en vente.**
 - **19/12 soir : 2 dépôts (243, 240) → 29 en vente (en vérification).**
 - **19/12 : 140 (74470662) VENDU sur Vestiaire 42 € ; 022 (74470776) RETIRÉ (vendu sur Vinted). 27 en vente.**

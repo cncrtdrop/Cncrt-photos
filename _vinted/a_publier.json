@@ -16,7 +16,7 @@
   "colis": "Petit",
   "republication": true,
   "publier_le": null,
-  "notes": "Supprimée le 25/11 (16 vues, 1 favori en 85 j ; ancienne annonce 9858528756). Achat 7 €. | Non publiée le 26/11 (pas de tâche du soir) → reprogrammée 2026-11-27 20h52. | Décalée au 29/11 20h05 pour laisser la place au nouvel article 217 le 27/11. | 29/11 : mis en RÉSERVE (article d'été) — ne sortir qu'en bouche-trou, voir ETAT. | 30/11 : publié en bouche-trou (aucun article automne-hiver prévu).",
+  "notes": "Supprimée le 25/11 (16 vues, 1 favori en 85 j ; ancienne annonce 9858528756). Achat 7 €. | Non publiée le 26/11 (pas de tâche du soir) → reprogrammée 2026-11-27 20h52. | Décalée au 29/11 20h05 pour laisser la place au nouvel article 217 le 27/11. | 29/11 : mis en RÉSERVE (article d'été) — ne sortir qu'en bouche-trou, voir ETAT. | 30/11 : publié en bouche-trou (aucun article automne-hiver prévu). | Supprimée le 23/12 (7 vues, 1 favori(s), 23 j ; ancienne annonce 11036546522) ; photos 2e en 1re dans 037r.",
   "reserve": "été",
   "publie_le_reel": "2026-11-30 19h28",
   "lien": "https://www.vinted.fr/items/11036546522",
@@ -104,7 +104,7 @@
   "colis": "Petit",
   "republication": true,
   "publier_le": null,
-  "notes": "Supprimée le 25/11 (25 vues, 3 favoris en 89 j ; ancienne annonce 9809418798). Achat 5 €. | Non publiée le 26/11 (pas de tâche du soir) → reprogrammée 2026-11-28 20h53. | 29/11 : mis en RÉSERVE (article d'été) — ne sortir qu'en bouche-trou, voir ETAT. | 30/11 : publié en bouche-trou (aucun article automne-hiver prévu).",
+  "notes": "Supprimée le 25/11 (25 vues, 3 favoris en 89 j ; ancienne annonce 9809418798). Achat 5 €. | Non publiée le 26/11 (pas de tâche du soir) → reprogrammée 2026-11-28 20h53. | 29/11 : mis en RÉSERVE (article d'été) — ne sortir qu'en bouche-trou, voir ETAT. | 30/11 : publié en bouche-trou (aucun article automne-hiver prévu). | Supprimée le 23/12 (20 vues, 2 favori(s), 23 j ; ancienne annonce 11036741773) ; photos 2e en 1re dans 047r.",
   "reserve": "été",
   "publie_le_reel": "2026-11-30 19h42",
   "lien": "https://www.vinted.fr/items/11036741773",
@@ -188,10 +188,11 @@
   "prix": 29.24,
   "colis": "Moyen",
   "republication": true,
-  "publier_le": "2026-11-29 12h23",
-  "notes": "Supprimée le 28/11 (18 vues, 4 favoris en 43 j ; ancienne annonce 10404690835). Achat 0 €. ATTENTION : la taille était vide dans le formulaire → bien choisir XS. | Publication à midi le dimanche 29/11 (demande de Guillaume), faite depuis la conversation.",
+  "publier_le": "2026-12-27 19h43",
+  "notes": "Supprimée le 28/11 (18 vues, 4 favoris en 43 j ; ancienne annonce 10404690835). Achat 0 €. ATTENTION : la taille était vide dans le formulaire → bien choisir XS. | Publication à midi le dimanche 29/11 (demande de Guillaume), faite depuis la conversation. | Supprimée le 23/12 (4 vues, 0 favori(s), 24 j ; ancienne annonce 11014478377) ; photos 2e en 1re dans 088r.",
   "publie_le_reel": "2026-11-29 12h23",
-  "lien": "https://www.vinted.fr/items/11014478377"
+  "lien": "https://www.vinted.fr/items/11014478377",
+  "reserve": null
  },
  {
   "ref": "144",
@@ -1273,5 +1274,25 @@
   "prix_achat": 7,
   "notes": "Supprimée le 21/12 par la passe quotidienne (<30 vues après 24 j : 8 vues, 1 fav ; ancienne annonce 10994035949). 109r : 2e photo en 1re. Réserve été (bouche-trou). Reste sur Vestiaire 74639635.",
   "reserve": "été"
+ },
+ {
+  "ref": "131",
+  "dossier_photos": "131r",
+  "n": 11,
+  "titre": "T-shirt Aidek Mabrouk noir et doré L",
+  "description": "T-shirt Aidek Mabrouk noir avec imprimé doré, à sortir pour les grandes occasions.",
+  "marque": "Aidek Mabrouk",
+  "taille": "L",
+  "etat": "Neuf sans étiquette",
+  "couleur": "Noir",
+  "couleur2": "Or",
+  "categorie": "Hommes > Hauts et t-shirts > T-shirts",
+  "matiere": "Coton",
+  "prix": 7.24,
+  "colis": "Petit",
+  "republication": true,
+  "publier_le": null,
+  "reserve": "été",
+  "notes": "Supprimée le 23/12 (19 vues, 5 favoris, 26 j ; baisse unique 9,24 → 7,24 le 15/12 + 7 j ; ancienne annonce 10994179028). Achat 3 €. PLUS JAMAIS DE BAISSE. Photos 2e en 1re dans 131r. Vestiaire : Aidek Mabrouk refusée."
  }
 ]
