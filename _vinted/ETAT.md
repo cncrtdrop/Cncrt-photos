@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 23/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 24/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 
@@ -11,6 +11,13 @@
 - Vestiaire : aucun dépôt (aucun candidat : marques refusées ou déjà en ligne ; 020 brouillon jamais visible).
 - Prochains candidats suppression : 196 lot (39 vues, 24 j) et 095 Kaotiko (46 vues) non éligibles (>30 vues) ; 190 Petrol (0 vue, 16 j) dès 29/12 ; 020 031 032 (12 j) dès 02/01.
 - Prochains soirs : 23/12 192 19h39 ; 24/12 139 19h37 (+ 109 réserve été possible) ; 26/12 004 19h34 · 071 20h18 ; 27/12 088 19h43.
+
+## Publiée le 24/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261224soir ; dossier HP écrit)
+- Suppression croisée : aucune nouvelle vente (Vinted : dernière = 081 du 22/12 ; aucune annonce fermée inconnue. Vestiaire : 27 en vente, 3 vendus, inchangé).
+- 139 Blouson matelassé à capuche Wrüng gris L 19,24 — 19h37 — items/11310826255 (Hommes > Vestes matelassées ; marque Wrung ; Gris ; Très bon état ; Polyester ; Grand présélectionné après le prix → Moyen). Dossier HP En ligne\139_Veste-matelassee-Wrung-grise-L (ancien En stock\139_… à mettre à la corbeille).
+- Pas de bouche-trou réserve été (un article automne-hiver était prévu). Vestiaire : pas de dépôt (Wrüng refusé).
+- Dossier CNCRT_DROP de nouveau déconnecté : accès redemandé et accordé à 19h38.
+- Prochains soirs : 26/12 004 19h34 · 071 20h18 ; 27/12 088 19h43.
 
 ## Publiée le 23/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261223soir ; dossier HP écrit)
 - Suppression croisée : aucune nouvelle vente (Vinted : dernière = 081 du 22/12 ; aucune annonce fermée inconnue. Vestiaire : 27 en vente, 3 vendus, inchangé).
