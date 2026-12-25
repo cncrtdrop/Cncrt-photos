@@ -1,6 +1,14 @@
-# État CNCRT DROP — mis à jour le 24/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 25/12/2026 (passe quotidienne)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
+
+## Passe quotidienne 25/12 (0 action Vinted ; veille 4 — rien d'éligible ; EXCEL NON MIS À JOUR : accès au dossier CNCRT_DROP refusé par le mode auto)
+- Accès au dossier CNCRT_DROP (et Downloads) refusé ce midi (mode auto) → Excel/Journal NON modifiés. À reporter à la prochaine passe : **081 Hoodie Wrüng XL désormais expédiée**. Vues/favoris non rafraîchis dans l'Excel.
+- Ventes : aucune nouvelle (Vinted : dernière = 081 du 22/12, expédiée ; aucune annonce fermée inconnue ; 45 annonces actives. Vestiaire : 27 en vente, 3 vendus, inchangé) → aucune suppression croisée.
+- Baisses : aucune éligible (≥5 fav >10 j : 234 005 169 083 prix Guillaume ; 049 déjà baissée jadis ; 192 160 trop récentes).
+- Suppressions : aucune (<30 vues >21 j : aucune ; 196 lot 39 vues, 095 47 vues, toutes les autres >30 vues).
+- Vestiaire : aucun dépôt (aucun candidat : marques refusées ou déjà en ligne ; 160 208 retirées par Guillaume ; 192 020 statut inconnu).
+- Prochains : 190 Petrol (0 vue, 18 j) supprimable dès 29/12 ; 020 031 032 dès 02/01. Soirs : 26/12 004 19h34 · 071 20h18 ; 27/12 088 19h43.
 
 ## Passe quotidienne 23/12 (4 actions Vinted ; veille 0 (pas de passe le 22/12) ; Excel + Journal à jour : Inventaire_v20261223 ; dossiers HP écrits)
 - Ventes : aucune nouvelle (Vinted : dernière = 081 du 22/12, bordereau envoyé ; 075 désormais expédiée ; aucune annonce fermée inconnue. Vestiaire : 27 en vente, 3 vendus, rien dans /listings) → aucune suppression croisée.
