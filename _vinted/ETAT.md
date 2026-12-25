@@ -1,6 +1,13 @@
-# État CNCRT DROP — mis à jour le 25/12/2026 (passe quotidienne)
+# État CNCRT DROP — mis à jour le 25/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
+
+## Publiée le 25/12 (tâche du soir, bouche-trou réserve été : aucun article automne-hiver dû ; Excel + Journal à jour : Inventaire_v20261225soir ; dossier HP écrit)
+- Suppression croisée : aucune nouvelle vente (Vinted : dernière = 081 du 22/12 ; aucune annonce fermée inconnue. Vestiaire : 27 en vente, 3 vendus, inchangé).
+- 109 Polo Adidas vintage années 90 vert logo brodé M 10,24 — 19h45 — items/11315523432 (Hommes > Polos ; adidas ; Vert foncé ; Bon état ; Coton ; Petit ; 16 photos 109r). Aucun doublon actif. Vestiaire : déjà en ligne 74639635 → pas de dépôt. Dossier HP En ligne\109_Polo-vintage-90s-Adidas-vert-M (ancien En stock\109_… à mettre à la corbeille).
+- 037 047 131 (supprimées 23/12) non publiées : délai de 3 jours → bouche-trou possible dès le 26/12 si besoin (mais 26/12 et 27/12 ont déjà un article automne-hiver).
+- Accès au dossier CNCRT_DROP redemandé et accordé à 19h24. Report de midi : 081 déjà « Vendu » dans l'Excel (expédiée).
+- Prochains soirs : 26/12 004 19h34 · 071 20h18 ; 27/12 088 19h43.
 
 ## Passe quotidienne 25/12 (0 action Vinted ; veille 4 — rien d'éligible ; EXCEL NON MIS À JOUR : accès au dossier CNCRT_DROP refusé par le mode auto)
 - Accès au dossier CNCRT_DROP (et Downloads) refusé ce midi (mode auto) → Excel/Journal NON modifiés. À reporter à la prochaine passe : **081 Hoodie Wrüng XL désormais expédiée**. Vues/favoris non rafraîchis dans l'Excel.
