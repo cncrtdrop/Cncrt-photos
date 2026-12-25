@@ -95,3 +95,23 @@ VC.measure = async () => {
 };
 VC.go2 = async () => { await VC.discover(); return VC.measure(); };
 })();
+// ---- Découverte élargie (26/12) : toutes gammes de prix, vendus ET en vente, par univers × catégorie (vêtements) ----
+(() => {
+const VC = window.VC;
+VC.discover3 = async () => {
+  const d = VC.load2(); let nouv = 0;
+  const add = (j, src) => { for (const b of (j.facets.fields.brand || [])) { if (!d.brands[b.id]) { d.brands[b.id] = { id: b.id, nom: b.name, src: [] }; nouv++; } } };
+  VC.state = { running: true, phase: 'discover3', i: 0, err: null, stop: false };
+  try {
+    for (const u of ['1', '2']) {
+      const base = { 'universe.id': [u], 'categoryLvl0.id': ['12'] };
+      const c = await VC.q(base, 1, ['categoryLvl1']); const cats = (c.facets.fields.categoryLvl1 || []).slice(0, 16).map(x => x.id);
+      for (const cat of cats) for (const pr of ['0-100', '100-500', '500+']) for (const so of ['1', '0']) {
+        add(await VC.q({ ...base, 'categoryLvl1.id': [cat], priceRange: [pr], sold: [so] }, 1, ['brand']), ''); VC.state.i++; VC.state.nouv = nouv; VC.save2(d);
+      }
+    }
+  } catch (e) { VC.state.err = String(e); }
+  VC.save2(d); VC.state.running = false; return nouv;
+};
+VC.go3 = async () => { await VC.discover3(); if (VC.state.stop) return VC.state; return VC.measure(); };
+})();
