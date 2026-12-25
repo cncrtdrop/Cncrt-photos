@@ -60,3 +60,38 @@ VC.table = (tag) => {
 };
 })();
 'vestiaire ok';
+// ---- Découverte (25/12) : marques remontées par Vestiaire lui-même (top vendus par univers × catégorie × gamme de prix) ----
+(() => {
+const VC = window.VC; const KEY2 = 'cncrtVestiaireDecouv';
+VC.load2 = () => { try { return JSON.parse(localStorage.getItem(KEY2)) || { brands: {}, m: {} }; } catch (e) { return { brands: {}, m: {} }; } };
+VC.save2 = d => { try { localStorage.setItem(KEY2, JSON.stringify(d)); } catch (e) {} };
+VC.discover = async () => {
+  const d = VC.load2(); const add = (j, src) => { for (const b of (j.facets.fields.brand || [])) { const x = d.brands[b.id] = d.brands[b.id] || { id: b.id, nom: b.name, src: [] }; if (x.src.length < 6) x.src.push(src); } };
+  VC.state = { running: true, phase: 'discover', i: 0, err: null };
+  const cats = {};
+  for (const u of ['1', '2']) {
+    const base = { 'universe.id': [u], 'categoryLvl0.id': ['12'] };
+    const c = await VC.q({ ...base, sold: ['1'] }, 1, ['brand', 'categoryLvl1']); add(c, 'u' + u); cats[u] = (c.facets.fields.categoryLvl1 || []).slice(0, 10).map(x => x.id);
+    for (const pr of ['0-100', '100-500']) { add(await VC.q({ ...base, sold: ['1'], priceRange: [pr] }, 1, ['brand']), 'u' + u + ' ' + pr); VC.state.i++; }
+    for (const cat of cats[u]) { add(await VC.q({ ...base, sold: ['1'], 'categoryLvl1.id': [cat], priceRange: ['0-100'] }, 1, ['brand']), 'u' + u + ' c' + cat); VC.state.i++; VC.save2(d); }
+  }
+  VC.save2(d); VC.state.running = false; return Object.keys(d.brands).length;
+};
+VC.measure = async () => {
+  const d = VC.load2(); const ids = Object.keys(d.brands); VC.state = { running: true, phase: 'measure', i: 0, n: ids.length, err: null, stop: false };
+  const fc = (j, f) => Object.fromEntries(((j.facets.fields[f]) || []).map(x => [x.id, x.count]));
+  const med = a => { a = a.sort((x, y) => x - y); return a.length ? a[Math.floor(a.length / 2)] : null; };
+  for (const id of ids) {
+    VC.state.i++; if (d.m[id]) continue;
+    try {
+      const F = { 'brand.id': [id], 'categoryLvl0.id': ['12'] };
+      const T = await VC.q(F, 1, ['sold', 'priceRange']);
+      const S = await VC.q({ ...F, sold: ['1'] }, 60, ['priceRange']);
+      d.m[id] = { nom: d.brands[id].nom, sold: fc(T, 'sold'), pr: fc(T, 'priceRange'), prS: fc(S, 'priceRange'), prixVendu: med(S.items.map(i => i.price.cents / 100)), likes: med(S.items.map(i => i.likes)) };
+      VC.save2(d);
+    } catch (e) { VC.state.err = String(e); if (VC.state.stop) break; }
+  }
+  VC.state.running = false; return VC.state;
+};
+VC.go2 = async () => { await VC.discover(); return VC.measure(); };
+})();
