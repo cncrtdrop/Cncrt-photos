@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide des marques Vestiaire</title>
+<meta name="claude:search" content="Guide de référence de près de 600 marques de vêtements sur Vestiaire Collective : pour chaque marque, la part des annonces vendues, le prix médian de vente et le détail par gamme de prix. On tape un nom de marque pour savoir tout de suite si elle se revend bien. Une liste triable avec une jauge horizontale par marque, façon instrument de mesure.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--panel:light-dark(#fff,#1e2023);--ink:light-dark(#111,#eceef0);--mute:light-dark(#5b5f66,#9aa0a8);--line:light-dark(#c9ccd1,#33363b);--acc:#ff4f00;--bar:light-dark(#111,#eceef0);--track:light-dark(#d6d8dc,#2b2e33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(22px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:500;font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 12px;letter-spacing:-.02em}
+.lead{max-width:68ch;margin:0;color:var(--mute)}
+.lead b{color:var(--ink);font-weight:500}
+.find{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin-top:22px}
+input,select,button{font:inherit;font-size:16px;color:var(--ink)}
+#q{width:100%;min-height:56px;padding:0 18px;font-size:20px;border:2px solid var(--ink);border-radius:10px;background:var(--panel)}
+#q:focus,select:focus,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+select{min-height:56px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips button{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;background:transparent;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+/* readout */
+#out{background:var(--panel);border-radius:14px;padding:clamp(18px,3vw,32px);margin-top:20px}
+.rtop{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px}
+.rname{font-size:clamp(26px,4vw,40px);font-weight:500;line-height:1.05;letter-spacing:-.01em}
+.verdict{font-weight:500}
+.big{font-size:clamp(56px,10vw,104px);font-weight:500;line-height:1;letter-spacing:-.04em}
+.big small{display:block;font-size:17px;letter-spacing:0;color:var(--mute);font-weight:400;margin-top:6px}
+.scale{position:relative;height:34px;margin:18px 0 4px}
+.scale .tr{position:absolute;left:0;right:0;top:14px;height:6px;background:var(--track);border-radius:3px}
+.scale .fill{position:absolute;left:0;top:14px;height:6px;background:var(--bar);border-radius:3px}
+.scale .pt{position:absolute;top:4px;width:4px;height:26px;margin-left:-2px;background:var(--acc);border-radius:2px}
+.scale .med{position:absolute;top:0;height:34px;border-left:2px dashed var(--mute)}
+.ticks{display:flex;justify-content:space-between;color:var(--mute);font-size:13px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 24px;margin-top:20px}
+.facts div{border-top:1px solid var(--line);padding-top:8px}
+.facts b{display:block;font-size:26px;font-weight:500;line-height:1.2}
+.facts span{color:var(--mute);font-size:14px}
+.gam{margin-top:18px}
+.gam h3,.notes h2,.list h2{font-size:16px;font-weight:500;margin:0 0 8px}
+.g{display:grid;grid-template-columns:8.5em minmax(0,1fr) 4.5em;gap:10px;align-items:center;padding:6px 0;font-size:15px}
+.g .lab{color:var(--mute)}
+.g .tk{height:10px;background:var(--track);border-radius:5px;position:relative}
+.g .tk i{position:absolute;left:0;top:0;bottom:0;background:var(--bar);border-radius:5px}
+.g .v{text-align:right;font-variant-numeric:tabular-nums}
+.empty{color:var(--mute)}
+/* list */
+.list{background:var(--panel)}
+.lhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px}
+.lhead span{color:var(--mute);font-size:14px}
+.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 3.6em 4.6em;gap:12px;align-items:center;width:100%;min-height:48px;padding:6px 4px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;cursor:pointer}
+.row:hover{background:light-dark(#f3f4f5,#25282c)}
+.row .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500}
+.row .tk{height:8px;background:var(--track);border-radius:4px;position:relative}
+.row .tk i{position:absolute;left:0;top:0;bottom:0;background:var(--bar);border-radius:4px}
+.row .tk em{position:absolute;top:-4px;height:16px;border-left:2px dashed var(--mute)}
+.row .pc{text-align:right;font-variant-numeric:tabular-nums;font-weight:500}
+.row .px{text-align:right;font-variant-numeric:tabular-nums;color:var(--mute);font-size:14px}
+.row.hot .pc{color:var(--acc)}
+.row.thin{opacity:.55}
+#more{margin-top:14px;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:22px;background:transparent;cursor:pointer}
+.notes{color:var(--mute);font-size:15px}
+.notes p{max-width:75ch;margin:0 0 10px}
+.notes b{color:var(--ink);font-weight:500}
+@media(max-width:600px){.find{grid-template-columns:1fr}.row{grid-template-columns:minmax(0,1fr) 3.4em 4.2em;row-gap:4px}.row .tk{grid-column:1/-1;grid-row:2}.g{grid-template-columns:8.2em minmax(0,1fr) 3.6em}}
+@media(prefers-reduced-motion:no-preference){.scale .fill,.scale .pt,.g .tk i{transition:all .25s}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<h1>Guide des marques Vestiaire</h1>
+<p class="lead">Près de 600 marques de vêtements mesurées les 25 et 26/12/2026. Le chiffre clé : la <b>part des annonces vendues</b>. La marque typique est à <b id="medTxt">14&nbsp;%</b> ; au-dessus de 30&nbsp;%, ça part vite ; sous 6&nbsp;%, presque rien ne part.</p>
+<div class="find">
+<input id="q" type="search" placeholder="Tapez une marque : margiela, barbour, girbaud…" autocomplete="off" aria-label="Rechercher une marque">
+<select id="sort" aria-label="Trier">
+<option value="p">Trier : mieux vendues</option>
+<option value="n">Trier : nom</option>
+<option value="v">Trier : plus d'annonces</option>
+<option value="x">Trier : prix de vente</option>
+</select>
+</div>
+<div class="chips" id="chips" role="group" aria-label="Gamme de prix"></div>
+<section id="out" aria-live="polite"></section>
+</div></header>
+
+<section class="band list"><div class="wrap">
+<div class="lhead"><h2 id="lt">Toutes les marques</h2><span>part vendue · prix médian vendu · ligne pointillée = marque typique</span></div>
+<div id="rows"><p class="empty">Chargement des marques…</p></div>
+<button id="more" hidden>Afficher plus</button>
+</div></section>
+
+<section class="band notes"><div class="wrap">
+<h2>Comment lire les chiffres</h2>
+<p><b>Part vendue</b> : sur toutes les annonces d'une marque visibles dans la recherche Vestiaire (vendues + en vente), la part qui est vendue. Vestiaire laisse les articles vendus visibles un certain temps, sans dire combien : ce chiffre sert à comparer les marques entre elles, pas à prévoir un délai de vente.</p>
+<p><b>Par gamme de prix</b> : la même mesure sur les annonces de moins de 100 €, de 100 à 500 € et de plus de 500 €. Une marque peut très bien se vendre en dessous de 100 € et mal au-dessus, ou l'inverse.</p>
+<p><b>Prix médian vendu</b> : calculé sur un échantillon de 60 articles vendus de la marque. C'est un ordre de grandeur, pas une cote pour une pièce précise. Les frais vendeur (15 € sous ~75 €, ~20 % au-delà) ne sont pas déduits.</p>
+<p><b>Périmètre</b> : vêtements seulement (pas de sacs, chaussures ni accessoires), homme et femme confondus. Les marques avec moins de 100 annonces sont grisées : trop peu de données. Les marques absentes de la liste sont absentes de Vestiaire ou y vendent très peu.</p>
+</div></section>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const N=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');
+const pct=(s,t)=>t>0?100*s/t:null;
+const fmt=p=>p==null?'–':Math.round(p)+' %';
+const MAXP=60;
+const GAMMES=[['tout','Toutes gammes'],['a','Vendu < 80 €'],['b','80–200 €'],['c','Plus de 200 €']];
+const verdict=q=>{const p=Math.round(q);return p>=30?'Part très vite':p>=20?'Se vend bien':p>=12?'Dans la moyenne':p>=6?'Se vend lentement':'À éviter sur Vestiaire'};
+let D=[],MED=14,sel=null,gam='tout',shown=80;
+for(const [k,l] of GAMMES){const b=document.createElement('button');b.type='button';b.id='g-'+k;b.textContent=l;b.setAttribute('aria-pressed',k===gam);b.onclick=()=>{gam=k;for(const [x] of GAMMES)$('g-'+x).setAttribute('aria-pressed',x===gam);shown=80;render()};$('chips').append(b)}
+const bandOf=b=>b.px==null?'':b.px<80?'a':b.px<=200?'b':'c';
+function readout(b){
+  if(!b){$('out').innerHTML='<p class="empty">Tapez un nom de marque ou touchez une ligne de la liste pour voir sa fiche.</p>';return}
+  const g=[['Moins de 100\u00a0€',b.s1,b.t1],['100 à 500\u00a0€',b.s2,b.t2],['Plus de 500\u00a0€',b.s3,b.t3]];
+  $('out').innerHTML=`<div class="rtop"><div class="rname">${esc(b.n)}</div><div class="verdict">${esc(verdict(b.p))}${b.tot<100?' · peu de données':''}</div></div>
+  <div class="big">${Math.round(b.p)} %<small>des annonces vendues</small></div>
+  <div class="scale" aria-hidden="true"><div class="tr"></div><div class="fill" style="width:${Math.min(100,b.p/MAXP*100)}%"></div><div class="med" style="left:${MED/MAXP*100}%"></div><div class="pt" style="left:${Math.min(100,b.p/MAXP*100)}%"></div></div>
+  <div class="ticks"><span>0 %</span><span>marque typique ${Math.round(MED)} %</span><span>${MAXP} % et +</span></div>
+  <div class="facts"><div><b>${b.px==null?'–':b.px+' €'}</b><span>prix médian vendu</span></div><div><b>${b.s.toLocaleString('fr-FR')}</b><span>vendues</span></div><div><b>${b.e.toLocaleString('fr-FR')}</b><span>en vente</span></div></div>
+  <div class="gam"><h3>Part vendue par gamme de prix</h3>${g.map(([l,s,t])=>{const p=pct(s,t);return `<div class="g"><span class="lab">${l}</span><span class="tk"><i style="width:${p==null?0:Math.min(100,p/MAXP*100)}%"></i></span><span class="v">${t<15?'–':fmt(p)}</span></div>`}).join('')}</div>`;
+}
+function render(){
+  const q=N($('q').value.trim());
+  let L=D.filter(b=>(!q||b.k.includes(q))&&(gam==='tout'||bandOf(b)===gam));
+  const s=$('sort').value;
+  L.sort(s==='n'?(a,b)=>a.n.localeCompare(b.n,'fr'):s==='v'?(a,b)=>b.tot-a.tot:s==='x'?(a,b)=>(b.px||0)-(a.px||0):(a,b)=>(b.tot>=100)-(a.tot>=100)||b.p-a.p);
+  if(q){const ex=L.find(b=>b.k===q)||(L.length?L.slice().sort((a,b)=>b.tot-a.tot)[0]:null);sel=ex}
+  readout(sel);
+  $('lt').textContent=q?`${L.length} marque${L.length>1?'s':''} pour « ${$('q').value.trim()} »`:gam==='tout'?`Toutes les marques (${L.length})`:`${L.length} marques · ${GAMMES.find(x=>x[0]===gam)[1].toLowerCase()}`;
+  $('rows').innerHTML=L.length?L.slice(0,shown).map(b=>`<button type="button" class="row${b.p>=30?' hot':''}${b.tot<100?' thin':''}" data-i="${b.i}"><span class="nm">${esc(b.n)}</span><span class="tk"><i style="width:${Math.min(100,b.p/MAXP*100)}%"></i><em style="left:${MED/MAXP*100}%"></em></span><span class="pc">${Math.round(b.p)} %</span><span class="px">${b.px==null?'–':b.px+' €'}</span></button>`).join(''):'<p class="empty">Aucune marque trouvée : elle est absente de Vestiaire ou y vend très peu.</p>';
+  $('more').hidden=L.length<=shown;
+}
+$('rows').addEventListener('click',e=>{const r=e.target.closest('.row');if(!r)return;sel=D[+r.dataset.i];readout(sel);$('out').scrollIntoView({block:'nearest'})});
+$('q').addEventListener('input',()=>{shown=80;render()});
+$('sort').addEventListener('change',render);
+$('more').addEventListener('click',()=>{shown+=120;render()});
+try{const v=localStorage.getItem('gv-sort');if(v)$('sort').value=v}catch(e){}
+$('sort').addEventListener('change',()=>{try{localStorage.setItem('gv-sort',$('sort').value)}catch(e){}});
+fetch('marques.json').then(r=>r.json()).then(a=>{
+  D=a.map(([n,e,s,t1,s1,t2,s2,t3,s3,px],i)=>({i,n,k:N(n),e,s,tot:e+s,p:pct(s,e+s)||0,t1,s1,t2,s2,t3,s3,px}));
+  const ps=D.filter(b=>b.tot>=100).map(b=>b.p).sort((x,y)=>x-y);MED=ps[Math.floor(ps.length/2)]||14;
+  $('medTxt').textContent=Math.round(MED)+'\u00a0%';
+  sel=D.find(b=>b.n==='Maison Margiela')||null;
+  render();
+}).catch(()=>{$('rows').innerHTML='<p class="empty">Les données n\'ont pas pu être chargées. Rechargez la page.</p>'});
+}
+</script>
+</body>
+</html>
