@@ -11,17 +11,25 @@ L.load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } cat
 L.save = d => { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) { L.state.err = 'save ' + e; } };
 L.sleep = (a, b) => new Promise(r => setTimeout(r, a + Math.random() * (b - a)));
 L.state = { running: false, stop: false, phase: '', i: 0, n: 0, err: null };
-// [requête, motifs reconnus dans la marque affichée (firstLine)]
+// Liste validée par Guillaume le 26/12 : _vinted/marques_cibles.md. [requête, motifs (marque affichée normalisée), groupe, vintage seul]
 L.MARQUES = [
-  ['stussy', ['stussy']], ['patta', ['patta']], ['carhartt wip', ['carhartt']], ['supreme', ['supreme']], ['palace skateboards', ['palace']],
-  ['stone island', ['stoneisland']], ['cp company', ['cpcompany']], ['arcteryx', ['arcteryx']], ['bape', ['bape', 'bathingape']],
-  ['evisu', ['evisu']], ['maharishi', ['maharishi']], ['neighborhood', ['neighborhood']], ['wtaps', ['wtaps']], ['kapital', ['kapital']],
-  ['human made', ['humanmade']], ['corteiz', ['corteiz', 'crtz']], ['aime leon dore', ['aimeleondore']], ['fleurs de bagne', ['fleursdebagne']],
-  ['homecore', ['homecore']], ['chevignon', ['chevignon']], ['avirex', ['avirex']], ['schott', ['schott']], ['redskins', ['redskins']],
-  ['margiela', ['margiela']], ['comme des garcons', ['commedesgarcons']], ['yohji yamamoto', ['yohji', 'ys']], ['issey miyake', ['isseymiyake', 'pleatsplease']],
-  ['jean paul gaultier', ['gaultier']], ['helmut lang', ['helmutlang']], ['barbour', ['barbour']], ['moschino', ['moschino']], ['vivienne westwood', ['viviennewestwood']]
+  ['stussy',['stussy'],'A'],['patta',['patta'],'A'],['carhartt wip',['carhartt'],'A'],['supreme',['supreme'],'A'],['palace',['palace'],'A'],['corteiz',['corteiz','crtz'],'A'],
+  ['aime leon dore',['aimeleondore'],'A'],['bape',['bape','bathingape'],'A'],['evisu',['evisu'],'A'],['maharishi',['maharishi'],'A'],['neighborhood',['neighborhood'],'A'],
+  ['wtaps',['wtaps'],'A'],['kapital',['kapital'],'A'],['human made',['humanmade'],'A'],
+  ['fleurs de bagne',['fleursdebagne'],'B'],['homecore',['homecore'],'B'],['wrung',['wrung'],'B'],['com8',['com8'],'B'],['royalwear',['royalwear'],'B'],['helas',['helas'],'B'],
+  ['cleptomanicx',['cleptomanicx'],'B'],['unkut',['unkut'],'B'],['bullrot',['bullrot'],'B'],['karl kani',['karlkani'],'B'],['fubu',['fubu'],'B'],['ecko',['ecko'],'B'],['cross colours',['crosscolours'],'B'],
+  ['chevignon',['chevignon'],'C',1],['avirex',['avirex'],'C',1],['schott',['schott'],'C',1],['redskins',['redskins'],'C',1],['diesel',['diesel'],'C',1],['levis',['levis'],'C',1],
+  ['ralph lauren',['ralphlauren','poloralph','polobyralph'],'C',1],['lacoste',['lacoste'],'C',1],['tommy hilfiger',['tommyhilfiger','tommyjeans'],'C',1],
+  ['nike acg',['nikeacg'],'D'],['nike',['nike'],'C',1],['adidas',['adidas'],'C',1],['reebok',['reebok'],'C',1],['le coq sportif',['lecoqsportif'],'C',1],['sergio tacchini',['sergiotacchini'],'C',1],
+  ['ellesse',['ellesse'],'C',1],['kappa',['kappa'],'C',1],['fila',['fila'],'C',1],['champion',['champion'],'C',1],['oakley',['oakley'],'C',1],
+  ['stone island',['stoneisland'],'D'],['cp company',['cpcompany'],'D'],['arcteryx',['arcteryx'],'D'],['patagonia',['patagonia'],'D'],['the north face',['thenorthface','northface'],'D'],
+  ['margiela',['margiela','mm6'],'E'],['comme des garcons',['commedesgarcons'],'E'],['yohji yamamoto',['yohji'],'E'],['issey miyake',['isseymiyake','pleatsplease','hommeplisse'],'E'],
+  ['jean paul gaultier',['gaultier'],'E'],['helmut lang',['helmutlang'],'E'],['vivienne westwood',['viviennewestwood'],'E'],['moschino',['moschino'],'E'],['mugler',['mugler'],'E'],['girbaud',['girbaud'],'E'],
+  ['barbour',['barbour'],'F'],['harris tweed',['harristweed'],'F'],['burberry',['burberry'],'F'],['gran sasso',['gransasso'],'F'],['falconeri',['falconeri'],'F'],['john smedley',['johnsmedley'],'F']
 ];
-const matchBrand = (fl) => { const n = N(fl); for (const [q, ms] of L.MARQUES) if (ms.some(m => n === m || n.startsWith(m) || (m.length > 4 && n.includes(m)))) return q; return null; };
+const INFO = Object.fromEntries(L.MARQUES.map(([q, , g, v]) => [q, { g, v: !!v }]));
+const matchBrand = (fl, titre) => { const n = N(fl) + (titre && /\bacg\b/i.test(titre) ? 'acg' : '');
+  for (const [q, ms] of L.MARQUES) if (ms.some(m => n === m || n.startsWith(m) || (m.length > 4 && n.includes(m)))) return q; return null; };
 L.X = (u) => new Promise(res => { const x = new XMLHttpRequest(); x.open('GET', 'https://core.vinted.fr' + u); x.withCredentials = true;
   x.setRequestHeader('accept', 'application/json, text/plain, */*');
   x.onload = () => { let j = null; try { j = JSON.parse(x.responseText); } catch (e) {} res([x.status, j]); };
@@ -56,7 +64,7 @@ L.scan = async (pages = 2, seulement = null, suffixe = '') => {
     if (stopOn(r.status)) { L.state.running = false; return L.state; }
     if (r.status !== 200) continue;
     const it = L.parse(await r.text()); let k = 0;
-    for (const i of it) { const b = matchBrand(i.fl) || matchBrand(i.t); if (!b) continue; i.b = b; if (suffixe.includes('vintage') || VINT.test(i.t)) i.v = 1; const old = d.items[i.id]; if (old && old.v) i.v = 1; d.items[i.id] = i; k++; }
+    for (const i of it) { const b = matchBrand(i.fl, i.t) || matchBrand(i.t); if (!b) continue; i.b = b; if (suffixe.includes('vintage') || VINT.test(i.t)) i.v = 1; const old = d.items[i.id]; if (old && old.v) i.v = 1; d.items[i.id] = i; k++; }
     d.scanned[key] = k; L.save(d);
     if (it.length < 20) break;
   }
@@ -106,7 +114,7 @@ L.wardrobe = async (seuil = 0.3) => {
       if (!j || !j.items) { ok = false; break; }
       for (const i of j.items) {
         const br = typeof i.brand === 'string' ? i.brand : (i.brand_title || (i.brand && i.brand.title) || (i.item_box && i.item_box.first_line) || '');
-        const b = matchBrand(br) || matchBrand(i.title || '');
+        const b = matchBrand(br, i.title) || matchBrand(i.title || '');
         if (b) it.push([i.id, b, br.slice(0, 30), +((i.price && i.price.amount) || 0), (i.title || '').slice(0, 60), i.is_reserved ? 1 : 0]);
       }
       if (!j.pagination || page >= j.pagination.total_pages) break;
@@ -117,7 +125,7 @@ L.wardrobe = async (seuil = 0.3) => {
   L.state.running = false; return L.state;
 };
 // Consigne Guillaume : pour ces marques, seul le VINTAGE compte (la production récente n'intéresse personne).
-L.VINTAGE_SEUL = ['redskins', 'chevignon', 'avirex', 'schott'];
+L.VINTAGE_SEUL = L.MARQUES.filter(m => m[3]).map(m => m[0]);
 L.utile = i => !L.VINTAGE_SEUL.includes(i.b) || i.v;
 // Passe 2 (26/12) : Stüssy et Patta en profondeur, recherches « vintage », puis vérification dans l'ordre de priorité.
 L.go2 = async () => {
@@ -125,6 +133,16 @@ L.go2 = async () => {
   await L.scan(5, ['stussy', 'patta', 'redskins', 'chevignon', 'avirex', 'schott', 'carhartt wip', 'evisu', 'moschino', 'barbour', 'helmut lang', 'jean paul gaultier', 'issey miyake', 'stone island', 'cp company', 'arcteryx', 'bape'], ' vintage'); if (L.state.stop) return L.state;
   await L.check(Infinity, 'prix', i => i.b === 'stussy' || i.b === 'patta' || (i.v && L.utile(i))); if (L.state.stop) return L.state;
   return L.check(Infinity, 'prix', L.utile);
+};
+// Passe 3 (26/12, liste validée) : réattribue les marques, scanne les nouvelles, recherches « vintage » pour le groupe C, puis vérifie par groupe A,B,C,D,E,F.
+L.go3 = async () => {
+  { const d = L.load(); for (const i of Object.values(d.items || {})) { const b = matchBrand(i.fl, i.t) || matchBrand(i.t); if (b) i.b = b; else delete d.items[i.id]; } L.save(d); }
+  const G = g => L.MARQUES.filter(m => m[2] === g).map(m => m[0]);
+  await L.scan(3, [...G('A'), ...G('B'), ...G('D')]); if (L.state.stop) return L.state;
+  await L.scan(3, G('C'), ' vintage'); if (L.state.stop) return L.state;
+  await L.scan(2, [...G('E'), ...G('F')]); if (L.state.stop) return L.state;
+  for (const g of ['A', 'B', 'C', 'D', 'E', 'F']) { await L.check(Infinity, 'prix', i => INFO[i.b] && INFO[i.b].g === g && L.utile(i)); if (L.state.stop) return L.state; }
+  return L.state;
 };
 L.go = async () => { await L.scan(); if (L.state.stop) return L.state; await L.check(); if (L.state.stop) return L.state; return L.wardrobe(); };
 // Résultat : vendeurs à forte réduction, triés par nombre d'articles cibles

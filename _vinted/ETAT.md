@@ -1,6 +1,7 @@
 # État CNCRT DROP — mis à jour le 25/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
+MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
 
 ## Publiée le 25/12 (tâche du soir, bouche-trou réserve été : aucun article automne-hiver dû ; Excel + Journal à jour : Inventaire_v20261225soir ; dossier HP écrit)
 - Suppression croisée : aucune nouvelle vente (Vinted : dernière = 081 du 22/12 ; aucune annonce fermée inconnue. Vestiaire : 27 en vente, 3 vendus, inchangé).
