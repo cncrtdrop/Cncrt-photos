@@ -1,0 +1,114 @@
+// Recherche de vendeurs Vinted (particuliers) avec une grosse réduction sur les lots, sur des marques cibles.
+// Navigateur intégré, onglet www.vinted.fr connecté. Données : localStorage 'cncrtLots'.
+// Rythme : 1 requête toutes les 5 à 9 s, arrêt immédiat au premier 429/403. Jamais de pages d'annonces.
+// Étapes : LOTS.scan() (pages de recherche) -> LOTS.check() (profils : bundle_discount) -> LOTS.wardrobe() (garde-robe des vendeurs retenus).
+// Ou tout d'un coup : LOTS.go().
+(function () {
+const L = window.LOTS = window.LOTS || {};
+const KEY = 'cncrtLots';
+const N = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
+L.load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
+L.save = d => { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) { L.state.err = 'save ' + e; } };
+L.sleep = (a, b) => new Promise(r => setTimeout(r, a + Math.random() * (b - a)));
+L.state = { running: false, stop: false, phase: '', i: 0, n: 0, err: null };
+// [requête, motifs reconnus dans la marque affichée (firstLine)]
+L.MARQUES = [
+  ['stussy', ['stussy']], ['patta', ['patta']], ['carhartt wip', ['carhartt']], ['supreme', ['supreme']], ['palace skateboards', ['palace']],
+  ['stone island', ['stoneisland']], ['cp company', ['cpcompany']], ['arcteryx', ['arcteryx']], ['bape', ['bape', 'bathingape']],
+  ['evisu', ['evisu']], ['maharishi', ['maharishi']], ['neighborhood', ['neighborhood']], ['wtaps', ['wtaps']], ['kapital', ['kapital']],
+  ['human made', ['humanmade']], ['corteiz', ['corteiz', 'crtz']], ['aime leon dore', ['aimeleondore']], ['fleurs de bagne', ['fleursdebagne']],
+  ['homecore', ['homecore']], ['chevignon', ['chevignon']], ['avirex', ['avirex']], ['schott', ['schott']], ['redskins', ['redskins']],
+  ['margiela', ['margiela']], ['comme des garcons', ['commedesgarcons']], ['yohji yamamoto', ['yohji', 'ys']], ['issey miyake', ['isseymiyake', 'pleatsplease']],
+  ['jean paul gaultier', ['gaultier']], ['helmut lang', ['helmutlang']], ['barbour', ['barbour']], ['moschino', ['moschino']], ['vivienne westwood', ['viviennewestwood']]
+];
+const matchBrand = (fl) => { const n = N(fl); for (const [q, ms] of L.MARQUES) if (ms.some(m => n === m || n.startsWith(m) || (m.length > 4 && n.includes(m)))) return q; return null; };
+L.X = (u) => new Promise(res => { const x = new XMLHttpRequest(); x.open('GET', 'https://core.vinted.fr' + u); x.withCredentials = true;
+  x.setRequestHeader('accept', 'application/json, text/plain, */*');
+  x.onload = () => { let j = null; try { j = JSON.parse(x.responseText); } catch (e) {} res([x.status, j]); };
+  x.onerror = () => res(['err', null]); x.send(); });
+const stopOn = st => { if (st === 429 || st === 403) { L.state.stop = true; L.state.err = 'HTTP ' + st; return true; } return false; };
+// Page de recherche (rendue côté serveur) -> annonces
+L.parse = (html) => {
+  const u = html.replace(/\\+"/g, '"'); const out = [];
+  for (const ch of u.split('"productItem":{').slice(1)) {
+    const c = ch.slice(0, 6000);
+    const id = (c.match(/^"id":(\d+)/) || [])[1]; if (!id) continue;
+    const title = (c.match(/"title":"((?:[^"\\]|\\.)*)"/) || [])[1] || '';
+    const price = +((c.match(/"price":\{"amount":"([\d.]+)"/) || [])[1] || 0);
+    const um = c.match(/"user":\{"id":(\d+),[^}]*?"isBusiness":(true|false)/);
+    const fl = (c.match(/"firstLine":"((?:[^"\\]|\\.)*)"/) || [])[1] || '';
+    if (um) out.push({ id: +id, t: title.slice(0, 70), p: price, u: +um[1], biz: um[2] === 'true', fl: fl.slice(0, 40) });
+  }
+  return out;
+};
+L.scan = async (pages = 2) => {
+  const d = L.load(); d.items = d.items || {}; d.scanned = d.scanned || {};
+  L.state = { running: true, stop: false, phase: 'scan', i: 0, n: L.MARQUES.length * pages, err: null };
+  for (const [q] of L.MARQUES) for (let p = 1; p <= pages; p++) {
+    L.state.i++; const key = q + '|' + p; if (d.scanned[key]) continue;
+    await L.sleep(5000, 9000);
+    let r; try { r = await fetch('/catalog?search_text=' + encodeURIComponent(q) + '&order=newest_first&page=' + p, { credentials: 'include' }); } catch (e) { L.state.err = String(e); continue; }
+    if (stopOn(r.status)) { L.state.running = false; return L.state; }
+    if (r.status !== 200) continue;
+    const it = L.parse(await r.text()); let k = 0;
+    for (const i of it) { const b = matchBrand(i.fl) || matchBrand(i.t); if (!b) continue; i.b = b; d.items[i.id] = i; k++; }
+    d.scanned[key] = k; L.save(d);
+  }
+  L.state.running = false; return L.state;
+};
+// Profils : réduction sur les lots
+L.check = async (cap = 350) => {
+  const d = L.load(); d.users = d.users || {};
+  const by = {}; for (const i of Object.values(d.items || {})) { if (i.biz) continue; (by[i.u] = by[i.u] || []).push(i); }
+  const ids = Object.keys(by).sort((a, b) => by[b].length - by[a].length).slice(0, cap);
+  L.state = { running: true, stop: false, phase: 'check', i: 0, n: ids.length, err: null };
+  for (const id of ids) {
+    L.state.i++; if (d.users[id]) continue;
+    await L.sleep(5000, 9000);
+    const [st, j] = await L.X('/api/v2/users/' + id);
+    if (stopOn(st)) break;
+    const u = j && j.user; if (!u) continue;
+    const bd = u.bundle_discount || {}; const ds = (bd.enabled && bd.discounts) || [];
+    const max = ds.reduce((m, x) => Math.max(m, +x.fraction || 0), 0);
+    d.users[id] = { login: u.login, biz: !!u.business, cc: u.country_code || '', n: u.item_count, sold: u.given_item_count, fb: u.feedback_count, rep: u.feedback_reputation, hol: !!u.is_on_holiday,
+      max, paliers: ds.map(x => [x.minimal_item_count, +x.fraction]), seen: by[id].length };
+    L.save(d);
+  }
+  L.state.running = false; return L.state;
+};
+// Garde-robe des vendeurs à forte réduction : articles des marques cibles
+L.wardrobe = async (seuil = 0.3) => {
+  const d = L.load(); d.ward = d.ward || {};
+  const ids = Object.entries(d.users || {}).filter(([, u]) => u.max >= seuil && !u.biz && !u.hol).map(([id]) => id);
+  L.state = { running: true, stop: false, phase: 'wardrobe', i: 0, n: ids.length, err: null };
+  for (const id of ids) {
+    L.state.i++; if (d.ward[id]) continue;
+    const it = []; let ok = true;
+    for (let page = 1; page <= 3; page++) {
+      await L.sleep(5000, 9000);
+      const [st, j] = await L.X('/api/v2/wardrobe/' + id + '/items?page=' + page + '&per_page=96&order=newest_first');
+      if (stopOn(st)) { ok = false; break; }
+      if (!j || !j.items) { ok = false; break; }
+      for (const i of j.items) {
+        const br = typeof i.brand === 'string' ? i.brand : (i.brand_title || (i.brand && i.brand.title) || (i.item_box && i.item_box.first_line) || '');
+        const b = matchBrand(br) || matchBrand(i.title || '');
+        if (b) it.push([i.id, b, br.slice(0, 30), +((i.price && i.price.amount) || 0), (i.title || '').slice(0, 60), i.is_reserved ? 1 : 0]);
+      }
+      if (!j.pagination || page >= j.pagination.total_pages) break;
+    }
+    if (L.state.stop) break;
+    d.ward[id] = { ok, it }; L.save(d);
+  }
+  L.state.running = false; return L.state;
+};
+L.go = async () => { await L.scan(); if (L.state.stop) return L.state; await L.check(); if (L.state.stop) return L.state; return L.wardrobe(); };
+// Résultat : vendeurs à forte réduction, triés par nombre d'articles cibles
+L.result = (seuil = 0.3) => {
+  const d = L.load(); return Object.entries(d.users || {}).filter(([, u]) => u.max >= seuil && !u.biz).map(([id, u]) => {
+    const w = (d.ward || {})[id]; const it = w ? w.it : Object.values(d.items).filter(i => i.u == id).map(i => [i.id, i.b, i.fl, i.p, i.t, 0]);
+    const tot = it.reduce((s, x) => s + x[3], 0);
+    return { id, login: u.login, cc: u.cc, max: u.max, paliers: u.paliers, n: u.n, sold: u.sold, fb: u.fb, hol: u.hol, cibles: it.length, marques: [...new Set(it.map(x => x[1]))], total: Math.round(tot), apresRemise: Math.round(tot * (1 - u.max)), it };
+  }).sort((a, b) => b.max - a.max || b.cibles - a.cibles);
+};
+})();
+'lots ok';
