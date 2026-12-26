@@ -29,7 +29,8 @@ L.MARQUES = [
 ];
 const INFO = Object.fromEntries(L.MARQUES.map(([q, , g, v]) => [q, { g, v: !!v }]));
 const matchBrand = (fl, titre) => { const n = N(fl) + (titre && /\bacg\b/i.test(titre) ? 'acg' : '');
-  for (const [q, ms] of L.MARQUES) if (ms.some(m => n === m || n.startsWith(m) || (m.length > 4 && n.includes(m)))) return q; return null; };
+  for (const [q, ms] of L.MARQUES) if (ms.some(m => n === m || n.startsWith(m) || (m.length >= 8 && n.includes(m)))) return q; return null; };
+L.match = matchBrand; // « includes » seulement pour les motifs longs : évite « Blackwell Palace », « Altieri Palazzo »…
 L.X = (u) => new Promise(res => { const x = new XMLHttpRequest(); x.open('GET', 'https://core.vinted.fr' + u); x.withCredentials = true;
   x.setRequestHeader('accept', 'application/json, text/plain, */*');
   x.onload = () => { let j = null; try { j = JSON.parse(x.responseText); } catch (e) {} res([x.status, j]); };
