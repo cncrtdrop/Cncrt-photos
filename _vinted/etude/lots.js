@@ -57,12 +57,16 @@ L.scan = async (pages = 2) => {
   L.state.running = false; return L.state;
 };
 // Profils : réduction sur les lots
-L.check = async (cap = 350) => {
+// ordre 'nb' : vendeurs avec le plus d'articles cibles d'abord ; 'prix' : pièce cible la moins chère d'abord (repère mieux les vide-dressings).
+// LOTS.state.stop = true arrête proprement la boucle.
+L.check = async (cap = 350, ordre = 'nb') => {
   const d = L.load(); d.users = d.users || {};
   const by = {}; for (const i of Object.values(d.items || {})) { if (i.biz) continue; (by[i.u] = by[i.u] || []).push(i); }
-  const ids = Object.keys(by).sort((a, b) => by[b].length - by[a].length).slice(0, cap);
-  L.state = { running: true, stop: false, phase: 'check', i: 0, n: ids.length, err: null };
+  const minp = id => Math.min(...by[id].map(i => i.p || 999));
+  const ids = Object.keys(by).filter(id => !d.users[id]).sort(ordre === 'prix' ? (a, b) => minp(a) - minp(b) || by[b].length - by[a].length : (a, b) => by[b].length - by[a].length).slice(0, cap);
+  L.state = { running: true, stop: false, phase: 'check', i: 0, n: ids.length, err: null, t0: Date.now() };
   for (const id of ids) {
+    if (L.state.stop) break;
     L.state.i++; if (d.users[id]) continue;
     await L.sleep(5000, 9000);
     const [st, j] = await L.X('/api/v2/users/' + id);
