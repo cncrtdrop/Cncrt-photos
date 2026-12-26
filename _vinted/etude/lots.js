@@ -69,7 +69,12 @@ L.check = async (cap = 350, ordre = 'nb') => {
     if (L.state.stop) break;
     L.state.i++; if (d.users[id]) continue;
     await L.sleep(5000, 9000);
-    const [st, j] = await L.X('/api/v2/users/' + id);
+    let [st, j] = await L.X('/api/v2/users/' + id);
+    if (st === 401) { // jeton de session expiré : le rafraîchir comme le fait le site, puis réessayer une fois
+      try { await fetch('/web/api/auth/refresh', { method: 'POST', credentials: 'include' }); } catch (e) {}
+      await L.sleep(3000, 5000); [st, j] = await L.X('/api/v2/users/' + id);
+      if (st === 401) { L.state.stop = true; L.state.err = 'HTTP 401 (session)'; break; }
+    }
     if (stopOn(st)) break;
     const u = j && j.user; if (!u) continue;
     const bd = u.bundle_discount || {}; const ds = (bd.enabled && bd.discounts) || [];
