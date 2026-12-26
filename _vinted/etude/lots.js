@@ -41,29 +41,35 @@ L.parse = (html) => {
   }
   return out;
 };
-L.scan = async (pages = 2) => {
+// scan(pages, seulement = [requêtes] ou null, suffixe = '' ou ' vintage')
+// Les annonces trouvées via « vintage » ou dont le titre l'indique sont marquées v=1.
+const VINT = /vintage|\b(19)?[5-9]0'?s\b|ann[ée]es?\s?[5-9]0|\b19[5-9]\d\b|y2k|made in (usa|u\.s\.a|italy|england|uk)|old ?school|r[ée]tro|archive|deadstock/i;
+L.scan = async (pages = 2, seulement = null, suffixe = '') => {
   const d = L.load(); d.items = d.items || {}; d.scanned = d.scanned || {};
-  L.state = { running: true, stop: false, phase: 'scan', i: 0, n: L.MARQUES.length * pages, err: null };
-  for (const [q] of L.MARQUES) for (let p = 1; p <= pages; p++) {
-    L.state.i++; const key = q + '|' + p; if (d.scanned[key]) continue;
+  const liste = L.MARQUES.filter(([q]) => !seulement || seulement.includes(q));
+  L.state = { running: true, stop: false, phase: 'scan' + suffixe, i: 0, n: liste.length * pages, err: null };
+  for (const [q] of liste) for (let p = 1; p <= pages; p++) {
+    if (L.state.stop) break;
+    L.state.i++; const key = q + suffixe + '|' + p; if (d.scanned[key] != null) continue;
     await L.sleep(5000, 9000);
-    let r; try { r = await fetch('/catalog?search_text=' + encodeURIComponent(q) + '&order=newest_first&page=' + p, { credentials: 'include' }); } catch (e) { L.state.err = String(e); continue; }
+    let r; try { r = await fetch('/catalog?search_text=' + encodeURIComponent(q + suffixe) + '&order=newest_first&page=' + p, { credentials: 'include' }); } catch (e) { L.state.err = String(e); continue; }
     if (stopOn(r.status)) { L.state.running = false; return L.state; }
     if (r.status !== 200) continue;
     const it = L.parse(await r.text()); let k = 0;
-    for (const i of it) { const b = matchBrand(i.fl) || matchBrand(i.t); if (!b) continue; i.b = b; d.items[i.id] = i; k++; }
+    for (const i of it) { const b = matchBrand(i.fl) || matchBrand(i.t); if (!b) continue; i.b = b; if (suffixe.includes('vintage') || VINT.test(i.t)) i.v = 1; const old = d.items[i.id]; if (old && old.v) i.v = 1; d.items[i.id] = i; k++; }
     d.scanned[key] = k; L.save(d);
+    if (it.length < 20) break;
   }
   L.state.running = false; return L.state;
 };
 // Profils : réduction sur les lots
 // ordre 'nb' : vendeurs avec le plus d'articles cibles d'abord ; 'prix' : pièce cible la moins chère d'abord (repère mieux les vide-dressings).
 // LOTS.state.stop = true arrête proprement la boucle.
-L.check = async (cap = 350, ordre = 'nb') => {
+L.check = async (cap = 350, ordre = 'nb', garder = null) => { // garder(annonce) : ne vérifier que les vendeurs ayant une annonce qui passe ce filtre
   const d = L.load(); d.users = d.users || {};
   const by = {}; for (const i of Object.values(d.items || {})) { if (i.biz) continue; (by[i.u] = by[i.u] || []).push(i); }
   const minp = id => Math.min(...by[id].map(i => i.p || 999));
-  const ids = Object.keys(by).filter(id => !d.users[id]).sort(ordre === 'prix' ? (a, b) => minp(a) - minp(b) || by[b].length - by[a].length : (a, b) => by[b].length - by[a].length).slice(0, cap);
+  const ids = Object.keys(by).filter(id => !d.users[id] && (!garder || by[id].some(garder))).sort(ordre === 'prix' ? (a, b) => minp(a) - minp(b) || by[b].length - by[a].length : (a, b) => by[b].length - by[a].length).slice(0, cap);
   L.state = { running: true, stop: false, phase: 'check', i: 0, n: ids.length, err: null, t0: Date.now() };
   for (const id of ids) {
     if (L.state.stop) break;
@@ -110,11 +116,21 @@ L.wardrobe = async (seuil = 0.3) => {
   }
   L.state.running = false; return L.state;
 };
+// Consigne Guillaume : pour ces marques, seul le VINTAGE compte (la production récente n'intéresse personne).
+L.VINTAGE_SEUL = ['redskins', 'chevignon', 'avirex', 'schott'];
+L.utile = i => !L.VINTAGE_SEUL.includes(i.b) || i.v;
+// Passe 2 (26/12) : Stüssy et Patta en profondeur, recherches « vintage », puis vérification dans l'ordre de priorité.
+L.go2 = async () => {
+  await L.scan(10, ['stussy', 'patta']); if (L.state.stop) return L.state;
+  await L.scan(5, ['stussy', 'patta', 'redskins', 'chevignon', 'avirex', 'schott', 'carhartt wip', 'evisu', 'moschino', 'barbour', 'helmut lang', 'jean paul gaultier', 'issey miyake', 'stone island', 'cp company', 'arcteryx', 'bape'], ' vintage'); if (L.state.stop) return L.state;
+  await L.check(Infinity, 'prix', i => i.b === 'stussy' || i.b === 'patta' || (i.v && L.utile(i))); if (L.state.stop) return L.state;
+  return L.check(Infinity, 'prix', L.utile);
+};
 L.go = async () => { await L.scan(); if (L.state.stop) return L.state; await L.check(); if (L.state.stop) return L.state; return L.wardrobe(); };
 // Résultat : vendeurs à forte réduction, triés par nombre d'articles cibles
 L.result = (seuil = 0.3) => {
   const d = L.load(); return Object.entries(d.users || {}).filter(([, u]) => u.max >= seuil && !u.biz).map(([id, u]) => {
-    const w = (d.ward || {})[id]; const it = w ? w.it : Object.values(d.items).filter(i => i.u == id).map(i => [i.id, i.b, i.fl, i.p, i.t, 0]);
+    const w = (d.ward || {})[id]; const it = w ? w.it : Object.values(d.items).filter(i => i.u == id && L.utile(i)).map(i => [i.id, i.b, i.fl, i.p, i.t, i.v ? 1 : 0]);
     const tot = it.reduce((s, x) => s + x[3], 0);
     return { id, login: u.login, cc: u.cc, max: u.max, paliers: u.paliers, n: u.n, sold: u.sold, fb: u.fb, hol: u.hol, cibles: it.length, marques: [...new Set(it.map(x => x[1]))], total: Math.round(tot), apresRemise: Math.round(tot * (1 - u.max)), it };
   }).sort((a, b) => b.max - a.max || b.cibles - a.cibles);
