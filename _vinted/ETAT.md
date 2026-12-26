@@ -1,7 +1,15 @@
-# État CNCRT DROP — mis à jour le 25/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 26/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
+
+## Publiées le 26/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261226soir ; dossiers HP écrits)
+- Suppression croisée : **2 ventes Vinted du 26/12 (bordereaux envoyés → 2 COLIS À ENVOYER)** : **217 Hoodie Adidas Originals Blue Version noir L 30,00 €** (10h54) et **095 Sweat Kaotiko Barcelona imprimé dos XL 17,30 €** (09h15). Excel Vendu, dossiers Vendus\217_Hoodie-Adidas-Originals-Blue-Version-noir-L et Vendus\095_Hoodie-Kaotiko-Japan-style-XL (anciens En ligne\217_… 095_… à mettre à la corbeille). 095 : Kaotiko refusé par Vestiaire, rien à retirer.
+- **⚠ 217 TOUJOURS EN VENTE SUR VESTIAIRE (74350082) : À RETIRER EN PRIORITÉ.** Le Chrome du HP est DÉCONNECTÉ de Vestiaire ce soir (bandeau « Se connecter », /listings en erreur, clic « Se connecter avec Google » sans effet ; /remove-from-sale/?id_produit=… = page introuvable). Guillaume doit se reconnecter à Vestiaire dans Chrome ; la passe suivante retire 74350082 (/listings → Voir plus d'options → Retirer de la vente → « déjà vendu ailleurs » → Supprimer définitivement → Valider). Profil public au moment du contrôle : 27 en vente, 3 vendus (inchangé).
+- 004 Veste de survêtement Hélas tricolore vert blanc marine S 21,24 — 19h34 — items/11323548911 (pas de « Vestes de survêtement » sur Vinted → Hommes > Vêtements de sport et accessoires > Survêtements ; Vinted proposait Vestes coupe-vent ; Hélas ; Vert + Marine ; Très bon état ; matière vide ; Moyen présélectionné → Petit). Reste sur Vestiaire 74382134. Dossier HP En ligne\004_Veste-de-survetement-Helas-tricolore-S (ancien En stock\004_… à mettre à la corbeille).
+- 071 Coupe-vent à capuche Cleptomanicx noir zip blanc M 24,24 — 20h18 — items/11324003804 (Vestes coupe-vent ; Cleptomanicx ; Noir ; Très bon état ; Moyen présélectionné → Petit). Cleptomanicx refusé par Vestiaire. Dossier HP En ligne\071_Coupe-vent-a-capuche-Cleptomanicx-noir-M (ancien En stock\071_… à mettre à la corbeille).
+- Aucun doublon actif. Pas de bouche-trou réserve été (2 articles automne-hiver dus). Accès au dossier CNCRT_DROP redemandé et accordé à 19h23.
+- Prochains soirs : 27/12 088 19h43.
 
 ## Publiée le 25/12 (tâche du soir, bouche-trou réserve été : aucun article automne-hiver dû ; Excel + Journal à jour : Inventaire_v20261225soir ; dossier HP écrit)
 - Suppression croisée : aucune nouvelle vente (Vinted : dernière = 081 du 22/12 ; aucune annonce fermée inconnue. Vestiaire : 27 en vente, 3 vendus, inchangé).
@@ -529,6 +537,7 @@ Après publication : `python3 mark_online.py src dst ref url [repub]` si la lign
 **007 Sweat Rêver Paris S (vendu 12/12 02h07, 8,24 €) : COLIS À ENVOYER.** Avant : (147 Russell Athletic expédié, constaté 11/12 ; 221 Pull de Noël expédié). (04/12 : 144, 218, 220, 027 tous « colis envoyé ».)
 
 ## Vestiaire Collective
+- **26/12 soir : 217 VENDU sur Vinted → 74350082 À RETIRER (non fait : Chrome déconnecté de Vestiaire).**
 - **23/12 : 27 en vente, 3 vendus (inchangé).**
 - **21/12 : 075 (74171142) RETIRÉ (vendu sur Vinted). 28 en vente.**
 - **19/12 soir : 2 dépôts (243, 240) → 29 en vente (en vérification).**
