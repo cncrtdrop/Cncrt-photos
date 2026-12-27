@@ -127,7 +127,9 @@ L.wardrobe = async (seuil = 0.3) => {
 };
 // Consigne Guillaume : pour ces marques, seul le VINTAGE compte (la production récente n'intéresse personne).
 L.VINTAGE_SEUL = L.MARQUES.filter(m => m[3]).map(m => m[0]);
-L.utile = i => !L.VINTAGE_SEUL.includes(i.b) || i.v;
+// Plafonds de prix (Guillaume 27/12) : au-delà, la pièce ne compte pas.
+L.PLAFOND = { 'patagonia': 40, 'the north face': 40 };
+L.utile = i => (!L.VINTAGE_SEUL.includes(i.b) || i.v) && !(L.PLAFOND[i.b] && i.p > L.PLAFOND[i.b]);
 // Passe 2 (26/12) : Stüssy et Patta en profondeur, recherches « vintage », puis vérification dans l'ordre de priorité.
 L.go2 = async () => {
   await L.scan(10, ['stussy', 'patta']); if (L.state.stop) return L.state;
