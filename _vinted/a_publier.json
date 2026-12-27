@@ -192,7 +192,8 @@
   "notes": "Supprimée le 28/11 (18 vues, 4 favoris en 43 j ; ancienne annonce 10404690835). Achat 0 €. ATTENTION : la taille était vide dans le formulaire → bien choisir XS. | Publication à midi le dimanche 29/11 (demande de Guillaume), faite depuis la conversation. | Supprimée le 23/12 (4 vues, 0 favori(s), 24 j ; ancienne annonce 11014478377) ; photos 2e en 1re dans 088r. | 23/12 soir : publie_le_reel/lien renommés en ancien_* pour que la republication soit sélectionnée.",
   "reserve": null,
   "ancien_publie_le_reel": "2026-11-29 12h23",
-  "ancien_lien": "https://www.vinted.fr/items/11014478377"
+  "ancien_lien": "https://www.vinted.fr/items/11014478377",
+  "vestiaire": "NON : aucun dépôt automatique (Guillaume 27/12)"
  },
  {
   "ref": "144",
@@ -1323,7 +1324,8 @@
   "republication": false,
   "publier_le": "2026-12-27 19h58",
   "notes": "Nouvel article (27/12), photos ChatGPT définitives. Étiquette GB 42/44 = 186 = L. Achat 0,50 €. Année 2001 (Guillaume). Créer la ligne Excel à la publication. Vestiaire : Adidas acceptée.",
-  "prix_achat": 0.5
+  "prix_achat": 0.5,
+  "vestiaire": "NON : aucun dépôt automatique (Guillaume 27/12)"
  },
  {
   "ref": "245",
@@ -1343,7 +1345,8 @@
   "colis": "Petit",
   "republication": false,
   "publier_le": "2026-12-27 20h16",
-  "notes": "Nouvel article (27/12), photos ChatGPT définitives. Marque Vinted « Nike ACG » (pas Nike). Étiquette XXL. Achat 2 €. Vestiaire : Nike/Nike ACG à vérifier, au moins 50 €. Prix 39,24 fixé par Guillaume."
+  "notes": "Nouvel article (27/12), photos ChatGPT définitives. Marque Vinted « Nike ACG » (pas Nike). Étiquette XXL. Achat 2 €. Vestiaire : Nike/Nike ACG à vérifier, au moins 50 €. Prix 39,24 fixé par Guillaume.",
+  "vestiaire": "NON : aucun dépôt automatique (Guillaume 27/12)"
  },
  {
   "ref": "246",
@@ -1363,7 +1366,8 @@
   "colis": "Petit",
   "republication": false,
   "publier_le": "2026-12-27 20h33",
-  "notes": "Nouvel article (27/12), photos ChatGPT définitives. Étiquette S. Achat 0,50 €. Vestiaire : GAP à vérifier (marque acceptée ?), 30 € minimum."
+  "notes": "Nouvel article (27/12), photos ChatGPT définitives. Étiquette S. Achat 0,50 €. Vestiaire : GAP à vérifier (marque acceptée ?), 30 € minimum.",
+  "vestiaire": "NON : aucun dépôt automatique (Guillaume 27/12)"
  },
  {
   "ref": "247",
@@ -1383,6 +1387,7 @@
   "colis": "Petit",
   "republication": false,
   "publier_le": "2026-12-27 20h52",
-  "notes": "Nouvel article (27/12), photos ChatGPT définitives. Modèle femme S51GU0026 S25391, 02/2018, imprimé « Vitamin » AH18 (source : newsletter officielle Margiela). Étiquette du col retirée. Achat 0,50 €. Prix 149,24 après étude (Guillaume veut un prix haut) : ne pas suivre une recommandation Vinted plus basse. Vestiaire : Maison Martin Margiela, 199 € ; signaler taches et étiquette du col retirée."
+  "notes": "Nouvel article (27/12), photos ChatGPT définitives. Modèle femme S51GU0026 S25391, 02/2018, imprimé « Vitamin » AH18 (source : newsletter officielle Margiela). Étiquette du col retirée. Achat 0,50 €. Prix 149,24 après étude (Guillaume veut un prix haut) : ne pas suivre une recommandation Vinted plus basse. Vestiaire : Maison Martin Margiela, 199 € ; signaler taches et étiquette du col retirée.",
+  "vestiaire": "NON : aucun dépôt automatique (Guillaume 27/12)"
  }
 ]
