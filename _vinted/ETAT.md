@@ -3,6 +3,10 @@
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
 
+## Nouveaux articles du 27/12 (conversation « Vinted 27/12 »)
+- **244 Polaire Adidas vintage années 90 gris anthracite L 17,24** : programmée 27/12 20h07 (photos ChatGPT définitives, 244/, 10 photos). Ligne Excel À CRÉER à la publication ; prix d'achat demandé à Guillaume. Petit.
+- Prochain soir : 27/12 088 19h43 · 244 20h07.
+
 ## Passe quotidienne 27/12 (0 action Vinted ; veille 0 — rien d'éligible ; Excel + Journal à jour : Inventaire_v20261227)
 - Ventes : aucune nouvelle (Vinted : dernières = 217 et 095 du 26/12, bordereaux envoyés → COLIS À ENVOYER ; aucune annonce fermée inconnue ; 45 actives. Vestiaire : 27 en vente, 3 vendus, inchangé).
 - **⚠ 217 TOUJOURS SUR VESTIAIRE (74350082, visible sur le profil) : Chrome du HP toujours déconnecté de Vestiaire** (/listings « Une erreur s'est produite », clic « Se connecter avec Google » sans effet, captures Chrome figées). Guillaume doit se reconnecter dans Chrome ; ensuite retirer 74350082 en priorité.
@@ -10,7 +14,6 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - Baisses : aucune éligible (≥5 fav >10 j : 005 169 083 234 prix Guillaume ; 049 déjà baissée jadis ; 139 160 192 trop récentes).
 - Suppressions : aucune (<30 vues >21 j : aucune ; 196 39 vues). Prochains : 190 Petrol (0 vue) dès 29/12 ; 222 223 227 228 (peu de vues, 07-08/12) dès 29-30/12 ; 020 031 032 dès 02/01.
 - Vestiaire : aucun dépôt (session déconnectée ; de toute façon aucun candidat nouveau).
-- Prochain soir : 27/12 088 19h43.
 
 ## Publiées le 26/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261226soir ; dossiers HP écrits)
 - Suppression croisée : **2 ventes Vinted du 26/12 (bordereaux envoyés → 2 COLIS À ENVOYER)** : **217 Hoodie Adidas Originals Blue Version noir L 30,00 €** (10h54) et **095 Sweat Kaotiko Barcelona imprimé dos XL 17,30 €** (09h15). Excel Vendu, dossiers Vendus\217_Hoodie-Adidas-Originals-Blue-Version-noir-L et Vendus\095_Hoodie-Kaotiko-Japan-style-XL (anciens En ligne\217_… 095_… à mettre à la corbeille). 095 : Kaotiko refusé par Vestiaire, rien à retirer.
