@@ -8,7 +8,8 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - **245 Anorak coupe-vent Nike ACG vintage années 90 noir XXL 39,24 (prix Guillaume)** : programmée 27/12 20h16 (photos ChatGPT définitives, 245/, 10 photos). Ligne Excel À CRÉER à la publication ; achat 2 €. Petit. Marque « Nike ACG ».
 - **246 Hoodie GAP x Basquiat blanc cassé imprimé Dos Cabezas dos S 17,24** : programmée 27/12 20h33 (photos ChatGPT définitives, 246/, 10 photos). Ligne Excel À CRÉER à la publication ; achat 0,50 €. Petit. Défaut signalé par Guillaume : légères traces capuche.
 - **247 Sweat Maison Margiela « Vitamin Print » AH 2018 rouge et blanc Made in Italy M 149,24** : programmée 27/12 20h52 (photos ChatGPT définitives, 247/, 8 photos). Ligne Excel À CRÉER à la publication ; achat 0,50 €. Petit. Taches + étiquette du col retirée signalées. Vestiaire : DÉPOSÉ 199 € — 75483770 (ne pas redéposer).
-- Prochain soir : 27/12 088 19h43 · 244 19h58 · 245 20h16 · 246 20h33 · 247 20h52 (5 articles, complet). Horaires resserrés à 18h50.
+- **248 Pantalon de ski Columbia homme gris à bretelles imperméable M 19,24** : programmée 28/12 19h36 (photos ChatGPT définitives, 248/, 8 photos). Ligne Excel À CRÉER à la publication ; achat 2 €. Petit. 
+- Prochain soir : 27/12 088 19h43 · 244 19h58 · 245 20h16 · 246 20h33 · 247 20h52 (5 articles, complet). Horaires resserrés à 18h50. · 28/12 : 248 19h36
 
 ## Passe quotidienne 27/12 (0 action Vinted ; veille 0 — rien d'éligible ; Excel + Journal à jour : Inventaire_v20261227)
 - Ventes : aucune nouvelle (Vinted : dernières = 217 et 095 du 26/12, bordereaux envoyés → COLIS À ENVOYER ; aucune annonce fermée inconnue ; 45 actives. Vestiaire : 27 en vente, 3 vendus, inchangé).
