@@ -7,6 +7,7 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - **244 Polaire Adidas vintage 2001 gris anthracite L 17,24** : programmée 27/12 20h07 (photos ChatGPT définitives, 244/, 10 photos). Ligne Excel À CRÉER à la publication ; achat 0,50 €. Petit.
 - **245 Anorak coupe-vent Nike ACG vintage années 90 noir XXL 39,24 (prix Guillaume)** : programmée 27/12 20h29 (photos ChatGPT définitives, 245/, 10 photos). Ligne Excel À CRÉER à la publication ; achat 2 €. Petit. Marque « Nike ACG ».
 - **246 Hoodie GAP x Basquiat blanc cassé imprimé Dos Cabezas dos S 17,24** : programmée 27/12 20h46 (photos ChatGPT définitives, 246/, 10 photos). Ligne Excel À CRÉER à la publication ; achat 0,50 €. Petit. Défaut signalé par Guillaume : légères traces capuche.
+- **247 Sweat Maison Margiela « Vitamin » 2018 M : EN ATTENTE, NE PAS PUBLIER** tant que Guillaume n'a pas répondu (étiquette du col, prix 59,24 proposé). Photos 247/ (8) et annonce prêtes.
 - Prochain soir : 27/12 088 19h43 · 244 20h07. · 245 20h29 · 246 20h46
 
 ## Passe quotidienne 27/12 (0 action Vinted ; veille 0 — rien d'éligible ; Excel + Journal à jour : Inventaire_v20261227)
