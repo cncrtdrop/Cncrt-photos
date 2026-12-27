@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 27/12/2026 (passe quotidienne)
+# État CNCRT DROP — mis à jour le 27/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
@@ -9,7 +9,17 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - **246 Hoodie GAP x Basquiat blanc cassé imprimé Dos Cabezas dos S 17,24** : programmée 27/12 20h33 (photos ChatGPT définitives, 246/, 10 photos). Ligne Excel À CRÉER à la publication ; achat 0,50 €. Petit. Défaut signalé par Guillaume : légères traces capuche.
 - **247 Sweat Maison Margiela « Vitamin Print » AH 2018 rouge et blanc Made in Italy M 149,24** : programmée 27/12 20h52 (photos ChatGPT définitives, 247/, 8 photos). Ligne Excel À CRÉER à la publication ; achat 0,50 €. Petit. Taches + étiquette du col retirée signalées. Vestiaire : DÉPOSÉ 199 € — 75483770 (ne pas redéposer).
 - **248 Pantalon de ski Columbia homme gris à bretelles imperméable M 19,24** : programmée 28/12 19h36 (photos ChatGPT définitives, 248/, 8 photos). Ligne Excel À CRÉER à la publication ; achat 2 €. Petit. 
-- Prochain soir : 27/12 088 19h43 · 244 19h58 · 245 20h16 · 246 20h33 · 247 20h52 (5 articles, complet). Horaires resserrés à 18h50. · 28/12 : 248 19h36
+- FAIT 27/12 soir : 088 245 246 247 en ligne ; 244 en 404 après publication (voir section du soir). Prochain : 28/12 248 19h36
+
+## Publiées le 27/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261227soir ; dossiers HP écrits)
+- Suppression croisée : aucune nouvelle vente (Vinted : dernières = 217 et 095 du 26/12 ; aucune annonce fermée inconnue. Vestiaire : 10 en vente, 3 vendus — 217/74350082 n'est plus en vente, ménage fait par Guillaume).
+- 088 Hoodie Reebok x La Haine collab collector blanc XS 29,24 — 19h43 — items/11335497586 (republication ; Pulls et pulls à capuche ; Reebok ; Crème proposé → Blanc ; Très bon état ; Coton ; Grand présélectionné → Moyen). Dossier HP En ligne\088_Hoodie-Reebok-x-La-Haine-edition-limitee (ancien En stock\088_… à mettre à la corbeille).
+- **⚠ 244 Polaire Adidas vintage 2001 L 17,24 — publiée 19h58 (items/11335707181) puis EN 404 moins de 20 min après** (absente de la garde-robe, pas supprimée par nous). Même phénomène que 106/109/150/185/186/194/225/236/238 : très probablement retirée par la modération Vinted. Indice : pour adidas (et Reebok, Margiela), le formulaire affiche « N'oublie pas d'ajouter ces photos … pour prouver que ton article est authentique et pour éviter que ton annonce soit masquée ou supprimée » (logo, étiquette, étiquette de composition) ; rien pour GAP. Excel « Retiré », dossier HP En stock\244_Polaire-Adidas-vintage-2001-gris-anthracite-l. NE PAS republier sans l'avis de Guillaume (ajouter des photos nettes du logo + étiquettes ?).
+- 245 Anorak coupe-vent Nike ACG vintage années 90 noir XXL 39,24 — 20h16 — items/11335957925 (Vestes coupe-vent ; Nike ACG ; Noir ; Bon état ; Polyester ; Moyen présélectionné → Petit).
+- 246 Hoodie GAP x Basquiat blanc cassé Dos Cabezas S 17,24 — 20h33 — items/11336191232 (Pulls et pulls à capuche ; GAP ; Crème + Blanc ; Bon état ; Coton ; Grand → Petit).
+- 247 Sweat Maison Margiela « Vitamin Print » M 149,24 — 20h52 — items/11336459489 (Femmes > Sweats & sweats à capuche ; Maison Margiela ; Rouge + Blanc ; Bon état ; Coton ; Moyen → Petit). Aussi sur Vestiaire 75483770 (199 €) → si vente d'un côté, retirer l'autre.
+- Aucun doublon actif. Pas de dépôt Vestiaire (règle du 27/12). Contrôle à 20h53 : 088 245 246 247 en ligne (200).
+- Prochain soir : 28/12 248 19h36.
 
 ## Passe quotidienne 27/12 (0 action Vinted ; veille 0 — rien d'éligible ; Excel + Journal à jour : Inventaire_v20261227)
 - Ventes : aucune nouvelle (Vinted : dernières = 217 et 095 du 26/12, bordereaux envoyés → COLIS À ENVOYER ; aucune annonce fermée inconnue ; 45 actives. Vestiaire : 27 en vente, 3 vendus, inchangé).
