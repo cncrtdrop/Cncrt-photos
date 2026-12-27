@@ -1324,5 +1324,25 @@
   "publier_le": "2026-12-27 20h07",
   "notes": "Nouvel article (27/12), photos ChatGPT définitives. Étiquette GB 42/44 = 186 = L. Achat 0,50 €. Année 2001 (Guillaume). Créer la ligne Excel à la publication. Vestiaire : Adidas acceptée.",
   "prix_achat": 0.5
+ },
+ {
+  "ref": "245",
+  "dossier_photos": "245",
+  "n": 10,
+  "titre": "Anorak coupe-vent Nike ACG vintage années 90 noir XXL",
+  "description": "Anorak Nike ACG des années 90 avec l'ancien logo triangle brodé, demi-zip, capuche et grande poche zippée devant.",
+  "marque": "Nike ACG",
+  "taille": "XXL",
+  "etat": "Bon état",
+  "couleur": "Noir",
+  "couleur2": null,
+  "categorie": "Hommes > Vêtements > Manteaux et vestes > Vestes coupe-vent",
+  "matiere": "Polyester",
+  "prix": 44.24,
+  "prix_achat": 2,
+  "colis": "Petit",
+  "republication": false,
+  "publier_le": "2026-12-27 20h29",
+  "notes": "Nouvel article (27/12), photos ChatGPT définitives. Marque Vinted « Nike ACG » (pas Nike). Étiquette XXL. Achat 2 €. Vestiaire : Nike/Nike ACG à vérifier, au moins 55 €."
  }
 ]
