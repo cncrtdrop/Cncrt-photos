@@ -4,7 +4,7 @@
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
 
 ## Nouveaux articles du 27/12 (conversation « Vinted 27/12 »)
-- **244 Polaire Adidas vintage années 90 gris anthracite L 17,24** : programmée 27/12 20h07 (photos ChatGPT définitives, 244/, 10 photos). Ligne Excel À CRÉER à la publication ; prix d'achat demandé à Guillaume. Petit.
+- **244 Polaire Adidas vintage 2001 gris anthracite L 17,24** : programmée 27/12 20h07 (photos ChatGPT définitives, 244/, 10 photos). Ligne Excel À CRÉER à la publication ; achat 0,50 €. Petit.
 - Prochain soir : 27/12 088 19h43 · 244 20h07.
 
 ## Passe quotidienne 27/12 (0 action Vinted ; veille 0 — rien d'éligible ; Excel + Journal à jour : Inventaire_v20261227)
