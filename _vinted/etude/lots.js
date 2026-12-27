@@ -129,7 +129,9 @@ L.wardrobe = async (seuil = 0.3) => {
 L.VINTAGE_SEUL = L.MARQUES.filter(m => m[3]).map(m => m[0]);
 // Plafonds de prix (Guillaume 27/12) : au-delà, la pièce ne compte pas.
 L.PLAFOND = { 'patagonia': 40, 'the north face': 40 };
-L.utile = i => (!L.VINTAGE_SEUL.includes(i.b) || i.v) && !(L.PLAFOND[i.b] && i.p > L.PLAFOND[i.b]);
+L.PLAFOND_GROUPE = { A: 40 }; // Guillaume 27/12 : plafonner aussi le groupe A (montant à confirmer, 40 € par défaut)
+L.plafond = i => L.PLAFOND[i.b] || (INFO[i.b] && L.PLAFOND_GROUPE[INFO[i.b].g]) || null;
+L.utile = i => (!L.VINTAGE_SEUL.includes(i.b) || i.v) && !(L.plafond(i) && i.p > L.plafond(i));
 // Passe 2 (26/12) : Stüssy et Patta en profondeur, recherches « vintage », puis vérification dans l'ordre de priorité.
 L.go2 = async () => {
   await L.scan(10, ['stussy', 'patta']); if (L.state.stop) return L.state;
