@@ -7,7 +7,7 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - **244 Polaire Adidas vintage 2001 gris anthracite L 17,24** : programmée 27/12 19h58 (photos ChatGPT définitives, 244/, 10 photos). Ligne Excel À CRÉER à la publication ; achat 0,50 €. Petit.
 - **245 Anorak coupe-vent Nike ACG vintage années 90 noir XXL 39,24 (prix Guillaume)** : programmée 27/12 20h16 (photos ChatGPT définitives, 245/, 10 photos). Ligne Excel À CRÉER à la publication ; achat 2 €. Petit. Marque « Nike ACG ».
 - **246 Hoodie GAP x Basquiat blanc cassé imprimé Dos Cabezas dos S 17,24** : programmée 27/12 20h33 (photos ChatGPT définitives, 246/, 10 photos). Ligne Excel À CRÉER à la publication ; achat 0,50 €. Petit. Défaut signalé par Guillaume : légères traces capuche.
-- **247 Sweat Maison Margiela « Vitamin Print » AH 2018 rouge et blanc Made in Italy M 149,24** : programmée 27/12 20h52 (photos ChatGPT définitives, 247/, 8 photos). Ligne Excel À CRÉER à la publication ; achat 0,50 €. Petit. Taches + étiquette du col retirée signalées. Vestiaire : PAS de dépôt sans accord de Guillaume (prix envisagé 199 €).
+- **247 Sweat Maison Margiela « Vitamin Print » AH 2018 rouge et blanc Made in Italy M 149,24** : programmée 27/12 20h52 (photos ChatGPT définitives, 247/, 8 photos). Ligne Excel À CRÉER à la publication ; achat 0,50 €. Petit. Taches + étiquette du col retirée signalées. Vestiaire : DÉPOSÉ 199 € — 75483770 (ne pas redéposer).
 - Prochain soir : 27/12 088 19h43 · 244 19h58 · 245 20h16 · 246 20h33 · 247 20h52 (5 articles, complet). Horaires resserrés à 18h50.
 
 ## Passe quotidienne 27/12 (0 action Vinted ; veille 0 — rien d'éligible ; Excel + Journal à jour : Inventaire_v20261227)
@@ -553,6 +553,8 @@ Après publication : `python3 mark_online.py src dst ref url [repub]` si la lign
 **007 Sweat Rêver Paris S (vendu 12/12 02h07, 8,24 €) : COLIS À ENVOYER.** Avant : (147 Russell Athletic expédié, constaté 11/12 ; 221 Pull de Noël expédié). (04/12 : 144, 218, 220, 027 tous « colis envoyé ».)
 
 ## Vestiaire Collective
+- **27/12 19h05 : 247 Sweat Margiela « Vitamin Print » M déposé 199 € (net 159,20) — 75483770** (en vérification). Vestiaire recommande 116 € ; sweats Margiela « Bon état » vendus 94-116 € → si pas vendu, proposer une baisse à Guillaume.
+- **27/12 19h02 : Guillaume a fait le ménage lui-même : 9 annonces dans /listings avant le dépôt** : 243 Pierre Cardin 39 · 224 Cotélac 45 · 143 Hélas sweat 30 · 004 Hélas veste 35 · 188 Schott 49 · 212 Boss 42 · 211 Guess 29 · 169 Palace 57 · 005 Diesel. Toutes les autres (dont 217) n'y sont plus → NE RIEN REDÉPOSER ; colonne U de l'Excel à mettre à jour à la prochaine passe.
 - **26/12 soir : 217 VENDU sur Vinted → 74350082 À RETIRER (non fait : Chrome déconnecté de Vestiaire).**
 - **23/12 : 27 en vente, 3 vendus (inchangé).**
 - **21/12 : 075 (74171142) RETIRÉ (vendu sur Vinted). 28 en vente.**
