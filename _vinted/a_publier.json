@@ -1325,11 +1325,12 @@
   "colis": "Petit",
   "republication": false,
   "publier_le": "2026-12-27 19h58",
-  "notes": "Nouvel article (27/12), photos ChatGPT définitives. Étiquette GB 42/44 = 186 = L. Achat 0,50 €. Année 2001 (Guillaume). Créer la ligne Excel à la publication. Vestiaire : Adidas acceptée.",
+  "notes": "Nouvel article (27/12), photos ChatGPT définitives. Étiquette GB 42/44 = 186 = L. Achat 0,50 €. Année 2001 (Guillaume). Créer la ligne Excel à la publication. Vestiaire : Adidas acceptée. | 27/12 20h17 : annonce 11335707181 publiée à 19h58 puis en 404 moins de 20 min après (absente de la garde-robe, pas supprimée par nous) → probablement retirée par la modération Vinted (Vinted demandait des photos de preuve d'authenticité : logo/étiquette). NE PAS republier sans l'avis de Guillaume.",
   "prix_achat": 0.5,
   "vestiaire": "NON : aucun dépôt automatique (Guillaume 27/12)",
   "publie_le_reel": "2026-12-27 19h58",
-  "lien": "https://www.vinted.fr/items/11335707181"
+  "lien": "https://www.vinted.fr/items/11335707181",
+  "statut_vinted": "retirée par Vinted ?"
  },
  {
   "ref": "245",
@@ -1350,7 +1351,9 @@
   "republication": false,
   "publier_le": "2026-12-27 20h16",
   "notes": "Nouvel article (27/12), photos ChatGPT définitives. Marque Vinted « Nike ACG » (pas Nike). Étiquette XXL. Achat 2 €. Vestiaire : Nike/Nike ACG à vérifier, au moins 50 €. Prix 39,24 fixé par Guillaume.",
-  "vestiaire": "NON : aucun dépôt automatique (Guillaume 27/12)"
+  "vestiaire": "NON : aucun dépôt automatique (Guillaume 27/12)",
+  "publie_le_reel": "2026-12-27 20h16",
+  "lien": "https://www.vinted.fr/items/11335957925"
  },
  {
   "ref": "246",
