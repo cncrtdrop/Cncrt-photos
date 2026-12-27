@@ -1321,7 +1321,7 @@
   "prix": 17.24,
   "colis": "Petit",
   "republication": false,
-  "publier_le": "2026-12-27 20h07",
+  "publier_le": "2026-12-27 19h58",
   "notes": "Nouvel article (27/12), photos ChatGPT définitives. Étiquette GB 42/44 = 186 = L. Achat 0,50 €. Année 2001 (Guillaume). Créer la ligne Excel à la publication. Vestiaire : Adidas acceptée.",
   "prix_achat": 0.5
  },
@@ -1342,7 +1342,7 @@
   "prix_achat": 2,
   "colis": "Petit",
   "republication": false,
-  "publier_le": "2026-12-27 20h29",
+  "publier_le": "2026-12-27 20h16",
   "notes": "Nouvel article (27/12), photos ChatGPT définitives. Marque Vinted « Nike ACG » (pas Nike). Étiquette XXL. Achat 2 €. Vestiaire : Nike/Nike ACG à vérifier, au moins 50 €. Prix 39,24 fixé par Guillaume."
  },
  {
@@ -1362,7 +1362,7 @@
   "prix_achat": 0.5,
   "colis": "Petit",
   "republication": false,
-  "publier_le": "2026-12-27 20h46",
+  "publier_le": "2026-12-27 20h33",
   "notes": "Nouvel article (27/12), photos ChatGPT définitives. Étiquette S. Achat 0,50 €. Vestiaire : GAP à vérifier (marque acceptée ?), 30 € minimum."
  },
  {
@@ -1370,7 +1370,7 @@
   "dossier_photos": "247",
   "n": 8,
   "titre": "Sweat Maison Margiela « Vitamin » 2018 rouge et blanc Made in Italy M",
-  "description": "Sweat Maison Margiela de 2018 fabriqué en Italie, imprimé étiquette de vitamines et coutures à bords bruts, coupe oversize. Quelques petites taches claires en bas devant, visibles en photo.",
+  "description": "Sweat Maison Margiela de 2018 fabriqué en Italie, imprimé étiquette de vitamines et coutures à bords bruts, coupe oversize. Petites taches en bas à droite, visibles en photo, et étiquette amovible du col retirée.",
   "marque": "Maison Margiela",
   "taille": "M",
   "etat": "Bon état",
@@ -1378,12 +1378,11 @@
   "couleur2": "Blanc",
   "categorie": "Femmes > Vêtements > Sweats et sweats à capuche > Sweats",
   "matiere": "Coton",
-  "prix": 59.24,
+  "prix": 99.24,
   "prix_achat": null,
   "colis": "Petit",
   "republication": false,
-  "publier_le": null,
-  "en_attente": "Réponse de Guillaume : étiquette blanche du col / 4 points, prix, prix d'achat",
-  "notes": "NE PAS PUBLIER avant la réponse de Guillaume (27/12). Modèle femme S51GU0026 S25391, 02/2018. Aucune étiquette ni 4 points visibles au col. Vestiaire : marque acceptée, au moins 70 €."
+  "publier_le": "2026-12-27 20h52",
+  "notes": "Nouvel article (27/12), photos ChatGPT définitives. Modèle femme S51GU0026 S25391, 02/2018. Étiquette du col retirée (Guillaume). Prix 99,24 : Guillaume a refusé 59,24, ne pas suivre une recommandation Vinted plus basse. Prix d'achat demandé. Vestiaire : marque acceptée, au moins 110 € ; signaler taches et étiquette du col retirée."
  }
 ]
