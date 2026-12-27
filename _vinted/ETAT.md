@@ -6,7 +6,8 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 ## Nouveaux articles du 27/12 (conversation « Vinted 27/12 »)
 - **244 Polaire Adidas vintage 2001 gris anthracite L 17,24** : programmée 27/12 20h07 (photos ChatGPT définitives, 244/, 10 photos). Ligne Excel À CRÉER à la publication ; achat 0,50 €. Petit.
 - **245 Anorak coupe-vent Nike ACG vintage années 90 noir XXL 39,24 (prix Guillaume)** : programmée 27/12 20h29 (photos ChatGPT définitives, 245/, 10 photos). Ligne Excel À CRÉER à la publication ; achat 2 €. Petit. Marque « Nike ACG ».
-- Prochain soir : 27/12 088 19h43 · 244 20h07. · 245 20h29
+- **246 Hoodie GAP x Basquiat blanc cassé imprimé Dos Cabezas dos S 17,24** : programmée 27/12 20h46 (photos ChatGPT définitives, 246/, 10 photos). Ligne Excel À CRÉER à la publication ; achat ? (demandé) €. Petit. Défaut signalé par Guillaume : légères traces capuche.
+- Prochain soir : 27/12 088 19h43 · 244 20h07. · 245 20h29 · 246 20h46
 
 ## Passe quotidienne 27/12 (0 action Vinted ; veille 0 — rien d'éligible ; Excel + Journal à jour : Inventaire_v20261227)
 - Ventes : aucune nouvelle (Vinted : dernières = 217 et 095 du 26/12, bordereaux envoyés → COLIS À ENVOYER ; aucune annonce fermée inconnue ; 45 actives. Vestiaire : 27 en vente, 3 vendus, inchangé).
