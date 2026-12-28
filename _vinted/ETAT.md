@@ -12,7 +12,8 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - **249 Manteau The Kooples homme laine gris anthracite capuche fourrée L 49,24** : programmée 28/12 20h04 (photos 249/, 7). Ligne Excel À CRÉER à la publication ; achat 2 €. Moyen. Doublure décousue signalée.
 - **250 Sweat Naetur oversize lilas délavé logo brodé Made in Portugal S 19,24** : programmée 28/12 20h21 (photos 250/, 8). Ligne Excel À CRÉER à la publication ; achat 0,5 €. Petit.
 - **251 Sweat Adidas vintage années 2000 noir gros logo brodé L 14,24** : programmée 28/12 20h37 (photos 251/, 7). Ligne Excel À CRÉER à la publication ; achat 0,5 €. Petit.
-- FAIT 27/12 soir : 088 244 245 246 247 en ligne (244 remise en ligne 21h12). Prochain : 28/12 248 19h36 · 249 20h04 · 250 20h21 · 251 20h37
+- **252 Hoodie Krooked Skateboarding vert logo yeux Mark Gonzales XL 19,24** : programmée 28/12 20h53 (photos 252/, 9). Ligne Excel À CRÉER à la publication ; achat ? (demandé) €. Petit.
+- FAIT 27/12 soir : 088 244 245 246 247 en ligne (244 remise en ligne 21h12). Prochain : 28/12 248 19h36 · 249 20h04 · 250 20h21 · 251 20h37 · 252 20h53
 
 ## Publiées le 27/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261227soir ; dossiers HP écrits)
 - Suppression croisée : aucune nouvelle vente (Vinted : dernières = 217 et 095 du 26/12 ; aucune annonce fermée inconnue. Vestiaire : 10 en vente, 3 vendus — 217/74350082 n'est plus en vente, ménage fait par Guillaume).
@@ -22,7 +23,7 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - 246 Hoodie GAP x Basquiat blanc cassé Dos Cabezas S 17,24 — 20h33 — items/11336191232 (Pulls et pulls à capuche ; GAP ; Crème + Blanc ; Bon état ; Coton ; Grand → Petit).
 - 247 Sweat Maison Margiela « Vitamin Print » M 149,24 — 20h52 — items/11336459489 (Femmes > Sweats & sweats à capuche ; Maison Margiela ; Rouge + Blanc ; Bon état ; Coton ; Moyen → Petit). Aussi sur Vestiaire 75483770 (199 €) → si vente d'un côté, retirer l'autre.
 - Aucun doublon actif. Pas de dépôt Vestiaire (règle du 27/12). Contrôle à 20h53 : 088 245 246 247 en ligne (200).
-- Prochain soir : 28/12 248 19h36 · 249 20h04 · 250 20h21 · 251 20h37.
+- Prochain soir : 28/12 248 19h36 · 249 20h04 · 250 20h21 · 251 20h37 · 252 20h53.
 
 ## Passe quotidienne 27/12 (0 action Vinted ; veille 0 — rien d'éligible ; Excel + Journal à jour : Inventaire_v20261227)
 - Ventes : aucune nouvelle (Vinted : dernières = 217 et 095 du 26/12, bordereaux envoyés → COLIS À ENVOYER ; aucune annonce fermée inconnue ; 45 actives. Vestiaire : 27 en vente, 3 vendus, inchangé).
