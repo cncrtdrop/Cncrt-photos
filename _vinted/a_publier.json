@@ -1516,5 +1516,26 @@
   "publier_le": "2026-12-29 19h58",
   "vestiaire": "NON : aucun dépôt automatique",
   "notes": "Nouvel article (29/12), photos ChatGPT, contours vérifiés. Étiquette S, coupe ample. Achat 2 €. Pas de « surf » dans le titre (Guillaume). Colis Petit et prix 19,24 confirmés par Guillaume. État « Bon état » par défaut."
+ },
+ {
+  "ref": "255",
+  "dossier_photos": "255",
+  "n": 8,
+  "titre": "Sweat Reebok vintage Made in USA Union Jack bleu marine M",
+  "description": "Sweat Reebok vintage fabriqué aux USA, avec le gros logo et le drapeau Union Jack de l'époque. Col rond, manches raglan, unisexe, taille plutôt S/M.",
+  "marque": "Reebok",
+  "taille": "M",
+  "etat": "Bon état",
+  "couleur": "Marine",
+  "couleur2": null,
+  "categorie": "Hommes > Vêtements > Sweats et pulls > Sweats",
+  "matiere": "Coton",
+  "prix": 24.24,
+  "prix_achat": "? (demandé)",
+  "colis": "Petit",
+  "republication": false,
+  "publier_le": "2026-12-29 20h17",
+  "vestiaire": "NON : aucun dépôt automatique",
+  "notes": "Nouvel article (29/12), photos ChatGPT, contours vérifiés. Étiquette M, 50 % coton 50 % polyester, Made in USA, sans mention femme (47 cm aisselles, 66 cm de long). État et prix d'achat demandés ; possible petite marque foncée en bas devant, question posée."
  }
 ]
