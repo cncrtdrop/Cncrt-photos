@@ -13,7 +13,7 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - **250 Sweat Naetur oversize lilas délavé logo brodé Made in Portugal S 19,24** : programmée 28/12 20h21 (photos 250/, 8). Ligne Excel À CRÉER à la publication ; achat 0,5 €. Petit.
 - **251 Sweat Adidas vintage années 2000 noir gros logo brodé L 14,24** : programmée 28/12 20h37 (photos 251/, 7). Ligne Excel À CRÉER à la publication ; achat 0,5 €. Petit.
 - **252 Hoodie Krooked Skateboarding vert logo yeux Mark Gonzales XL 19,24** : programmée 28/12 20h53 (photos 252/, 9). Ligne Excel À CRÉER à la publication ; achat 0,5 €. Petit.
-- **253 Jogging Jordan Dri-FIT gris bandes noires logo Jumpman XL 14,24** : programmée 29/12 19h42 (photos 253/, 7). Ligne Excel À CRÉER à la publication ; achat ? (demandé) €. Petit.
+- **253 Jogging Jordan Dri-FIT gris bandes noires logo Jumpman XL 12,24** : programmée 29/12 19h42 (photos 253/, 7). Ligne Excel À CRÉER à la publication ; achat 0,5 €. Petit.
 - FAIT 27/12 soir : 088 244 245 246 247 en ligne (244 remise en ligne 21h12). FAIT 28/12 soir : 248 249 250 251 252 en ligne. Plus aucun article programmé dans a_publier.json (reste : réserve été 037 047 131 ; 205 stand-by).
 - **PROGRAMMÉ 29/12** : 253 19h42
 
