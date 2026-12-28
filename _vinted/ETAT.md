@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 27/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 28/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
@@ -13,7 +13,18 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - **250 Sweat Naetur oversize lilas délavé logo brodé Made in Portugal S 19,24** : programmée 28/12 20h21 (photos 250/, 8). Ligne Excel À CRÉER à la publication ; achat 0,5 €. Petit.
 - **251 Sweat Adidas vintage années 2000 noir gros logo brodé L 14,24** : programmée 28/12 20h37 (photos 251/, 7). Ligne Excel À CRÉER à la publication ; achat 0,5 €. Petit.
 - **252 Hoodie Krooked Skateboarding vert logo yeux Mark Gonzales XL 19,24** : programmée 28/12 20h53 (photos 252/, 9). Ligne Excel À CRÉER à la publication ; achat 0,5 €. Petit.
-- FAIT 27/12 soir : 088 244 245 246 247 en ligne (244 remise en ligne 21h12). Prochain : 28/12 248 19h36 · 249 20h04 · 250 20h21 · 251 20h37 · 252 20h53
+- FAIT 27/12 soir : 088 244 245 246 247 en ligne (244 remise en ligne 21h12). FAIT 28/12 soir : 248 249 250 251 252 en ligne. Plus aucun article programmé dans a_publier.json (reste : réserve été 037 047 131 ; 205 stand-by).
+
+## Publiées le 28/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261228soir ; dossiers HP écrits)
+- **2 ventes Vinted → 2 COLIS À ENVOYER (244 bordereau envoyé, à expédier ; 234 déjà expédiée)** : **234 Combinaison de ski K-Way Albertville 92 10 ans 15,50 €** (27/12 21h39, après la tâche du soir) et **244 Polaire Adidas vintage 2001 L 15,50 €** (28/12 14h17). Excel Vendu ; dossiers Vendus\234_Combinaison-de-ski-K-Way-vintage-Albertville et Vendus\244_Polaire-Adidas-vintage-2001-gris-anthracite-l (anciens En ligne\234_… et En ligne\244_… à mettre à la corbeille). Retirées de a_publier.json.
+- Suppression croisée : rien à retirer. 234 (ancien dépôt Vestiaire 75069726) n'est PAS sur le profil Vestiaire (10 en vente : Palace, Margiela, Schott, Boss, Hélas ×2, Guess, Pierre Cardin, Cotélac, Diesel ; 3 vendus inchangé). 244 jamais déposée sur Vestiaire.
+- 248 Pantalon de ski Columbia homme gris M 19,24 — 19h36 — items/11348477703 (pas de pantalon de ski adulte → Hommes > Vêtements de sport et accessoires > Pantalons ; Vinted proposait Enfants garçons ; Columbia ; Gris ; Bon état ; Nylon ; Moyen → Petit).
+- 249 Manteau The Kooples laine gris anthracite L 29,24 — 20h04 — items/11348870157 (Hommes > Manteaux > Pardessus et manteaux longs ; The Kooples ; Noir proposé → Gris ; Bon état ; Laine ; Grand présélectionné → Moyen).
+- 250 Sweat Naetur lilas Made in Portugal S 19,24 — 20h21 — items/11349123944 (Hommes > Sweats ; « Utiliser Naetur comme marque » ; Lila + Violet ; Très bon état ; Coton ; Moyen → Petit).
+- 251 Sweat Adidas vintage années 2000 noir L 14,24 — 20h37 — items/11349357143 (Hommes > Sweats ; adidas ; Noir ; Bon état ; Coton ; Moyen → Petit).
+- 252 Hoodie Krooked vert XL 19,24 — 20h53 — items/11349587962 (Pulls et pulls à capuche ; « Utiliser Krooked comme marque » ; Vert foncé ; Bon état ; Coton ; Moyen → Petit).
+- Aucun doublon actif. Pas de dépôt Vestiaire (règle du 27/12). Accès au dossier CNCRT_DROP redemandé et accordé à 19h37.
+- Prochains soirs : rien de programmé (a_publier.json vide hors réserve été/stand-by) → bouche-trou réserve été possible le 29/12 (037 047 131, délai de 3 jours passé).
 
 ## Publiées le 27/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261227soir ; dossiers HP écrits)
 - Suppression croisée : aucune nouvelle vente (Vinted : dernières = 217 et 095 du 26/12 ; aucune annonce fermée inconnue. Vestiaire : 10 en vente, 3 vendus — 217/74350082 n'est plus en vente, ménage fait par Guillaume).

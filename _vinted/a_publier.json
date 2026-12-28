@@ -817,28 +817,6 @@
   "lien": "https://www.vinted.fr/items/11216882906"
  },
  {
-  "ref": "234",
-  "dossier_photos": "234",
-  "n": 9,
-  "titre": "Combinaison de ski K-Way vintage Albertville 92 colorblock 10 ans",
-  "description": "Combinaison de ski K-Way vintage, fournisseur officiel des Jeux olympiques d'hiver d'Albertville 92. Colorblock bleu, rose, jaune et menthe, avec ceinture et imprimé « Art Fun » dans le dos.",
-  "marque": "K-Way",
-  "taille": "10 ans / 140 cm",
-  "etat": "Bon état",
-  "couleur": "Bleu",
-  "couleur2": "Rose",
-  "matiere": "Polyamide",
-  "categorie": "Enfants > Vêtements pour garçons > Combinaisons de ski",
-  "prix": 24.24,
-  "colis": "Moyen",
-  "republication": false,
-  "publier_le": "2026-12-14 20h51",
-  "notes": "Nouvel article 14/12 (étiquette 10A). Traces vertes de transfert de l'imprimé sur le devant (signalées à Guillaume). Vestiaire : tester K-Way (mode garçon, ≥ 30 €). Prix d'achat 2 € (Guillaume 14/12) → colonne G de l'Excel à la publication. | 14/12 soir : non publiée (publication bloquée par le contrôle de sécurité de la session) → reportée au 16/12 20h09.",
-  "prix_achat": 2,
-  "publie_le_reel": "2026-12-14 21h30",
-  "lien": "https://www.vinted.fr/items/11218210737"
- },
- {
   "ref": "236",
   "dossier_photos": "236",
   "n": 12,
@@ -1309,31 +1287,6 @@
   "notes": "Supprimée le 23/12 (19 vues, 5 favoris, 26 j ; baisse unique 9,24 → 7,24 le 15/12 + 7 j ; ancienne annonce 10994179028). Achat 3 €. PLUS JAMAIS DE BAISSE. Photos 2e en 1re dans 131r. Vestiaire : Aidek Mabrouk refusée."
  },
  {
-  "ref": "244",
-  "dossier_photos": "244c",
-  "n": 10,
-  "titre": "Polaire Adidas vintage 2001 gris anthracite logo brodé L",
-  "description": "Polaire Adidas de 2001 à col rond, avec le petit logo brodé ton sur ton et le bas ajustable par cordon.",
-  "marque": "adidas",
-  "taille": "L",
-  "etat": "Très bon état",
-  "couleur": "Gris",
-  "couleur2": null,
-  "categorie": "Hommes > Vêtements > Sweats et pulls > Sweats",
-  "matiere": "Polaire",
-  "prix": 17.24,
-  "colis": "Petit",
-  "republication": false,
-  "publier_le": "2026-12-27 19h58",
-  "notes": "Nouvel article (27/12), photos ChatGPT définitives. Étiquette GB 42/44 = 186 = L. Achat 0,50 €. Année 2001 (Guillaume). Créer la ligne Excel à la publication. Vestiaire : Adidas acceptée. | 27/12 20h17 : annonce 11335707181 publiée à 19h58 puis en 404 moins de 20 min après (absente de la garde-robe, pas supprimée par nous) → probablement retirée par la modération Vinted (Vinted demandait des photos de preuve d'authenticité : logo/étiquette). NE PAS republier sans l'avis de Guillaume. 1re annonce supprimée par Guillaume (contours) ; remise en ligne avec 244c.",
-  "prix_achat": 0.5,
-  "vestiaire": "NON : aucun dépôt automatique (Guillaume 27/12)",
-  "publie_le_reel": "2026-12-27 21h12",
-  "lien": "https://www.vinted.fr/items/11336711831",
-  "statut_vinted": "retirée par Vinted ?",
-  "ancien_lien": "https://www.vinted.fr/items/11335707181"
- },
- {
   "ref": "245",
   "dossier_photos": "245",
   "n": 10,
@@ -1421,7 +1374,10 @@
   "republication": false,
   "publier_le": "2026-12-28 19h36",
   "vestiaire": "NON : aucun dépôt automatique (Guillaume 27/12)",
-  "notes": "Nouvel article (27/12), photos ChatGPT définitives. Étiquette M homme, nylon, doublure polaire. Achat 2 €."
+  "notes": "Nouvel article (27/12), photos ChatGPT définitives. Étiquette M homme, nylon, doublure polaire. Achat 2 €.",
+  "publie_le_reel": "2026-12-28 19h36",
+  "lien": "https://www.vinted.fr/items/11348477703",
+  "cat_reelle": "Hommes > Vêtements de sport et accessoires > Pantalons"
  },
  {
   "ref": "249",
@@ -1442,7 +1398,10 @@
   "republication": false,
   "publier_le": "2026-12-28 20h04",
   "vestiaire": "NON : aucun dépôt automatique",
-  "notes": "Nouvel article (28/12), photos ChatGPT définitives. Taille L et doublure décousue validées par Guillaume. Achat 2 €. Colis Moyen. Créer la ligne Excel à la publication. Prix 29,24 fixé par Guillaume."
+  "notes": "Nouvel article (28/12), photos ChatGPT définitives. Taille L et doublure décousue validées par Guillaume. Achat 2 €. Colis Moyen. Créer la ligne Excel à la publication. Prix 29,24 fixé par Guillaume.",
+  "publie_le_reel": "2026-12-28 20h04",
+  "lien": "https://www.vinted.fr/items/11348870157",
+  "cat_reelle": "Hommes > Manteaux > Pardessus et manteaux longs"
  },
  {
   "ref": "250",
@@ -1463,7 +1422,10 @@
   "republication": false,
   "publier_le": "2026-12-28 20h21",
   "vestiaire": "NON : aucun dépôt automatique",
-  "notes": "Nouvel article (28/12), photos ChatGPT définitives, contours vérifiés. Étiquette S, coupe oversize. Marque : si « Naetur » absente de la liste Vinted, « Utiliser Naetur comme marque ». Achat 0,50 €."
+  "notes": "Nouvel article (28/12), photos ChatGPT définitives, contours vérifiés. Étiquette S, coupe oversize. Marque : si « Naetur » absente de la liste Vinted, « Utiliser Naetur comme marque ». Achat 0,50 €.",
+  "publie_le_reel": "2026-12-28 20h21",
+  "lien": "https://www.vinted.fr/items/11349123944",
+  "cat_reelle": "Hommes > Sweats et pulls > Sweats"
  },
  {
   "ref": "251",
@@ -1484,7 +1446,10 @@
   "republication": false,
   "publier_le": "2026-12-28 20h37",
   "vestiaire": "NON : aucun dépôt automatique",
-  "notes": "Nouvel article (28/12), photos ChatGPT définitives, contours vérifiés. Étiquette de taille effacée : L estimé au mètre (57 cm aisselles, 66 cm de long). Achat 0,50 €."
+  "notes": "Nouvel article (28/12), photos ChatGPT définitives, contours vérifiés. Étiquette de taille effacée : L estimé au mètre (57 cm aisselles, 66 cm de long). Achat 0,50 €.",
+  "publie_le_reel": "2026-12-28 20h37",
+  "lien": "https://www.vinted.fr/items/11349357143",
+  "cat_reelle": "Hommes > Sweats et pulls > Sweats"
  },
  {
   "ref": "252",
@@ -1505,6 +1470,9 @@
   "republication": false,
   "publier_le": "2026-12-28 20h53",
   "vestiaire": "NON : aucun dépôt automatique",
-  "notes": "Nouvel article (28/12), photos ChatGPT définitives, contours vérifiés. Étiquette de taille coupée : XL estimé au mètre (61 cm aisselles, 71 cm de long). Marque : si « Krooked » absente, « Utiliser Krooked comme marque ». Achat 0,50 €."
+  "notes": "Nouvel article (28/12), photos ChatGPT définitives, contours vérifiés. Étiquette de taille coupée : XL estimé au mètre (61 cm aisselles, 71 cm de long). Marque : si « Krooked » absente, « Utiliser Krooked comme marque ». Achat 0,50 €.",
+  "publie_le_reel": "2026-12-28 20h53",
+  "lien": "https://www.vinted.fr/items/11349587962",
+  "cat_reelle": "Hommes > Sweats et pulls > Pulls et pulls à capuche"
  }
 ]
