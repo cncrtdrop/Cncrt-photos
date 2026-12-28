@@ -12,7 +12,7 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - **249 Manteau The Kooples homme laine gris anthracite capuche fourrée L 49,24** : programmée 28/12 20h04 (photos 249/, 7). Ligne Excel À CRÉER à la publication ; achat 2 €. Moyen. Doublure décousue signalée.
 - **250 Sweat Naetur oversize lilas délavé logo brodé Made in Portugal S 19,24** : programmée 28/12 20h21 (photos 250/, 8). Ligne Excel À CRÉER à la publication ; achat 0,5 €. Petit.
 - **251 Sweat Adidas vintage années 2000 noir gros logo brodé L 14,24** : programmée 28/12 20h37 (photos 251/, 7). Ligne Excel À CRÉER à la publication ; achat 0,5 €. Petit.
-- **252 Hoodie Krooked Skateboarding vert logo yeux Mark Gonzales XL 19,24** : programmée 28/12 20h53 (photos 252/, 9). Ligne Excel À CRÉER à la publication ; achat ? (demandé) €. Petit.
+- **252 Hoodie Krooked Skateboarding vert logo yeux Mark Gonzales XL 19,24** : programmée 28/12 20h53 (photos 252/, 9). Ligne Excel À CRÉER à la publication ; achat 0,5 €. Petit.
 - FAIT 27/12 soir : 088 244 245 246 247 en ligne (244 remise en ligne 21h12). Prochain : 28/12 248 19h36 · 249 20h04 · 250 20h21 · 251 20h37 · 252 20h53
 
 ## Publiées le 27/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261227soir ; dossiers HP écrits)
