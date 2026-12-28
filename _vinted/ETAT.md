@@ -9,6 +9,7 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - **246 Hoodie GAP x Basquiat blanc cassé imprimé Dos Cabezas dos S 17,24** : programmée 27/12 20h33 (photos ChatGPT définitives, 246/, 10 photos). Ligne Excel À CRÉER à la publication ; achat 0,50 €. Petit. Défaut signalé par Guillaume : légères traces capuche.
 - **247 Sweat Maison Margiela « Vitamin Print » AH 2018 rouge et blanc Made in Italy M 149,24** : programmée 27/12 20h52 (photos ChatGPT définitives, 247/, 8 photos). Ligne Excel À CRÉER à la publication ; achat 0,50 €. Petit. Taches + étiquette du col retirée signalées. Vestiaire : DÉPOSÉ 199 € — 75483770 (ne pas redéposer).
 - **248 Pantalon de ski Columbia homme gris à bretelles imperméable M 19,24** : programmée 28/12 19h36 (photos ChatGPT définitives, 248/, 8 photos). Ligne Excel À CRÉER à la publication ; achat 2 €. Petit. 
+- **249 Manteau The Kooples homme laine gris anthracite 49,24 : EN ATTENTE, NE PAS PUBLIER** tant que Guillaume n'a pas confirmé la taille (photos 249/, 7). Créneau 28/12 20h04 s'il répond avant 19h15.
 - FAIT 27/12 soir : 088 244 245 246 247 en ligne (244 remise en ligne 21h12). Prochain : 28/12 248 19h36
 
 ## Publiées le 27/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261227soir ; dossiers HP écrits)
