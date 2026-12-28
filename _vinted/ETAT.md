@@ -14,8 +14,9 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - **251 Sweat Adidas vintage années 2000 noir gros logo brodé L 14,24** : programmée 28/12 20h37 (photos 251/, 7). Ligne Excel À CRÉER à la publication ; achat 0,5 €. Petit.
 - **252 Hoodie Krooked Skateboarding vert logo yeux Mark Gonzales XL 19,24** : programmée 28/12 20h53 (photos 252/, 9). Ligne Excel À CRÉER à la publication ; achat 0,5 €. Petit.
 - **253 Jogging Jordan Dri-FIT gris bandes noires logo Jumpman XL 12,24** : programmée 29/12 19h42 (photos 253/, 7). Ligne Excel À CRÉER à la publication ; achat 0,5 €. Petit.
+- **254 Veste O'Neill vintage surf à carreaux vert d'eau gros logo dos S 19,24** : programmée 29/12 19h58 (photos 254/, 8). Ligne Excel À CRÉER à la publication ; achat ? (demandé) €. Petit.
 - FAIT 27/12 soir : 088 244 245 246 247 en ligne (244 remise en ligne 21h12). FAIT 28/12 soir : 248 249 250 251 252 en ligne. Plus aucun article programmé dans a_publier.json (reste : réserve été 037 047 131 ; 205 stand-by).
-- **PROGRAMMÉ 29/12** : 253 19h42
+- **PROGRAMMÉ 29/12** : 253 19h42 · 254 19h58
 
 ## Publiées le 28/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261228soir ; dossiers HP écrits)
 - **2 ventes Vinted → 2 COLIS À ENVOYER (244 bordereau envoyé, à expédier ; 234 déjà expédiée)** : **234 Combinaison de ski K-Way Albertville 92 10 ans 15,50 €** (27/12 21h39, après la tâche du soir) et **244 Polaire Adidas vintage 2001 L 15,50 €** (28/12 14h17). Excel Vendu ; dossiers Vendus\234_Combinaison-de-ski-K-Way-vintage-Albertville et Vendus\244_Polaire-Adidas-vintage-2001-gris-anthracite-l (anciens En ligne\234_… et En ligne\244_… à mettre à la corbeille). Retirées de a_publier.json.
