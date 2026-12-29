@@ -1,7 +1,6 @@
 # État CNCRT DROP — mis à jour le 29/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
-- **PROGRAMMÉ 30/12** : 256 Sweat CXL by Christian Lacroix noir L 16,24 → 19h34 (SECOURS seulement : la conversation « Vinted 27/12 » la publie le 29/12 vers 20h41 ; photos 256/, 7 ; achat 0,50 € ; Petit) · 257 Hoodie Justin Bieber Purpose Tour 2016 M 19,24 → 19h51 (SECOURS aussi : publiée le 29/12 après la 256 par la conversation « Vinted 27/12 » ; photos 257/, 9 ; achat 0,50 € ; Petit)
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
 
 ## Publiées le 29/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261229soir ; dossiers HP écrits)
@@ -9,6 +8,8 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - 253 Jogging Jordan Dri-FIT gris XL 12,24 — 19h42 — items/11362134347 (Hommes > Pantalons > Jogging, suggestion Vinted ; Jordan ; Gris + Noir ; Bon état ; Coton ; Petit). Dossier HP En ligne\253_Jogging-Jordan-Dri-FIT-gris-bandes-noires-log.
 - 254 Veste zippée O'Neill vintage à carreaux vert d'eau S 19,24 — 19h58 — items/11362362378 (Vestes coupe-vent, suggestion Vinted ; O'Neill ; Menthe + Blanc ; Bon état ; Coton ; Grand présélectionné → Petit). Dossier HP En ligne\254_Veste-zippee-O-Neill-vintage-a-carreaux-vert.
 - 255 Sweat Reebok vintage début années 90 Made in USA M 24,24 — 20h17 — items/11362636068 (Hommes > Sweats ; Reebok ; Marine ; Bon état ; Coton ; Moyen présélectionné → Petit ; cases mesures laissées vides). Dossier HP En ligne\255_Sweat-Reebok-vintage-debut-annees-90-Made-in.
+- 256 Sweat CXL by Christian Lacroix noir L 16,24 — 20h43 — items/11363007919 (Hommes > Sweats ; Christian Lacroix, Vinted avait mis Lacoste ; Noir + Rouge ; Petit) — publiée par la conversation « Vinted 27/12 ».
+- 257 Hoodie merch officiel Justin Bieber Purpose Tour 2016 noir M 19,24 — 20h51 — items/11363133072 (Hommes > Pulls à capuche ; Justin Bieber ; Noir + Violet ; Petit) — idem.
 - Aucun doublon actif. Pas de bouche-trou réserve été (3 articles automne-hiver dus). Pas de dépôt Vestiaire. Accès au dossier CNCRT_DROP accordé à 19h22.
 - NB formulaire : les listes Taille/État/Couleur/Matière exigent un VRAI clic (le clic JS ne coche pas) ; fenêtre 1024 px → coordonnées = clientX/Y.
 - Prochains soirs : rien de programmé (a_publier.json : réserve été 037 047 131 ; 205 stand-by).

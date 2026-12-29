@@ -1,5 +1,26 @@
 [
  {
+  "ref": "258",
+  "dossier_photos": "258",
+  "n": 10,
+  "titre": "Pantalon de ski Columbia homme noir imperméable et chaud XL",
+  "description": "Pantalon de ski Columbia noir pour homme, doublé et chaud, en tissu imperméable et respirant. Taille ajustable et guêtres anti-neige en bas des jambes.",
+  "marque": "Columbia",
+  "taille": "XL",
+  "etat": "Bon état",
+  "couleur": "Noir",
+  "couleur2": null,
+  "categorie": "Hommes, pantalon de ski (comme la 248)",
+  "matiere": "Nylon",
+  "prix": 19.24,
+  "prix_achat": null,
+  "colis": "Petit",
+  "republication": false,
+  "publier_le": "2026-12-29 21h07",
+  "vestiaire": "NON : aucun dépôt automatique",
+  "notes": "Nouvel article (29/12 20h49), Guillaume la veut ce soir après 21h : publiée par la conversation « Vinted 27/12 ». Étiquette XL homme. Contours vérifiés. Prix d'achat demandé."
+ },
+ {
   "ref": "257",
   "dossier_photos": "257",
   "n": 9,
@@ -16,9 +37,11 @@
   "prix_achat": 0.5,
   "colis": "Petit",
   "republication": false,
-  "publier_le": "2026-12-30 19h51",
+  "publier_le": "2026-12-29 20h51",
   "vestiaire": "NON : aucun dépôt automatique",
-  "notes": "Nouvel article (29/12), photos ChatGPT, photo de dos entière en 1re (demande Guillaume), contours vérifiés. Étiquette Gildan M. Guillaume la veut CE SOIR : publiée après la 256 (vers 20h53) par la conversation « Vinted 27/12 », pas par la tâche du soir. Le 30/12 ne sert que de secours ; vérifier d'abord qu'elle n'est pas déjà en ligne. Merch officiel confirmé par Guillaume (29/12) → prix 19,24."
+  "notes": "Nouvel article (29/12), photos ChatGPT, photo de dos entière en 1re (demande Guillaume), contours vérifiés. Étiquette Gildan M. Guillaume la veut CE SOIR : publiée après la 256 (vers 20h53) par la conversation « Vinted 27/12 », pas par la tâche du soir. Le 30/12 ne sert que de secours ; vérifier d'abord qu'elle n'est pas déjà en ligne. Merch officiel confirmé par Guillaume (29/12) → prix 19,24.",
+  "publie_le_reel": "2026-12-29 20h51",
+  "lien": "https://www.vinted.fr/items/11363133072"
  },
  {
   "ref": "256",
@@ -37,9 +60,11 @@
   "prix_achat": 0.5,
   "colis": "Petit",
   "republication": false,
-  "publier_le": "2026-12-30 19h34",
+  "publier_le": "2026-12-29 20h43",
   "vestiaire": "NON : aucun dépôt automatique",
-  "notes": "Nouvel article (29/12), photos ChatGPT, contours vérifiés. Étiquette L. Bon état, achat 0,50 €. Guillaume la veut CE SOIR : publiée vers 20h41 par la conversation « Vinted 27/12 » (pas par la tâche du soir). Le 30/12 ne sert que de secours si elle n'a pas de publie_le_reel ; vérifier d'abord qu'elle n'est pas déjà en ligne."
+  "notes": "Nouvel article (29/12), photos ChatGPT, contours vérifiés. Étiquette L. Bon état, achat 0,50 €. Guillaume la veut CE SOIR : publiée vers 20h41 par la conversation « Vinted 27/12 » (pas par la tâche du soir). Le 30/12 ne sert que de secours si elle n'a pas de publie_le_reel ; vérifier d'abord qu'elle n'est pas déjà en ligne.",
+  "publie_le_reel": "2026-12-29 20h43",
+  "lien": "https://www.vinted.fr/items/11363007919"
  },
  {
   "ref": "037",
