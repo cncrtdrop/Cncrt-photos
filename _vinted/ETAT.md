@@ -1,8 +1,17 @@
-# État CNCRT DROP — mis à jour le 29/12/2026 (passe quotidienne)
+# État CNCRT DROP — mis à jour le 29/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 - **PROGRAMMÉ 30/12** : 256 Sweat CXL by Christian Lacroix noir L 16,24 → 19h34 (SECOURS seulement : la conversation « Vinted 27/12 » la publie le 29/12 vers 20h41 ; photos 256/, 7 ; achat 0,50 € ; Petit) · 257 Hoodie Justin Bieber Purpose Tour 2016 M 14,24 → 19h51 (SECOURS aussi : publiée le 29/12 après la 256 par la conversation « Vinted 27/12 » ; photos 257/, 9 ; achat 0,50 € ; Petit)
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
+
+## Publiées le 29/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261229soir ; dossiers HP écrits)
+- Suppression croisée : aucune nouvelle vente depuis midi (Vinted : dernières = 252 et 248 du 29/12, déjà traitées ; 24 actives avant publication, aucune fermée inconnue. Vestiaire : 10 en vente, 3 vendus, inchangé).
+- 253 Jogging Jordan Dri-FIT gris XL 12,24 — 19h42 — items/11362134347 (Hommes > Pantalons > Jogging, suggestion Vinted ; Jordan ; Gris + Noir ; Bon état ; Coton ; Petit). Dossier HP En ligne\253_Jogging-Jordan-Dri-FIT-gris-bandes-noires-log.
+- 254 Veste zippée O'Neill vintage à carreaux vert d'eau S 19,24 — 19h58 — items/11362362378 (Vestes coupe-vent, suggestion Vinted ; O'Neill ; Menthe + Blanc ; Bon état ; Coton ; Grand présélectionné → Petit). Dossier HP En ligne\254_Veste-zippee-O-Neill-vintage-a-carreaux-vert.
+- 255 Sweat Reebok vintage début années 90 Made in USA M 24,24 — 20h17 — items/11362636068 (Hommes > Sweats ; Reebok ; Marine ; Bon état ; Coton ; Moyen présélectionné → Petit ; cases mesures laissées vides). Dossier HP En ligne\255_Sweat-Reebok-vintage-debut-annees-90-Made-in.
+- Aucun doublon actif. Pas de bouche-trou réserve été (3 articles automne-hiver dus). Pas de dépôt Vestiaire. Accès au dossier CNCRT_DROP accordé à 19h22.
+- NB formulaire : les listes Taille/État/Couleur/Matière exigent un VRAI clic (le clic JS ne coche pas) ; fenêtre 1024 px → coordonnées = clientX/Y.
+- Prochains soirs : rien de programmé (a_publier.json : réserve été 037 047 131 ; 205 stand-by).
 
 ## Passe quotidienne 29/12 (0 action Vinted ; veille 0 — rien d'éligible ; Excel + Journal à jour : Inventaire_v20261229, fait à la main après accord de Guillaume)
 - **2 nouvelles ventes Vinted (bordereaux envoyés → 2 COLIS À ENVOYER)** : **252 Hoodie Krooked vert XL 19,24 €** (29/12 10h46) et **248 Pantalon de ski Columbia homme gris M 15,00 €** (29/12 00h09). Retirées de a_publier.json. Jamais sur Vestiaire → aucune suppression croisée. 234 désormais expédiée. Excel Vendu + Journal FAITS ; dossiers Vendus\248_… et Vendus\252_… restent à écrire. **27 lignes « En ligne » absentes de Vinted passées en « Retiré »** : 006 020 031 032 080 130bis 189 190 192 198 202 207 208 210 211 212 222 223 224 227 228 231 232 233 240 241 242.
@@ -25,7 +34,7 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - **254 Veste zippée O'Neill vintage à carreaux vert d'eau gros logo dos S 19,24** : programmée 29/12 19h58 (photos 254/, 8). Ligne Excel À CRÉER à la publication ; achat 2 €. Petit.
 - **255 Sweat Reebok vintage début années 90 Made in USA Union Jack marine M 24,24** : programmée 29/12 20h17 (photos 255/, 8). Ligne Excel À CRÉER à la publication ; achat 0,5 €. Petit.
 - FAIT 27/12 soir : 088 244 245 246 247 en ligne (244 remise en ligne 21h12). FAIT 28/12 soir : 248 249 250 251 252 en ligne. Plus aucun article programmé dans a_publier.json (reste : réserve été 037 047 131 ; 205 stand-by).
-- **PROGRAMMÉ 29/12** : 253 19h42 · 254 19h58 · 255 20h17
+- FAIT 29/12 soir : 253 254 255 en ligne.
 
 ## Publiées le 28/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261228soir ; dossiers HP écrits)
 - **2 ventes Vinted → 2 COLIS À ENVOYER (244 bordereau envoyé, à expédier ; 234 déjà expédiée)** : **234 Combinaison de ski K-Way Albertville 92 10 ans 15,50 €** (27/12 21h39, après la tâche du soir) et **244 Polaire Adidas vintage 2001 L 15,50 €** (28/12 14h17). Excel Vendu ; dossiers Vendus\234_Combinaison-de-ski-K-Way-vintage-Albertville et Vendus\244_Polaire-Adidas-vintage-2001-gris-anthracite-l (anciens En ligne\234_… et En ligne\244_… à mettre à la corbeille). Retirées de a_publier.json.
