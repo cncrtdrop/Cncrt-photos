@@ -10,6 +10,7 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - 255 Sweat Reebok vintage début années 90 Made in USA M 24,24 — 20h17 — items/11362636068 (Hommes > Sweats ; Reebok ; Marine ; Bon état ; Coton ; Moyen présélectionné → Petit ; cases mesures laissées vides). Dossier HP En ligne\255_Sweat-Reebok-vintage-debut-annees-90-Made-in.
 - 256 Sweat CXL by Christian Lacroix noir L 16,24 — 20h43 — items/11363007919 (Hommes > Sweats ; Christian Lacroix, Vinted avait mis Lacoste ; Noir + Rouge ; Petit) — publiée par la conversation « Vinted 27/12 ».
 - 257 Hoodie merch officiel Justin Bieber Purpose Tour 2016 noir M 19,24 — 20h51 — items/11363133072 (Hommes > Pulls à capuche ; Justin Bieber ; Noir + Violet ; Petit) — idem.
+- 258 Pantalon de ski Columbia homme noir XL 19,24 — 21h07 — items/11363359484 (Hommes > Vêtements de sport > Pantalons ; Columbia ; Noir ; Nylon ; Petit) — idem. Prix d'achat et état à confirmer par Guillaume.
 - Aucun doublon actif. Pas de bouche-trou réserve été (3 articles automne-hiver dus). Pas de dépôt Vestiaire. Accès au dossier CNCRT_DROP accordé à 19h22.
 - NB formulaire : les listes Taille/État/Couleur/Matière exigent un VRAI clic (le clic JS ne coche pas) ; fenêtre 1024 px → coordonnées = clientX/Y.
 - Prochains soirs : rien de programmé (a_publier.json : réserve été 037 047 131 ; 205 stand-by).
