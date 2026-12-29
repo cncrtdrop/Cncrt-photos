@@ -1,7 +1,14 @@
-# État CNCRT DROP — mis à jour le 28/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 29/12/2026 (passe quotidienne)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
+
+## Passe quotidienne 29/12 (0 action Vinted ; veille 0 — rien d'éligible ; EXCEL NON MIS À JOUR : accès au dossier CNCRT_DROP refusé par le mode auto)
+- **2 nouvelles ventes Vinted (bordereaux envoyés → 2 COLIS À ENVOYER)** : **252 Hoodie Krooked vert XL 19,24 €** (29/12 10h46) et **248 Pantalon de ski Columbia homme gris M 15,00 €** (29/12 00h09). Retirées de a_publier.json. Jamais sur Vestiaire → aucune suppression croisée. 234 désormais expédiée. **À REPORTER dans l'Excel à la prochaine passe** (Vendu, prix, date, Journal, dossiers Vendus\248_… et Vendus\252_…).
+- Vestiaire : 10 en vente, 3 vendus (inchangé) → aucune vente.
+- **⚠ 22 ANNONCES VINTED DISPARUES (404, non vendues, pas supprimées par nous) depuis le 27/12** : seulement 24 annonces actives (item_count 24 ; given_item_count 261 = ventes cohérentes). Disparues notamment : 192 080 130bis 242 241 210 240 207 208 198 202 231 232 233 229 032 031 020 227 224 223 222 228 190 (+ probablement 211 212 et d'autres). Suppression par Guillaume ou modération Vinted : inconnu → signalé à Guillaume. NE RIEN REPUBLIER de ces réfs sans son avis ; Excel à passer en « Retiré » quand l'accès revient.
+- Actives (24) : 251 250 249 247 246 245 088 071 004 139 160 209 243 143 239 097 049 196 005 188 175 169 Magenta veste-chemise (10300877783) 083.
+- Baisses : aucune éligible (≥5 fav >10 j : 049 déjà baissée, 005 169 083 prix Guillaume ; 160 139 245 trop récentes). Suppressions : aucune (<30 vues >21 j : aucune ; 143 9 vues mais 15 j → éligible vers le 04/01).
 
 ## Nouveaux articles du 27/12 (conversation « Vinted 27/12 »)
 - **244 Polaire Adidas vintage 2001 gris anthracite L 17,24** : programmée 27/12 19h58 (photos ChatGPT définitives, 244/, 10 photos). Ligne Excel À CRÉER à la publication ; achat 0,50 €. Petit.
