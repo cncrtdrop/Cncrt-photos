@@ -1,6 +1,7 @@
 # État CNCRT DROP — mis à jour le 29/12/2026 (passe quotidienne)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
+- **PROGRAMMÉ 30/12** : 256 Sweat CXL by Christian Lacroix noir L 16,24 → 19h34 (photos 256/, 7 ; ligne Excel À CRÉER ; achat demandé ; Petit)
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
 
 ## Passe quotidienne 29/12 (0 action Vinted ; veille 0 — rien d'éligible ; Excel + Journal à jour : Inventaire_v20261229, fait à la main après accord de Guillaume)
