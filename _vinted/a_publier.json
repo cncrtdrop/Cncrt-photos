@@ -298,10 +298,11 @@
     "prix": 6.24,
     "colis": "Moyen",
     "republication": true,
-    "publier_le": "2026-12-07 17h23",
+    "publier_le": null,
     "notes": "Supprimée le 03/12 par la passe quotidienne (4 vues, 1 favori en 22 j ; ancienne annonce 10760581324). Achat 1 € (plancher 5,24). | Republication décalée au 06/12 (Guillaume : pas le jour même de la suppression). | 06/12 : non publiée — HP déconnecté du pont vers 20h10 (formulaire rempli mais pas validé), reportée au 07/12 19h43.",
     "publie_le_reel": "2026-12-07 17h23",
-    "lien": "https://www.vinted.fr/items/11126307166"
+    "lien": "https://www.vinted.fr/items/11126307166",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "007",
@@ -345,7 +346,8 @@
     "notes": "Supprimée le 07/12 par la passe quotidienne (14 vues, 2 favoris en 22 j ; ancienne annonce 10829579019). Achat 2,5 € (plancher 5,24). Réserve été (bouche-trou), pas avant le 10/12.",
     "publie_le_reel": "2026-12-11 19h37",
     "lien": "https://www.vinted.fr/items/11177763354",
-    "vestiaire": "déposé 11/12 30 € (brouillon 96759373, product_id à relever)"
+    "vestiaire": "déposé 11/12 30 € (brouillon 96759373, product_id à relever)",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "031",
@@ -367,7 +369,8 @@
     "reserve": "été",
     "notes": "Supprimée le 07/12 par la passe quotidienne (9 vues, 0 favori en 23 j ; ancienne annonce 10811242311). Achat 7,5 € (plancher 9,24). Réserve été, pas avant le 10/12.",
     "publie_le_reel": "2026-12-11 19h53",
-    "lien": "https://www.vinted.fr/items/11177958231"
+    "lien": "https://www.vinted.fr/items/11177958231",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "032",
@@ -389,7 +392,8 @@
     "reserve": "été",
     "notes": "Supprimée le 07/12 par la passe quotidienne (3 vues, 0 favori en 23 j ; ancienne annonce 10811345618). Achat 7,5 € (plancher 9,24). Réserve été, pas avant le 10/12.",
     "publie_le_reel": "2026-12-11 20h14",
-    "lien": "https://www.vinted.fr/items/11178194952"
+    "lien": "https://www.vinted.fr/items/11178194952",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "221",
@@ -434,10 +438,11 @@
       "longueur_cm": 70
     },
     "republication": false,
-    "publier_le": "2026-12-07 20h06",
+    "publier_le": null,
     "notes": "Nouvel article 07/12. Taille L décidée par Guillaume (pas d'étiquette de taille). Mesures uniquement dans les cases Vinted si elles existent, jamais dans la description. Photos dans l'ordre exact de Guillaume (01 = gilet à plat), 10-11 = photos avec le mètre. Si « Suzuki » n'existe pas comme marque Vinted : « Utiliser \"Suzuki\" comme marque ». Pas de ligne Excel : créer la réf 222 à la publication.",
     "publie_le_reel": "2026-12-07 20h09",
-    "lien": "https://www.vinted.fr/items/11128673157"
+    "lien": "https://www.vinted.fr/items/11128673157",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "223",
@@ -459,10 +464,11 @@
       "longueur_cm": 70
     },
     "republication": false,
-    "publier_le": "2026-12-07 20h31",
+    "publier_le": null,
     "notes": "Nouvel article 07/12. Guillaume : mettre en avant le Made in USA. Photos dans l'ordre exact de Guillaume, 09-10 = mesures. Si « Homage » n'existe pas : « Utiliser \"Homage\" comme marque ». Pas de ligne Excel : créer la réf 223 à la publication.",
     "publie_le_reel": "2026-12-07 20h41",
-    "lien": "https://www.vinted.fr/items/11129140965"
+    "lien": "https://www.vinted.fr/items/11129140965",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "224",
@@ -485,10 +491,11 @@
       "longueur_cm": 85
     },
     "republication": false,
-    "publier_le": "2026-12-07 21h17",
+    "publier_le": null,
     "notes": "Nouvel article 07/12. Étiquette XL. Composition partiellement cachée (70 % … / 30 % poly…), pays de fabrication non visible → rien dans le titre. Mesures env. 64 cm aisselles, 85 cm longueur (cases Vinted uniquement). Photos dans l'ordre exact de Guillaume. Candidat Vestiaire (tester Cotélac). Pas de ligne Excel : créer la réf 224 à la publication. | Achat corrigé : 2 € pour 224+225 (Guillaume) → 1 € chacun. | Reporté au 08/12 20h33 par la tâche du soir du 07/12 (5 publications max par soir). | Publié le 07/12 21h17 à la main (demande de Guillaume).",
     "publie_le_reel": "2026-12-07 21h17",
-    "lien": "https://www.vinted.fr/items/11129580623"
+    "lien": "https://www.vinted.fr/items/11129580623",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "225",
@@ -560,10 +567,11 @@
       "longueur_cm": 70
     },
     "republication": false,
-    "publier_le": "2026-12-08 20h09",
+    "publier_le": null,
     "notes": "Nouvel article 07/12. Étiquette S, fabriqué au Pakistan → ne pas mentionner. Achat 0,50 (Guillaume : tout ce lot à 50 centimes). Photos dans l'ordre exact de Guillaume. Pas de ligne Excel : créer la réf 227 à la publication.",
     "publie_le_reel": "2026-12-08 20h09",
-    "lien": "https://www.vinted.fr/items/11141881720"
+    "lien": "https://www.vinted.fr/items/11141881720",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "228",
@@ -585,10 +593,11 @@
       "longueur_cm": 84
     },
     "republication": false,
-    "publier_le": "2026-12-07 19h57",
+    "publier_le": null,
     "notes": "Nouvel article 07/12. Marque inconnue sur le web (ne pas confondre avec Dixie, marque italienne femme) : si « Hauts Dixie » n'existe pas sur Vinted → « Utiliser \"Hauts Dixie\" comme marque ». Pas d'étiquette de composition/pays. Guillaume : Bon état (porté, petite tache au poignet, pas de trou). Taille M (étiquette, Guillaume 07/12). Tache légère au poignet NON signalée (Guillaume). Chemise épaisse, pas surchemise. Dixie de Florence = marque femme, lien non confirmé → ne pas l'écrire. Saison : publier ce soir (règle 07/12). Photos dans l'ordre exact de Guillaume. Pas de ligne Excel : créer la réf 228 à la publication.",
     "publie_le_reel": "2026-12-07 19h57",
-    "lien": "https://www.vinted.fr/items/11128500100"
+    "lien": "https://www.vinted.fr/items/11128500100",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "049",
@@ -723,10 +732,11 @@
     "prix": 13.24,
     "colis": "Moyen",
     "republication": true,
-    "publier_le": "2026-12-18 19h31",
+    "publier_le": null,
     "notes": "Supprimée le 13/12 (baisse unique du 03/12 + 10 j sans vente ; 61 vues, 8 fav ; ancienne annonce 10912468991, 404 vérifié). Achat 5 €. Vestiaire : Quiksilver refusée.",
     "publie_le_reel": "2026-12-18 19h31",
-    "lien": "https://www.vinted.fr/items/11258909507"
+    "lien": "https://www.vinted.fr/items/11258909507",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "199",
@@ -765,11 +775,12 @@
     "prix": 9.24,
     "colis": "Petit",
     "republication": false,
-    "publier_le": "2026-12-14 20h37",
+    "publier_le": null,
     "notes": "Nouvel article 14/12. Couleur BLEU-GRIS (pas vert, corrigé par Guillaume). | 14/12 soir : formulaire rempli mais clic « Ajouter » bloqué par le contrôle de sécurité de la session → reporté au 15/12 20h49 (catégorie conseillée par Vinted : Hommes > Vestes polaires ; couleurs Gris + Bleu ; colis Petit).",
     "prix_achat": 0.5,
     "publie_le_reel": "2026-12-14 21h19",
-    "lien": "https://www.vinted.fr/items/11218059495"
+    "lien": "https://www.vinted.fr/items/11218059495",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "232",
@@ -787,11 +798,12 @@
     "prix": 14.24,
     "colis": "Petit",
     "republication": false,
-    "publier_le": "2026-12-14 20h08",
+    "publier_le": null,
     "notes": "Nouvel article 14/12. Guillaume veut AUSSI Vestiaire : déposer à 30 € dès la passe suivante (Tommy Hilfiger acceptée). Prix d'achat 0,5 € (Guillaume 14/12) → colonne G de l'Excel à la publication.",
     "prix_achat": 0.5,
     "publie_le_reel": "2026-12-14 20h07",
-    "lien": "https://www.vinted.fr/items/11217076174"
+    "lien": "https://www.vinted.fr/items/11217076174",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "233",
@@ -810,11 +822,12 @@
     "colis": "Moyen",
     "republication": false,
     "mesures": "aisselle-aisselle ~54 cm, longueur ~71 cm (cases mesures uniquement, jamais dans la description)",
-    "publier_le": "2026-12-14 19h53",
+    "publier_le": null,
     "notes": "Nouvel article 14/12. Pas d'étiquette de taille : M validé par Guillaume. Nom de l'ancienne propriétaire flouté sur les photos 05-07. Vestiaire : tester si Killy acceptée (≥ 34 €). Prix d'achat 2 € (Guillaume 14/12) → colonne G de l'Excel à la publication.",
     "prix_achat": 2,
     "publie_le_reel": "2026-12-14 19h53",
-    "lien": "https://www.vinted.fr/items/11216882906"
+    "lien": "https://www.vinted.fr/items/11216882906",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "236",
@@ -901,11 +914,12 @@
     "prix": 17.24,
     "colis": "Moyen",
     "republication": true,
-    "publier_le": "2026-12-18 20h14",
+    "publier_le": null,
     "prix_achat": 7,
     "notes": "Supprimée le 15/12 par la passe quotidienne (baisse unique 07/12 + 8 j sans vente ; 6 vues, 0 fav ; ancienne annonce 10929279881, 404 vérifié). 198r = ordre d'origine (2e photo de l'annonce supprimée en 1re). Vestiaire : Com8 refusée.",
     "publie_le_reel": "2026-12-18 20h14",
-    "lien": "https://www.vinted.fr/items/11259308197"
+    "lien": "https://www.vinted.fr/items/11259308197",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "208",
@@ -922,11 +936,12 @@
     "prix": 9.24,
     "colis": "Petit",
     "republication": true,
-    "publier_le": "2026-12-19 19h52",
+    "publier_le": null,
     "prix_achat": 5,
     "notes": "Supprimée le 15/12 par la passe quotidienne (<30 vues après 23 j : 7 vues, 1 fav ; ancienne annonce 10919843412, 404 vérifié). 208r : 2e photo en 1re. Vestiaire 74639805 retiré par Guillaume → ne pas redéposer. | 19/12 : 8 photos gardées. 01-03 fond béton vérifié ; 04-06 éclairage seul ; 07-08 étiquettes zoomées un peu pour couper le tapis (la 08 montre la doublure déchirée : indispensable). Originaux : _originaux/208r.",
     "publie_le_reel": "2026-12-19 19h52",
-    "lien": "https://www.vinted.fr/items/11268946069"
+    "lien": "https://www.vinted.fr/items/11268946069",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "207",
@@ -943,11 +958,12 @@
     "prix": 5.24,
     "colis": "Petit",
     "republication": true,
-    "publier_le": "2026-12-19 20h27",
+    "publier_le": null,
     "prix_achat": 0.5,
     "notes": "Supprimée le 15/12 par la passe quotidienne (<30 vues après 23 j : 6 vues, 1 fav ; ancienne annonce 10919940039, 404 vérifié). 207r : 2e photo en 1re. | 19/12 : 5 photos gardées. 01 (à plat) et 02 (intérieur posé) fond béton en premier, puis photos en main ; photos en main et intérieur : éclairage seul, canapé visible (OK Guillaume). Originaux : _originaux/207r.",
     "publie_le_reel": "2026-12-19 20h27",
-    "lien": "https://www.vinted.fr/items/11269290670"
+    "lien": "https://www.vinted.fr/items/11269290670",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "210",
@@ -963,11 +979,12 @@
     "prix": 14.24,
     "colis": "Petit",
     "republication": true,
-    "publier_le": "2026-12-20 20h13",
+    "publier_le": null,
     "prix_achat": 2,
     "notes": "Supprimée le 17/12 par la passe quotidienne (<30 vues après 23 j : 3 vues, 0 fav ; ancienne annonce 10957014380, 404 vérifié). 210r : 2e photo en 1re. Vestiaire : John Baner refusée.",
     "publie_le_reel": "2026-12-20 20h13",
-    "lien": "https://www.vinted.fr/items/11280046250"
+    "lien": "https://www.vinted.fr/items/11280046250",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "205",
@@ -1008,7 +1025,8 @@
     "prix_achat": 3,
     "notes": "Supprimée le 17/12 par la passe quotidienne (<30 vues après 23 j : 1 vue, 0 fav ; ancienne annonce 10957279594, 404 vérifié). 130bisr : 01/02 inversées. Reste sur Vestiaire 74813715. Prix 3,24 = prix Guillaume (sous le plancher achat+2, à respecter).",
     "publie_le_reel": "2026-12-21 20h09",
-    "lien": "https://www.vinted.fr/items/11289409949"
+    "lien": "https://www.vinted.fr/items/11289409949",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "080",
@@ -1024,11 +1042,12 @@
     "prix": 19.24,
     "colis": "Petit",
     "republication": true,
-    "publier_le": "2026-12-22 19h46",
+    "publier_le": null,
     "prix_achat": 9,
     "notes": "Supprimée le 19/12 par la passe quotidienne (<30 vues après 22 j : 5 vues, 1 fav ; ancienne annonce 10993890485). 080r : 2e photo en 1re. Reste sur Vestiaire 74470865. Vérifier les couleurs dans le formulaire.",
     "publie_le_reel": "2026-12-22 19h46",
-    "lien": "https://www.vinted.fr/items/11297715038"
+    "lien": "https://www.vinted.fr/items/11297715038",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "160",
@@ -1064,11 +1083,12 @@
     "prix": 5.24,
     "colis": "Petit",
     "republication": true,
-    "publier_le": "2026-12-23 19h39",
+    "publier_le": null,
     "prix_achat": 0.5,
     "notes": "Supprimée le 19/12 par la passe quotidienne (<30 vues après 26 j : 6 vues, 1 fav ; ancienne annonce 10943898841). 192r : 2e photo en 1re. Vestiaire 74737663 jamais visible. | Republiée le 23/12 19h39 (T-shirts à manches longues ; Noir + Gris). Vestiaire : pas de redépôt (74737663 jamais visible, statut inconnu).",
     "publie_le_reel": "2026-12-23 19h39",
-    "lien": "https://www.vinted.fr/items/11305205214"
+    "lien": "https://www.vinted.fr/items/11305205214",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "240",
@@ -1084,11 +1104,12 @@
     "prix": 12.24,
     "colis": "Petit",
     "republication": false,
-    "publier_le": "2026-12-19 20h48",
+    "publier_le": null,
     "prix_achat": 0.5,
     "notes": "Nouvel article 19/12. Modèle femme (supposé, Guillaume ok). 7 photos fond béton vérifiées (étiquettes côté OBEY/N°89 préservées) + 4 gros plans. Originaux : _originaux/240. Si la catégorie exacte n'existe pas : la plus proche dans Femmes > Sweats. Pas de mesures dans la description.",
     "publie_le_reel": "2026-12-19 20h52",
-    "lien": "https://www.vinted.fr/items/11269532704"
+    "lien": "https://www.vinted.fr/items/11269532704",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "241",
@@ -1106,11 +1127,12 @@
     "prix": 12.24,
     "colis": "Petit",
     "republication": false,
-    "publier_le": "2026-12-20 20h34",
+    "publier_le": null,
     "prix_achat": 0.5,
     "notes": "Nouvel article 19/12. Marque Pontcarral (donnée par Guillaume ; absente de la liste Vinted → « Utiliser \"Pontcarral\" comme marque »). Taille M estimée d'après mesures (pas d'étiquette, non confirmée). Tache visible sur le devant (photos). 4 photos béton + 5 gros plans. Originaux : _originaux/241.",
     "publie_le_reel": "2026-12-20 20h34",
-    "lien": "https://www.vinted.fr/items/11280294006"
+    "lien": "https://www.vinted.fr/items/11280294006",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "242",
@@ -1128,11 +1150,12 @@
     "prix": 19.24,
     "colis": "Moyen",
     "republication": false,
-    "publier_le": "2026-12-20 20h51",
+    "publier_le": null,
     "prix_achat": 0.5,
     "notes": "Nouvel article 19/12. Pas d'étiquette de taille : XL estimée (64 cm aisselle-aisselle, 68 cm de long). Marque : « Busch » si absente → « Utiliser \"Busch\" comme marque ». 19/12 refait : 6 photos béton vérifiées (face, biais, épaule, ouvert, dos x2) puis 4 sans béton (boucle, étiquette, doublure recadrée, dos redressé recadré). Originaux : _originaux/242.",
     "publie_le_reel": "2026-12-20 20h51",
-    "lien": "https://www.vinted.fr/items/11280491243"
+    "lien": "https://www.vinted.fr/items/11280491243",
+    "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
   },
   {
     "ref": "243",
