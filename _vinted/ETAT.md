@@ -1,7 +1,7 @@
 # État CNCRT DROP — mis à jour le 29/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
-- **PROGRAMMÉ 30/12** : 256 Sweat CXL by Christian Lacroix noir L 16,24 → 19h34 (SECOURS seulement : la conversation « Vinted 27/12 » la publie le 29/12 vers 20h41 ; photos 256/, 7 ; achat 0,50 € ; Petit) · 257 Hoodie Justin Bieber Purpose Tour 2016 M 14,24 → 19h51 (SECOURS aussi : publiée le 29/12 après la 256 par la conversation « Vinted 27/12 » ; photos 257/, 9 ; achat 0,50 € ; Petit)
+- **PROGRAMMÉ 30/12** : 256 Sweat CXL by Christian Lacroix noir L 16,24 → 19h34 (SECOURS seulement : la conversation « Vinted 27/12 » la publie le 29/12 vers 20h41 ; photos 256/, 7 ; achat 0,50 € ; Petit) · 257 Hoodie Justin Bieber Purpose Tour 2016 M 19,24 → 19h51 (SECOURS aussi : publiée le 29/12 après la 256 par la conversation « Vinted 27/12 » ; photos 257/, 9 ; achat 0,50 € ; Petit)
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
 
 ## Publiées le 29/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261229soir ; dossiers HP écrits)
