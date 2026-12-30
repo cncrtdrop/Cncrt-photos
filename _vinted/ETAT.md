@@ -3,6 +3,10 @@
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
 
+## 30/12 soir, par la conversation « Vinted 27/12 »
+- 259 Veste softshell The North Face WindWall noire XS 19,24 — 19h50 — items/11375515351 (Hommes > Vestes coupe-vent ; Noir ; Polyester ; Petit). DÉJÀ PUBLIÉE, ne pas republier ; Excel + dossier HP faits par la conversation après la tâche du soir.
+- Vu à 19h49 sur Vinted : 253 Jordan, 254 O'Neill et 258 Columbia XL sont VENDUES (à passer en Vendu dans l'Excel si pas fait).
+
 ## Publiées le 29/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261229soir ; dossiers HP écrits)
 - Suppression croisée : aucune nouvelle vente depuis midi (Vinted : dernières = 252 et 248 du 29/12, déjà traitées ; 24 actives avant publication, aucune fermée inconnue. Vestiaire : 10 en vente, 3 vendus, inchangé).
 - 253 Jogging Jordan Dri-FIT gris XL 12,24 — 19h42 — items/11362134347 (Hommes > Pantalons > Jogging, suggestion Vinted ; Jordan ; Gris + Noir ; Bon état ; Coton ; Petit). Dossier HP En ligne\253_Jogging-Jordan-Dri-FIT-gris-bandes-noires-log.
