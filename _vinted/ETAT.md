@@ -4,7 +4,9 @@
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
 
 ## 30/12 soir, par la conversation « Vinted 27/12 »
-- 259 Veste softshell The North Face WindWall noire XS 19,24 — 19h50 — items/11375515351 (Hommes > Vestes coupe-vent ; Noir ; Polyester ; Petit). DÉJÀ PUBLIÉE, ne pas republier ; Excel + dossier HP faits par la conversation après la tâche du soir.
+- 259 Veste softshell The North Face WindWall noire XS 19,24 — 19h50 — items/11375515351 (Hommes > Vestes coupe-vent ; Noir ; Polyester ; Petit). DÉJÀ PUBLIÉE, ne pas republier ; Excel + dossier HP faits.
+- 260 Polaire The North Face Polartec femme bleu pétrole XL 19,24 — 19h59 — items/11375638612 (Femmes > Vestes polaires ; Bleu ; Polaire ; Petit). DÉJÀ PUBLIÉE ; Excel + dossier HP faits.
+- 037 Polo Lacoste (bouche-trou de la tâche du soir, items/11375429262) : n'apparaît plus sur le profil à 19h59, donc retiré. Ne pas republier sans l'avis de Guillaume.
 - Vu à 19h49 sur Vinted : 253 Jordan, 254 O'Neill et 258 Columbia XL sont VENDUES (à passer en Vendu dans l'Excel si pas fait).
 
 ## Publiées le 29/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261229soir ; dossiers HP écrits)
