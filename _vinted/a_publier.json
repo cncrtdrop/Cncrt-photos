@@ -16,9 +16,11 @@
   "prix_achat": 0.5,
   "colis": "Petit",
   "republication": false,
-  "publier_le": "2026-12-31 20h08",
+  "publier_le": "2026-12-30 20h43",
   "vestiaire": "NON : aucun dépôt automatique",
-  "notes": "Validée par Guillaume le 30/12 20h28 : publiée vers 20h51 par la conversation « Vinted 27/12 ». La date du 31/12 est un SECOURS : vérifier d’abord qu’elle n’est pas déjà en ligne."
+  "notes": "Validée par Guillaume le 30/12 20h28 : publiée vers 20h51 par la conversation « Vinted 27/12 ». La date du 31/12 est un SECOURS : vérifier d’abord qu’elle n’est pas déjà en ligne.",
+  "publie_le_reel": "2026-12-30 20h43",
+  "lien": "https://www.vinted.fr/items/11376227792"
  },
  {
   "ref": "261",

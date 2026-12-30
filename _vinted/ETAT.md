@@ -15,7 +15,8 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - 259 Veste softshell The North Face WindWall noire XS 19,24 — 19h50 — items/11375515351 (Hommes > Vestes coupe-vent ; Noir ; Polyester ; Petit). DÉJÀ PUBLIÉE, ne pas republier ; Excel + dossier HP faits.
 - 260 Polaire The North Face Polartec femme bleu pétrole XL 19,24 — 19h59 — items/11375638612 (Femmes > Vestes polaires ; Bleu ; Polaire ; Petit). DÉJÀ PUBLIÉE ; Excel + dossier HP faits.
 - 261 Polaire Columbia homme noire col zippé M 14,24 — 20h37 — items/11376155033 (Hommes > Vestes polaires ; Noir ; Polaire ; Petit). DÉJÀ PUBLIÉE ; Excel + dossier HP faits.
-- TEST FOND (Guillaume 30/12 : la nouvelle DA « cartons graffiti » lui paraît faire peu de vues) : 259 260 261 sur cartons. Relevé 20h29 : 259 = 5 vues en 39 min, 260 = 1 vue en 30 min. À comparer le 31/12 au soir.
+- 262 Polaire K-Way vintage bleu nuit M 19,24 — 20h43 — items/11376227792 (Hommes > Vestes polaires ; Vinted avait mis Noir → Marine ; Polaire ; Petit), photos sur BÉTON. DÉJÀ PUBLIÉE ; Excel + dossier HP faits.
+- TEST FOND (Guillaume 30/12 : la nouvelle DA « cartons graffiti » lui paraît faire peu de vues) : 259 260 261 sur cartons, 262 sur béton. Relevé 20h43 : 261 = 2 vues en 6 min. Relevé 20h29 : 259 = 5 vues en 39 min, 260 = 1 vue en 30 min. À comparer le 31/12 au soir.
 - 037 Polo Lacoste (bouche-trou de la tâche du soir, items/11375429262) : n'apparaît plus sur le profil à 19h59, donc retiré. Ne pas republier sans l'avis de Guillaume.
 - Vu à 19h49 sur Vinted : 253 Jordan, 254 O'Neill et 258 Columbia XL sont VENDUES (à passer en Vendu dans l'Excel si pas fait).
 
