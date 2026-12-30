@@ -1,9 +1,15 @@
-# État CNCRT DROP — mis à jour le 29/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 30/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
 **⛔ STOP BOUCHE-TROU (Guillaume 30/12 20h01, valable dès ce soir)** : ne plus sortir d'articles de la réserve d'été. Ne PAS publier 047 ni 131.
 **⛔ ANNONCES SUPPRIMÉES PAR GUILLAUME (30/12)** : 037 004 005 043 049 071 088 097 139 143 160 169 188 196 (en plus de celles du 27-29/12). « On les republiera quand je te dirai » : ne rien republier, ne rien reprogrammer sans son feu vert. Restent en ligne (15) : 260 259 257 256 255 251 250 247 246 245 243 239 209 175 083.
+
+## Publiées le 30/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261230soir2 ; dossiers HP Vendus écrits)
+- **4 ventes Vinted depuis la tâche d'hier (→ COLIS À ENVOYER si pas déjà fait)** : **254 Veste O'Neill S 18,00 €** (29/12 21h38) · **258 Pantalon de ski Columbia noir XL 19,24 €** (30/12 06h09) · **253 Jogging Jordan XL 9,24 €** (30/12 07h55) · **249 Manteau The Kooples L 22,00 €** (30/12 12h30). Statut API « Order shipped ». Excel Vendu + Journal ; dossiers HP Vendus\249_… 253_… 254_… 258_… écrits (anciens En ligne\249_… 253_… 254_… 258_… à mettre à la corbeille). Retirées de a_publier.json. Jamais sur Vestiaire → aucune suppression croisée (Vestiaire : 10 en vente, 3 vendus, inchangé).
+- Bouche-trou été : la tâche (lancée avec un clone d'avant la règle STOP de 20h01) a republié **037 Polo Lacoste 12,24 à 19h43 (items/11375429262)** et **047 Polo DC Shoes 7,24 à 20h02 (items/11375676084)** ; Guillaume les a supprimées toutes les deux dans les minutes qui ont suivi (404). 131 NON publiée. Excel : 037/047 « Retiré », Q +1, Journal.
+- Aucune autre publication (rien de daté pour ce soir). Pas de dépôt Vestiaire.
+- Prochain soir : 31/12 261 19h43 (programmée par la conversation).
 
 ## 30/12 soir, par la conversation « Vinted 27/12 »
 - 259 Veste softshell The North Face WindWall noire XS 19,24 — 19h50 — items/11375515351 (Hommes > Vestes coupe-vent ; Noir ; Polyester ; Petit). DÉJÀ PUBLIÉE, ne pas republier ; Excel + dossier HP faits.
