@@ -3,7 +3,7 @@
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
 - **PROGRAMMÉ 01/01** : 169 Hoodie Palace Tri-Smiler noir M 49,24 — 19h36 (feu vert de Guillaume 31/12, photos béton neuves dans 169/, dos entier en 1er à sa demande : garder l'ordre des fichiers).
-- **PROGRAMMÉ 01/01** : 263 Sweat Stüssy x Patta noir L 29,24 (prix proposé, à ajuster si Guillaume répond) — 20h24, NOUVEL ARTICLE (à ajouter dans l'Excel + dossier HP), marque Stüssy, Noir + Rose, prix d'achat à confirmer.
+- **PROGRAMMÉ 01/01** : 263 Sweat Stüssy x Patta noir L 29,24 (prix proposé, à ajuster si Guillaume répond) — 20h24, NOUVEL ARTICLE (à ajouter dans l'Excel + dossier HP), marque Stüssy, Noir + Rose, payé 10 €.
 **⛔ STOP BOUCHE-TROU (Guillaume 30/12 20h01, valable dès ce soir)** : ne plus sortir d'articles de la réserve d'été. Ne PAS publier 047 ni 131.
 **⛔ ANNONCES SUPPRIMÉES PAR GUILLAUME (30/12)** : 037 004 005 043 049 071 088 097 139 143 160 188 196 (en plus de celles du 27-29/12). « On les republiera quand je te dirai » : ne rien republier, ne rien reprogrammer sans son feu vert. Restent en ligne (15) : 260 259 257 256 255 251 250 247 246 245 243 239 209 175 083.
 
