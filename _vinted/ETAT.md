@@ -1,10 +1,15 @@
-# État CNCRT DROP — mis à jour le 31/12/2026 (passe quotidienne)
+# État CNCRT DROP — mis à jour le 31/12/2026 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
 - **PROGRAMMÉ 01/01** : 169 Hoodie Palace Tri-Smiler noir M 49,24 — 19h36 (feu vert de Guillaume 31/12, photos béton neuves dans 169/, dos entier en 1er à sa demande : garder l'ordre des fichiers).
 **⛔ STOP BOUCHE-TROU (Guillaume 30/12 20h01, valable dès ce soir)** : ne plus sortir d'articles de la réserve d'été. Ne PAS publier 047 ni 131.
 **⛔ ANNONCES SUPPRIMÉES PAR GUILLAUME (30/12)** : 037 004 005 043 049 071 088 097 139 143 160 188 196 (en plus de celles du 27-29/12). « On les republiera quand je te dirai » : ne rien republier, ne rien reprogrammer sans son feu vert. Restent en ligne (15) : 260 259 257 256 255 251 250 247 246 245 243 239 209 175 083.
+
+## Soir du 31/12 (tâche du soir : AUCUNE publication — rien de daté pour ce soir, 169 prévue le 01/01 19h36 ; Excel inchangé)
+- Suppression croisée : aucune nouvelle vente depuis midi (Vinted : dernière = 260 du 30/12 ; Vestiaire : 3 vendus, inchangé) → rien supprimé.
+- Vinted : **243 Doudoune Pierre Cardin (items/11269407828) et 209 Veste Gotcha (items/11279860841) sont en 404**, sans vente → supprimées hors tâche (sans doute par Guillaume). Actives (14) : 262 261 259 257 256 255 251 250 247 246 245 239 175 083. Excel à passer en « Retiré » à la prochaine passe si Guillaume le confirme ; ne pas republier sans son feu vert.
+- Vestiaire : 8 en vente (avant 10) : Palace 169, Schott 188, Margiela 247, Boss 212, Pierre Cardin 243, Guess 211, Cotélac 224, Diesel 005. 143 et 004 (Hélas) n'y sont plus, sans vente (retirées par Guillaume). Colonne U à mettre à jour à la prochaine passe.
 
 ## Passe quotidienne 31/12 (0 action Vinted ; veille 0 — rien d'éligible ; Excel + Journal à jour : Inventaire_v20261231 ; dossier HP Vendus\260_… écrit)
 - **1 nouvelle vente Vinted → COLIS À ENVOYER si pas déjà fait** : **260 Polaire The North Face Polartec femme XL 19,24 €** (30/12 23h06 ; /my_orders indique déjà « expédiée »). Jamais sur Vestiaire → aucune suppression croisée. Retirée de a_publier.json. Ancien En ligne\260_… à mettre à la corbeille.
