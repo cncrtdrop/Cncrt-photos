@@ -1,9 +1,18 @@
-# État CNCRT DROP — mis à jour le 30/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 31/12/2026 (passe quotidienne)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
 **⛔ STOP BOUCHE-TROU (Guillaume 30/12 20h01, valable dès ce soir)** : ne plus sortir d'articles de la réserve d'été. Ne PAS publier 047 ni 131.
 **⛔ ANNONCES SUPPRIMÉES PAR GUILLAUME (30/12)** : 037 004 005 043 049 071 088 097 139 143 160 169 188 196 (en plus de celles du 27-29/12). « On les republiera quand je te dirai » : ne rien republier, ne rien reprogrammer sans son feu vert. Restent en ligne (15) : 260 259 257 256 255 251 250 247 246 245 243 239 209 175 083.
+
+## Passe quotidienne 31/12 (0 action Vinted ; veille 0 — rien d'éligible ; Excel + Journal à jour : Inventaire_v20261231 ; dossier HP Vendus\260_… écrit)
+- **1 nouvelle vente Vinted → COLIS À ENVOYER si pas déjà fait** : **260 Polaire The North Face Polartec femme XL 19,24 €** (30/12 23h06 ; /my_orders indique déjà « expédiée »). Jamais sur Vestiaire → aucune suppression croisée. Retirée de a_publier.json. Ancien En ligne\260_… à mettre à la corbeille.
+- Prix changé par Guillaume (respecté) : **255 Reebok Made in USA 24,24 → 19,24**.
+- Actives (16) : 262 261 259 257 256 255 251 250 247 246 245 243 239 209 175 083.
+- Test fond (relevé 12h40) : 259 cartons 26 vues/1 fav · 261 cartons 28/2 · 260 cartons 9/0 (vendue) · 262 béton 6/0.
+- Baisses : aucune éligible (245 38 fav mais 4 j ; 257 7 fav 2 j ; 083 175 prix Guillaume/déjà baissés). Suppressions : aucune (<30 vues >21 j : aucune ; 239 31 vues 17 j, 243 31 vues 12 j, 209 33 vues 11 j).
+- Vestiaire : 10 en vente, 3 vendus (inchangé). Aucun dépôt (règle 27/12).
+- Rappel : vers le 01/01/2027, re-suspendre Windows Update sur le HP (voir règles).
 
 ## Publiées le 30/12 (tâche du soir ; Excel + Journal à jour : Inventaire_v20261230soir2 ; dossiers HP Vendus écrits)
 - **4 ventes Vinted depuis la tâche d'hier (→ COLIS À ENVOYER si pas déjà fait)** : **254 Veste O'Neill S 18,00 €** (29/12 21h38) · **258 Pantalon de ski Columbia noir XL 19,24 €** (30/12 06h09) · **253 Jogging Jordan XL 9,24 €** (30/12 07h55) · **249 Manteau The Kooples L 22,00 €** (30/12 12h30). Statut API « Order shipped ». Excel Vendu + Journal ; dossiers HP Vendus\249_… 253_… 254_… 258_… écrits (anciens En ligne\249_… 253_… 254_… 258_… à mettre à la corbeille). Retirées de a_publier.json. Jamais sur Vestiaire → aucune suppression croisée (Vestiaire : 10 en vente, 3 vendus, inchangé).
