@@ -21,7 +21,7 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - Prochain soir : voir a_publier.json.
 
 ## 30/12 soir, par la conversation « Vinted 27/12 »
-- 259 Veste softshell The North Face WindWall noire XS 19,24 — 19h50 — items/11375515351 (Hommes > Vestes coupe-vent ; Noir ; Polyester ; Petit). DÉJÀ PUBLIÉE, ne pas republier ; Excel + dossier HP faits. 31/12 soir : les 10 photos « cartons » remplacées en ligne par ses photos BÉTON, dos en dernier ; anciennes dans _originaux/259_cartons.
+- 259 Veste softshell The North Face WindWall noire XS 19,24 — 19h50 — items/11375515351 (Hommes > Vestes coupe-vent ; Noir ; Polyester ; Petit). DÉJÀ PUBLIÉE, ne pas republier ; Excel + dossier HP faits. 31/12 soir : les 10 photos « cartons » remplacées en ligne par ses photos BÉTON dans l'ordre que Guillaume avait choisi lui-même (gros plan logo, face, détails, dos en dernier) ; anciennes dans _originaux/259_cartons.
 - 260 Polaire The North Face Polartec femme bleu pétrole XL 19,24 — 19h59 — items/11375638612 (Femmes > Vestes polaires ; Bleu ; Polaire ; Petit). DÉJÀ PUBLIÉE ; Excel + dossier HP faits.
 - 261 Polaire Columbia homme noire col zippé M 14,24 — 20h37 — items/11376155033 (Hommes > Vestes polaires ; Noir ; Polaire ; Petit). DÉJÀ PUBLIÉE ; Excel + dossier HP faits. 31/12 17h20 : les 7 photos « cartons » remplacées en ligne par ses photos BÉTON (28 vues, 2 favoris avant le changement) ; anciennes dans _originaux/261_cartons.
 - 262 Polaire K-Way vintage bleu nuit M 19,24 — 20h43 — items/11376227792 (Hommes > Vestes polaires ; Vinted avait mis Noir → Marine ; Polaire ; Petit), photos sur BÉTON. DÉJÀ PUBLIÉE ; Excel + dossier HP faits.
