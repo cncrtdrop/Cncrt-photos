@@ -1223,7 +1223,7 @@
  {
   "ref": "240",
   "dossier_photos": "240",
-  "n": 11,
+  "n": 8,
   "titre": "Sweat Obey N°89 tête de mort brodée gris S",
   "description": "Sweat Obey N°89 avec la tête de mort mexicaine brodée ton sur ton et le logo OBEY brodé dessous.",
   "marque": "OBEY",
@@ -1233,13 +1233,11 @@
   "categorie": "Femmes > Vêtements > Sweats et sweats à capuche > Sweats",
   "prix": 12.24,
   "colis": "Petit",
-  "republication": false,
-  "publier_le": null,
+  "republication": true,
+  "publier_le": "2027-01-03 20h17",
   "prix_achat": 0.5,
-  "notes": "Nouvel article 19/12. Modèle femme (supposé, Guillaume ok). 7 photos fond béton vérifiées (étiquettes côté OBEY/N°89 préservées) + 4 gros plans. Originaux : _originaux/240. Si la catégorie exacte n'existe pas : la plus proche dans Femmes > Sweats. Pas de mesures dans la description.",
-  "publie_le_reel": "2026-12-19 20h52",
-  "lien": "https://www.vinted.fr/items/11269532704",
-  "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
+  "notes": "FEU VERT de Guillaume le 31/12 22h01 : à republier dimanche 03/01 au soir avec les nouvelles photos béton/carton. Ancienne annonce 11269532704 supprimée par lui. Garder l'ordre des fichiers (dos en dernier). Prix 12,24 inchangé. Payé 0,5 €. Le trait noir au-dessus du col est une déchirure du CARTON, pas un défaut.",
+  "vestiaire": "Déjà sur Vestiaire (75241131) : ne rien y déposer"
  },
  {
   "ref": "241",
