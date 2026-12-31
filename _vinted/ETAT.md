@@ -2,8 +2,9 @@
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
+- **PROGRAMMÉ 01/01** : 169 Hoodie Palace Tri-Smiler noir M 49,24 — 19h36 (feu vert de Guillaume 31/12, photos béton neuves dans 169/).
 **⛔ STOP BOUCHE-TROU (Guillaume 30/12 20h01, valable dès ce soir)** : ne plus sortir d'articles de la réserve d'été. Ne PAS publier 047 ni 131.
-**⛔ ANNONCES SUPPRIMÉES PAR GUILLAUME (30/12)** : 037 004 005 043 049 071 088 097 139 143 160 169 188 196 (en plus de celles du 27-29/12). « On les republiera quand je te dirai » : ne rien republier, ne rien reprogrammer sans son feu vert. Restent en ligne (15) : 260 259 257 256 255 251 250 247 246 245 243 239 209 175 083.
+**⛔ ANNONCES SUPPRIMÉES PAR GUILLAUME (30/12)** : 037 004 005 043 049 071 088 097 139 143 160 188 196 (en plus de celles du 27-29/12). « On les republiera quand je te dirai » : ne rien republier, ne rien reprogrammer sans son feu vert. Restent en ligne (15) : 260 259 257 256 255 251 250 247 246 245 243 239 209 175 083.
 
 ## Passe quotidienne 31/12 (0 action Vinted ; veille 0 — rien d'éligible ; Excel + Journal à jour : Inventaire_v20261231 ; dossier HP Vendus\260_… écrit)
 - **1 nouvelle vente Vinted → COLIS À ENVOYER si pas déjà fait** : **260 Polaire The North Face Polartec femme XL 19,24 €** (30/12 23h06 ; /my_orders indique déjà « expédiée »). Jamais sur Vestiaire → aucune suppression croisée. Retirée de a_publier.json. Ancien En ligne\260_… à mettre à la corbeille.
