@@ -937,7 +937,7 @@
  {
   "ref": "232",
   "dossier_photos": "232",
-  "n": 8,
+  "n": 10,
   "titre": "Gilet zippé Tommy Hilfiger coton Pima et cachemire bleu chiné M",
   "description": "Gilet zippé Tommy Hilfiger en coton Pima et cachemire, col montant et petit drapeau brodé.",
   "marque": "Tommy Hilfiger",
@@ -949,13 +949,11 @@
   "categorie": "Hommes > Vêtements > Sweats et pulls > Cardigans",
   "prix": 14.24,
   "colis": "Petit",
-  "republication": false,
-  "publier_le": null,
-  "notes": "Nouvel article 14/12. Guillaume veut AUSSI Vestiaire : déposer à 30 € dès la passe suivante (Tommy Hilfiger acceptée). Prix d'achat 0,5 € (Guillaume 14/12) → colonne G de l'Excel à la publication.",
+  "republication": true,
+  "publier_le": "2027-01-03 19h42",
+  "notes": "FEU VERT de Guillaume le 31/12 21h50 : à republier dimanche 03/01 au soir avec les nouvelles photos béton/carton. Ancienne annonce 11217076174 supprimée par lui. Garder l'ordre des fichiers (dos en dernier). Prix 14,24 inchangé. Payé 0,5 €. EN ATTENTE de sa réponse : petits points noirs au dos (peluches ou trous ?).",
   "prix_achat": 0.5,
-  "publie_le_reel": "2026-12-14 20h07",
-  "lien": "https://www.vinted.fr/items/11217076174",
-  "stop": "Supprimée par Guillaume (29/12) : ne pas republier sans son feu vert"
+  "vestiaire": "Déjà sur Vestiaire (75037724) : ne rien y déposer"
  },
  {
   "ref": "233",
