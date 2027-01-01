@@ -1,15 +1,15 @@
-# État CNCRT DROP — mis à jour le 01/01/2027 (passe quotidienne)
+# État CNCRT DROP — mis à jour le 01/01/2027 (tâche du soir)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
 - **PROGRAMMÉ 02/01 (samedi)** : 188 Doudoune Schott NYC Utah vert/noir L 45,24 — 19h47 (republication, feu vert de Guillaume 01/01, 9 photos neuves dans 188/, pas en pause).
 - **PROGRAMMÉ 02/01 (samedi)** : 006 Sweat à capuche Lacoste Devanlay vert/gris S 29,24 — 20h21 (republication, feu vert de Guillaume 01/01 : l'interdiction de republier la 006 est LEVÉE ; 10 photos neuves dans 006/).
 - **PROGRAMMÉ 02/01 (samedi)** : 043 Veste chemise Magenta noire logos brodés L 35,24 — 20h48 (republication, feu vert de Guillaume 01/01 : l'interdiction de republier la 043 est LEVÉE ; 9 photos neuves dans 043/).
-- **PROGRAMMÉ 01/01** : 169 Hoodie Palace Tri-Smiler noir M 49,24 — 19h36 (feu vert de Guillaume 31/12, photos béton neuves dans 169/, dos entier en 1er à sa demande : garder l'ordre des fichiers). Nouvelles photos sans carton reçues.
-- **PROGRAMMÉ 01/01** : 005 Veste Diesel J-Rocket sukajan réversible S 69,24 — 19h58 (republication, feu vert de Guillaume 01/01 : l'interdiction de republier la 005 est LEVÉE ; 10 photos neuves dans 005/).
-- **PROGRAMMÉ 01/01** : 097 Hoodie Poetic Collective noir S 29,24 — 20h38 (republication, feu vert de Guillaume 01/01 15h05 : l'interdiction de republier la 097 est LEVÉE ; 10 photos neuves dans 097/). 5 annonces ce soir, c'est le maximum.
-- **PROGRAMMÉ 01/01** : 263 Sweat Stüssy x Patta noir L 29,24 (prix proposé, à ajuster si Guillaume répond) — 20h24, NOUVEL ARTICLE (à ajouter dans l'Excel + dossier HP), marque Stüssy, Noir + Rose, payé 10 €. Nouvelles photos sans carton reçues.
-- **PROGRAMMÉ 01/01** : 264 Sweat Patta x Converse noir L 27,24 (prix proposé, à ajuster si Guillaume répond) — 20h51, NOUVEL ARTICLE (à ajouter dans l'Excel + dossier HP), marque Patta, Noir + Blanc, payé 10 €. Nouvelles photos sans carton reçues.
+- PUBLIÉE 01/01 19h36 (items/11396203933) : 169 Hoodie Palace Tri-Smiler noir M 49,24 — 19h36 (feu vert de Guillaume 31/12, photos béton neuves dans 169/, dos entier en 1er à sa demande : garder l'ordre des fichiers). Nouvelles photos sans carton reçues.
+- PUBLIÉE 01/01 19h58 (items/11396523303) : 005 Veste Diesel J-Rocket sukajan réversible S 69,24 — 19h58 (republication, feu vert de Guillaume 01/01 : l'interdiction de republier la 005 est LEVÉE ; 10 photos neuves dans 005/).
+- PUBLIÉE 01/01 20h38 (items/11397100040) : 097 Hoodie Poetic Collective noir S 29,24 — 20h38 (republication, feu vert de Guillaume 01/01 15h05 : l'interdiction de republier la 097 est LEVÉE ; 10 photos neuves dans 097/). 5 annonces ce soir, c'est le maximum.
+- PUBLIÉE 01/01 20h24 (items/11396900129) : 263 Sweat Stüssy x Patta noir L 29,24 (prix proposé, à ajuster si Guillaume répond) — 20h24, NOUVEL ARTICLE (à ajouter dans l'Excel + dossier HP), marque Stüssy, Noir + Rose, payé 10 €. Nouvelles photos sans carton reçues.
+- PUBLIÉE 01/01 20h51 (items/11397288180) : 264 Sweat Patta x Converse noir L 27,24 (prix proposé, à ajuster si Guillaume répond) — 20h51, NOUVEL ARTICLE (à ajouter dans l'Excel + dossier HP), marque Patta, Noir + Blanc, payé 10 €. Nouvelles photos sans carton reçues.
 - **PROGRAMMÉ 03/01 (dimanche)** : 232 Gilet zippé Tommy Hilfiger coton Pima cachemire M 14,24 — 19h42 (republication, feu vert de Guillaume 31/12, 10 photos neuves dans 232/, dos en dernier). Nouvelles photos sans carton reçues.
 - **PROGRAMMÉ 03/01 (dimanche)** : 240 Sweat Obey N°89 tête de mort brodée gris S 12,24 — 20h17 (republication, feu vert de Guillaume 31/12, 8 photos neuves dans 240/, dos en dernier). Nouvelles photos sans carton reçues.
 - **PROGRAMMÉ 03/01 (dimanche)** : 266 Chemise Vans Box Flannel à carreaux L 17,24 (prix de Guillaume) — 20h36, NOUVEL ARTICLE (à ajouter dans l'Excel + dossier HP), marque Vans, Bleu + Rouge, très bon état, payée 0,50 €. Nouvelles photos sans carton reçues 01/01 01h57.
@@ -18,6 +18,17 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - PUBLIÉE 31/12 20h55 : 265 Parka M64 Armée Française 1974 kaki L 49,24 (prix de Guillaume, payée 2 €) — items/11386999377 (Hommes > Parkas ; marque Army ; Kaki ; Coton ; Très bon état ; colis Moyen car parka doublée ; photo ouverte en 1er à sa demande, dos en dernier).
 **⛔ STOP BOUCHE-TROU (Guillaume 30/12 20h01, valable dès ce soir)** : ne plus sortir d'articles de la réserve d'été. Ne PAS publier 047 ni 131.
 **⛔ ANNONCES SUPPRIMÉES PAR GUILLAUME (30/12)** : 037 004 005 043 049 071 088 097 139 143 160 188 196 (en plus de celles du 27-29/12). « On les republiera quand je te dirai » : ne rien republier, ne rien reprogrammer sans son feu vert. Restent en ligne (15) : 260 259 257 256 255 251 250 247 246 245 243 239 209 175 083.
+
+## Publiées le 01/01 (tâche du soir ; Excel + Journal à jour : Inventaire_v20270101soir ; dossiers HP écrits)
+- Suppression croisée : **vente 261 Polaire Columbia noire M à 9,00 € (01/01 18h45, offre ; affichée 14,24)** → pas sur Vestiaire, rien à supprimer ; Excel « Vendu », dossier HP Vendus\261_… écrit (l'ancien En ligne\261_… reste à mettre à la corbeille). Vestiaire inchangé (8 en vente, 3 vendus).
+- Prix changé par Guillaume (respecté, Excel à jour) : **265 Parka M64 49,24 → 45,24**.
+- 169 Hoodie Palace Tri-Smiler M 49,24 — 19h36 — items/11396203933 (Pulls et pulls à capuche, Bon état, Noir+Bleu, Coton, Petit)
+- 005 Veste Diesel J-Rocket S 69,24 — 19h58 — items/11396523303 (Blousons aviateur, Très bon état, Noir+Bleu, Viscose, Moyen)
+- 263 Sweat Stüssy x Patta L 29,24 — 20h24 — items/11396900129 (Sweats, Bon état, Noir+Rose, Coton, Petit) — nouvelle ligne Excel
+- 097 Hoodie Poetic Collective S 29,24 — 20h38 — items/11397100040 (Pulls et pulls à capuche, Très bon état, Noir, Moyen ; Vinted avait présélectionné Grand → corrigé)
+- 264 Sweat Patta x Converse L 27,24 — 20h51 — items/11397288180 (Sweats, Bon état, Noir+Blanc, Coton, Petit) — nouvelle ligne Excel
+- Actives (19) : 264 097 263 005 169 265 262 259 257 256 255 251 250 247 246 245 239 175 083. Prochain soir : 02/01 188, 080, 006, 043.
+- Rappel toujours en suspens : re-suspendre Windows Update sur le HP (suspension jusqu'au 03/01/2027).
 
 ## Passe quotidienne 01/01 (0 action Vinted ; veille 0 — rien d'éligible ; Excel + Journal à jour : Inventaire_v20270101)
 - Ventes : aucune nouvelle (Vinted : dernière = 260 du 30/12, expédiée ; aucune annonce fermée inconnue. Vestiaire : 8 en vente, 3 vendus, inchangé) → aucune suppression croisée.
