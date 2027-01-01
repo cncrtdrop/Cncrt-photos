@@ -16,9 +16,9 @@
   "prix_achat": 18,
   "colis": "Petit",
   "republication": true,
-  "publier_le": "2027-01-01 19h36",
   "vestiaire": "Déjà en vente sur Vestiaire (57 €) : ne rien y déposer ; suppression croisée si vendu",
-  "notes": "FEU VERT de Guillaume le 31/12 19h01 : à republier le 01/01 au soir. Ancienne annonce 10416744885 supprimée par lui. Photos béton : DOS ENTIER EN PREMIER à la demande de Guillaume (31/12 19h05), garder l'ordre des fichiers. Prix 49,24 fixé par Guillaume. État : BON ÉTAT (Guillaume 31/12 19h06)."
+  "notes": "EN PAUSE (01/01 01h13) : Guillaume refait les photos SANS le carton, avec du recul. Ne pas publier avant ses nouvelles photos ou son feu vert ; date prévue dans publier_le_prevu. FEU VERT de Guillaume le 31/12 19h01 : à republier le 01/01 au soir. Ancienne annonce 10416744885 supprimée par lui. Photos béton : DOS ENTIER EN PREMIER à la demande de Guillaume (31/12 19h05), garder l'ordre des fichiers. Prix 49,24 fixé par Guillaume. État : BON ÉTAT (Guillaume 31/12 19h06).",
+  "publier_le_prevu": "2027-01-01 19h36"
  },
  {
   "ref": "263",
@@ -36,9 +36,9 @@
   "prix": 29.24,
   "prix_achat": 10,
   "colis": "Petit",
-  "publier_le": "2027-01-01 20h24",
   "vestiaire": "Ne rien déposer",
-  "notes": "FEU VERT de Guillaume le 31/12 19h55 (publie demain, bon état, noir, parler de la collab). Prix 29,24 PROPOSÉ par Claude, Guillaume peut le changer. Payé 10 €. Garder l'ordre des fichiers (dos en dernier)."
+  "notes": "EN PAUSE (01/01 01h13) : Guillaume refait les photos SANS le carton, avec du recul. Ne pas publier avant ses nouvelles photos ou son feu vert ; date prévue dans publier_le_prevu. FEU VERT de Guillaume le 31/12 19h55 (publie demain, bon état, noir, parler de la collab). Prix 29,24 PROPOSÉ par Claude, Guillaume peut le changer. Payé 10 €. Garder l'ordre des fichiers (dos en dernier).",
+  "publier_le_prevu": "2027-01-01 20h24"
  },
  {
   "ref": "264",
@@ -56,9 +56,9 @@
   "prix": 27.24,
   "prix_achat": 10,
   "colis": "Petit",
-  "publier_le": "2027-01-01 20h51",
   "vestiaire": "Ne rien déposer",
-  "notes": "FEU VERT de Guillaume le 31/12 20h12 (pour demain, bon état, payé 10 €). Prix 27,24 PROPOSÉ par Claude, Guillaume peut le changer. Garder l'ordre des fichiers (dos en dernier). Marque = Patta (pas Converse). Ne PAS mentionner les craquelures du logo (Guillaume 31/12 : bon état + visibles sur le gros plan)."
+  "notes": "EN PAUSE (01/01 01h13) : Guillaume refait les photos SANS le carton, avec du recul. Ne pas publier avant ses nouvelles photos ou son feu vert ; date prévue dans publier_le_prevu. FEU VERT de Guillaume le 31/12 20h12 (pour demain, bon état, payé 10 €). Prix 27,24 PROPOSÉ par Claude, Guillaume peut le changer. Garder l'ordre des fichiers (dos en dernier). Marque = Patta (pas Converse). Ne PAS mentionner les craquelures du logo (Guillaume 31/12 : bon état + visibles sur le gros plan).",
+  "publier_le_prevu": "2027-01-01 20h51"
  },
  {
   "ref": "266",
@@ -76,9 +76,9 @@
   "prix": 14.24,
   "prix_achat": 0.5,
   "colis": "Petit",
-  "publier_le": "2027-01-03 20h36",
   "vestiaire": "Ne rien déposer",
-  "notes": "FEU VERT de Guillaume le 31/12 22h17 (pour dimanche). Prix 14,24 PROPOSÉ par Claude. État TRÈS BON ÉTAT (Guillaume 31/12 22h25). Payé 0,50 €. Garder l'ordre des fichiers (dos en dernier)."
+  "notes": "EN PAUSE (01/01 01h13) : Guillaume refait les photos SANS le carton, avec du recul. Ne pas publier avant ses nouvelles photos ou son feu vert ; date prévue dans publier_le_prevu. FEU VERT de Guillaume le 31/12 22h17 (pour dimanche). Prix 14,24 PROPOSÉ par Claude. État TRÈS BON ÉTAT (Guillaume 31/12 22h25). Payé 0,50 €. Garder l'ordre des fichiers (dos en dernier).",
+  "publier_le_prevu": "2027-01-03 20h36"
  },
  {
   "ref": "267",
@@ -96,9 +96,9 @@
   "prix": 19.24,
   "prix_achat": 0.5,
   "colis": "Petit",
-  "publier_le": "2027-01-03 20h54",
   "vestiaire": "Ne rien déposer",
-  "notes": "Envoyée par Guillaume le 31/12 22h26 (très bon état, payée 0,50 €), jour non précisé → dimanche comme les précédentes. Prix 19,24 et heure ~21h FIXÉS par Guillaume (31/12 22h28). Garder l'ordre des fichiers (dos en dernier)."
+  "notes": "EN PAUSE (01/01 01h13) : Guillaume refait les photos SANS le carton, avec du recul. Ne pas publier avant ses nouvelles photos ou son feu vert ; date prévue dans publier_le_prevu. Envoyée par Guillaume le 31/12 22h26 (très bon état, payée 0,50 €), jour non précisé → dimanche comme les précédentes. Prix 19,24 et heure ~21h FIXÉS par Guillaume (31/12 22h28). Garder l'ordre des fichiers (dos en dernier).",
+  "publier_le_prevu": "2027-01-03 20h54"
  },
  {
   "ref": "265",
@@ -990,10 +990,10 @@
   "prix": 14.24,
   "colis": "Petit",
   "republication": true,
-  "publier_le": "2027-01-03 19h42",
-  "notes": "FEU VERT de Guillaume le 31/12 21h50 : à republier dimanche 03/01 au soir avec les nouvelles photos béton/carton. Ancienne annonce 11217076174 supprimée par lui. Garder l'ordre des fichiers (dos en dernier). Prix 14,24 inchangé. Payé 0,5 €. Points noirs au dos : AUCUN TROU (Guillaume 31/12), ne rien signaler.",
+  "notes": "EN PAUSE (01/01 01h13) : Guillaume refait les photos SANS le carton, avec du recul. Ne pas publier avant ses nouvelles photos ou son feu vert ; date prévue dans publier_le_prevu. FEU VERT de Guillaume le 31/12 21h50 : à republier dimanche 03/01 au soir avec les nouvelles photos béton/carton. Ancienne annonce 11217076174 supprimée par lui. Garder l'ordre des fichiers (dos en dernier). Prix 14,24 inchangé. Payé 0,5 €. Points noirs au dos : AUCUN TROU (Guillaume 31/12), ne rien signaler.",
   "prix_achat": 0.5,
-  "vestiaire": "Déjà sur Vestiaire (75037724) : ne rien y déposer"
+  "vestiaire": "Déjà sur Vestiaire (75037724) : ne rien y déposer",
+  "publier_le_prevu": "2027-01-03 19h42"
  },
  {
   "ref": "233",
@@ -1274,10 +1274,10 @@
   "prix": 12.24,
   "colis": "Petit",
   "republication": true,
-  "publier_le": "2027-01-03 20h17",
   "prix_achat": 0.5,
-  "notes": "FEU VERT de Guillaume le 31/12 22h01 : à republier dimanche 03/01 au soir avec les nouvelles photos béton/carton. Ancienne annonce 11269532704 supprimée par lui. Garder l'ordre des fichiers (dos en dernier). Prix 12,24 inchangé. Payé 0,5 €. Le trait noir au-dessus du col est une déchirure du CARTON, pas un défaut.",
-  "vestiaire": "Déjà sur Vestiaire (75241131) : ne rien y déposer"
+  "notes": "EN PAUSE (01/01 01h13) : Guillaume refait les photos SANS le carton, avec du recul. Ne pas publier avant ses nouvelles photos ou son feu vert ; date prévue dans publier_le_prevu. FEU VERT de Guillaume le 31/12 22h01 : à republier dimanche 03/01 au soir avec les nouvelles photos béton/carton. Ancienne annonce 11269532704 supprimée par lui. Garder l'ordre des fichiers (dos en dernier). Prix 12,24 inchangé. Payé 0,5 €. Le trait noir au-dessus du col est une déchirure du CARTON, pas un défaut.",
+  "vestiaire": "Déjà sur Vestiaire (75241131) : ne rien y déposer",
+  "publier_le_prevu": "2027-01-03 20h17"
  },
  {
   "ref": "241",
