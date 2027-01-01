@@ -1,4 +1,4 @@
-# État CNCRT DROP — mis à jour le 31/12/2026 (tâche du soir)
+# État CNCRT DROP — mis à jour le 01/01/2027 (passe quotidienne)
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
@@ -17,6 +17,15 @@ MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibl
 - PUBLIÉE 31/12 20h55 : 265 Parka M64 Armée Française 1974 kaki L 49,24 (prix de Guillaume, payée 2 €) — items/11386999377 (Hommes > Parkas ; marque Army ; Kaki ; Coton ; Très bon état ; colis Moyen car parka doublée ; photo ouverte en 1er à sa demande, dos en dernier).
 **⛔ STOP BOUCHE-TROU (Guillaume 30/12 20h01, valable dès ce soir)** : ne plus sortir d'articles de la réserve d'été. Ne PAS publier 047 ni 131.
 **⛔ ANNONCES SUPPRIMÉES PAR GUILLAUME (30/12)** : 037 004 005 043 049 071 088 097 139 143 160 188 196 (en plus de celles du 27-29/12). « On les republiera quand je te dirai » : ne rien republier, ne rien reprogrammer sans son feu vert. Restent en ligne (15) : 260 259 257 256 255 251 250 247 246 245 243 239 209 175 083.
+
+## Passe quotidienne 01/01 (0 action Vinted ; veille 0 — rien d'éligible ; Excel + Journal à jour : Inventaire_v20270101)
+- Ventes : aucune nouvelle (Vinted : dernière = 260 du 30/12, expédiée ; aucune annonce fermée inconnue. Vestiaire : 8 en vente, 3 vendus, inchangé) → aucune suppression croisée.
+- Excel : **209 Gotcha et 243 Pierre Cardin passées en « Retiré »** (404 sans vente, supprimées hors tâche) ; colonne U de 143/004 notée « plus sur Vestiaire ». NE PAS les republier sans feu vert.
+- Prix changé par Guillaume (respecté) : **259 The North Face WindWall 19,24 → 15,24**.
+- Actives (15) : 265 262 261 259 257 256 255 251 250 247 246 245 239 175 083. Vues/favoris rafraîchis (265 Parka : 137 vues / 12 fav en 15 h ; 245 ACG 348/38).
+- Baisses : aucune éligible (265 257 245 ≥5 fav mais <10 j ; 083 prix Guillaume ; 175 4 fav). Suppressions : aucune (<30 vues >21 j : aucune ; les annonces à peu de vues ont ≤5 j).
+- Vestiaire en vente : Palace 169 · Margiela 247 · Schott 188 · Boss 212 · Pierre Cardin 243 (retirée de Vinted par Guillaume, laissée sur Vestiaire) · Guess 211 · Cotélac 224 · Diesel 005. Aucun dépôt (règle 27/12).
+- Rappel toujours en suspens : re-suspendre Windows Update sur le HP (suspension actuelle jusqu'au 03/01/2027) — non fait par la passe.
 
 ## Soir du 31/12 (tâche du soir : AUCUNE publication — rien de daté pour ce soir, 169 prévue le 01/01 19h36 ; Excel inchangé)
 - Suppression croisée : aucune nouvelle vente depuis midi (Vinted : dernière = 260 du 30/12 ; Vestiaire : 3 vendus, inchangé) → rien supprimé.
