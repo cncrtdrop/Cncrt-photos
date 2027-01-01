@@ -3,7 +3,7 @@
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
 - **PROGRAMMÉ 02/01 (samedi)** : 188 Doudoune Schott NYC Utah vert/noir L 45,24 — 19h47 (republication, feu vert de Guillaume 01/01, 9 photos neuves dans 188/, pas en pause).
-- **EN PAUSE, NE PAS PUBLIER (photos à refaire sans carton, Guillaume 01/01 01h13) — était prévu 01/01** : 169 Hoodie Palace Tri-Smiler noir M 49,24 — 19h36 (feu vert de Guillaume 31/12, photos béton neuves dans 169/, dos entier en 1er à sa demande : garder l'ordre des fichiers).
+- **PROGRAMMÉ 01/01** : 169 Hoodie Palace Tri-Smiler noir M 49,24 — 19h36 (feu vert de Guillaume 31/12, photos béton neuves dans 169/, dos entier en 1er à sa demande : garder l'ordre des fichiers). Nouvelles photos sans carton reçues.
 - **PROGRAMMÉ 01/01** : 263 Sweat Stüssy x Patta noir L 29,24 (prix proposé, à ajuster si Guillaume répond) — 20h24, NOUVEL ARTICLE (à ajouter dans l'Excel + dossier HP), marque Stüssy, Noir + Rose, payé 10 €. Nouvelles photos sans carton reçues.
 - **PROGRAMMÉ 01/01** : 264 Sweat Patta x Converse noir L 27,24 (prix proposé, à ajuster si Guillaume répond) — 20h51, NOUVEL ARTICLE (à ajouter dans l'Excel + dossier HP), marque Patta, Noir + Blanc, payé 10 €. Nouvelles photos sans carton reçues.
 - **PROGRAMMÉ 03/01 (dimanche)** : 232 Gilet zippé Tommy Hilfiger coton Pima cachemire M 14,24 — 19h42 (republication, feu vert de Guillaume 31/12, 10 photos neuves dans 232/, dos en dernier). Nouvelles photos sans carton reçues.
