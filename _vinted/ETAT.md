@@ -2,6 +2,7 @@
 
 À lire au début de chaque nouvelle conversation (avec la compétence vinted-cncrt-drop).
 MARQUES CIBLES : liste validée par Guillaume le 26/12 dans _vinted/marques_cibles.md (groupe C = vintage uniquement). Toute recherche de marques part de cette liste.
+- **OFFRES PRIVÉES 02/01 (accord de Guillaume, Nike ACG 29 € et parka M64 39 € seulement)** : parka → drewjunexxx, combatwombat95, tnstn ; Nike → audacxeuse, abela26, iriss0. Suite le 03/01 à 11h23 par la conversation principale. NE PAS baisser ces deux prix en passe automatique pendant ce temps.
 - **PROGRAMMÉ 02/01 (samedi)** : 188 Doudoune Schott NYC Utah vert/noir L 45,24 — 19h47 (republication, feu vert de Guillaume 01/01, 9 photos neuves dans 188/, pas en pause).
 - **PROGRAMMÉ 02/01 (samedi)** : 006 Sweat à capuche Lacoste Devanlay vert/gris S 29,24 — 20h21 (republication, feu vert de Guillaume 01/01 : l'interdiction de republier la 006 est LEVÉE ; 10 photos neuves dans 006/).
 - **PROGRAMMÉ 02/01 (samedi)** : 160 Veste Reebok Y2K demi-zip marine/écru XL 19,24 — 20h48 (republication, feu vert de Guillaume 02/01 14h00 : l'interdiction de republier la 160 est LEVÉE ; 9 photos neuves dans 160/).
