@@ -58,9 +58,9 @@
   "prix_achat": 10,
   "colis": "Moyen",
   "republication": true,
-  "publier_le": "2027-01-03 19h58",
+  "publier_le": "2027-01-02 20h05",
   "vestiaire": "Marque refusée par Vestiaire : ne rien déposer",
-  "notes": "FEU VERT de Guillaume le 01/01 10h04 (pour demain samedi). Ancienne annonce 10300877783 supprimée par lui. Prix 35,24 inchangé. Garder l'ordre des fichiers. 9 nouvelles photos SANS carton dans 043/. Dossier HP : En ligne\\043_Veste-chemise-Magenta-Made-in-Poland-L (réutiliser ce nom). Décalée du 02/01 au 03/01 19h58 pour faire place à la 160 (5 max par soir)."
+  "notes": "FEU VERT de Guillaume le 01/01 10h04 (pour demain samedi). Ancienne annonce 10300877783 supprimée par lui. Prix 35,24 inchangé. Garder l'ordre des fichiers. 9 nouvelles photos SANS carton dans 043/. Dossier HP : En ligne\\043_Veste-chemise-Magenta-Made-in-Poland-L (réutiliser ce nom). 02/01 16h54 : Guillaume la veut CE SOIR et ne veut AUCUNE mention supplémentaire dans la description."
  },
  {
   "ref": "169",
@@ -1306,9 +1306,9 @@
   "prix": 12.24,
   "colis": "Petit",
   "republication": true,
-  "publier_le": "2027-01-02 20h05",
+  "publier_le": "2027-01-02 18h52",
   "prix_achat": 9,
-  "notes": "FEU VERT de Guillaume le 01/01 11h38 (pour samedi 02/01). Ancienne annonce 11297715038 supprimée par lui. Garder l'ordre des fichiers (ordre de Guillaume). 10 nouvelles photos SANS carton dans 080/. Dossier HP : En ligne\\080_Coupe-vent-Nike-vintage-Y2K-bleu-et-jaun (réutiliser ce nom). Défaut confirmé par Guillaume 01/01 : légères traces au dos. Prix 12,24 fixé par Guillaume 01/01 (il veut que ça parte).",
+  "notes": "FEU VERT de Guillaume le 01/01 11h38 (pour samedi 02/01). Ancienne annonce 11297715038 supprimée par lui. Garder l'ordre des fichiers (ordre de Guillaume). 10 nouvelles photos SANS carton dans 080/. Dossier HP : En ligne\\080_Coupe-vent-Nike-vintage-Y2K-bleu-et-jaun (réutiliser ce nom). Défaut confirmé par Guillaume 01/01 : légères traces au dos. Prix 12,24 fixé par Guillaume 01/01 (il veut que ça parte). Publiée à 18h52 par la conversation principale (6 annonces demandées par Guillaume le 02/01, la tâche du soir fait les 5 autres). Si publie_le_reel est déjà rempli, ne pas la republier.",
   "couleur2": "Jaune",
   "vestiaire": "Déjà déposé (74470865, à vérifier) : ne rien y déposer"
  },
