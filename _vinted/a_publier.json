@@ -58,9 +58,9 @@
   "prix_achat": 10,
   "colis": "Moyen",
   "republication": true,
-  "publier_le": "2027-01-02 20h48",
+  "publier_le": "2027-01-03 19h58",
   "vestiaire": "Marque refusée par Vestiaire : ne rien déposer",
-  "notes": "FEU VERT de Guillaume le 01/01 10h04 (pour demain samedi). Ancienne annonce 10300877783 supprimée par lui. Prix 35,24 inchangé. Garder l'ordre des fichiers. 9 nouvelles photos SANS carton dans 043/. Dossier HP : En ligne\\043_Veste-chemise-Magenta-Made-in-Poland-L (réutiliser ce nom)."
+  "notes": "FEU VERT de Guillaume le 01/01 10h04 (pour demain samedi). Ancienne annonce 10300877783 supprimée par lui. Prix 35,24 inchangé. Garder l'ordre des fichiers. 9 nouvelles photos SANS carton dans 043/. Dossier HP : En ligne\\043_Veste-chemise-Magenta-Made-in-Poland-L (réutiliser ce nom). Décalée du 02/01 au 03/01 19h58 pour faire place à la 160 (5 max par soir)."
  },
  {
   "ref": "169",
@@ -1314,23 +1314,24 @@
  },
  {
   "ref": "160",
-  "dossier_photos": "160r",
-  "n": 12,
-  "titre": "Blouson Reebok vintage Y2K zippé bleu marine et blanc XL",
-  "description": "Blouson Reebok des années 2000, zippé, avec deux poches sur les côtés.",
+  "dossier_photos": "160",
+  "n": 9,
+  "titre": "Veste Reebok vintage Y2K demi-zip doublée polaire bleu marine et écru XL",
+  "description": "Veste Reebok des années 2000 à enfiler, bleu marine et écru, logo brodé sur la patte devant et dans le dos. Doublure polaire bien chaude et deux poches zippées.",
   "marque": "Reebok",
   "taille": "XL",
   "etat": "Très bon état",
-  "couleur": "Marine + Blanc",
+  "couleur": "Marine",
   "categorie": "Hommes > Manteaux et vestes > Vestes > Vestes coupe-vent",
   "prix": 19.24,
-  "colis": "Petit",
+  "colis": "Moyen",
   "republication": true,
-  "publier_le": "2026-12-22 20h22",
+  "publier_le": "2027-01-02 20h48",
   "prix_achat": 0.5,
-  "notes": "Supprimée le 19/12 par la passe quotidienne (<30 vues après 24 j : 10 vues, 0 fav ; ancienne annonce 10971112528). 160r : 2e photo en 1re. Vestiaire 74556504 jamais visible.",
-  "publie_le_reel": "2026-12-22 20h22",
-  "lien": "https://www.vinted.fr/items/11298026340"
+  "notes": "FEU VERT de Guillaume le 02/01 14h00 (pour ce soir). Ancienne annonce 11298026340 supprimée par lui. Étiquette : L US/UK = XL France, garder XL. Garder l'ordre des fichiers, dos en dernier. 9 nouvelles photos SANS carton dans 160/. Dossier HP : En ligne\\160_Blouson-zipe-Reebok-annees-2000-XL (réutiliser ce nom).",
+  "couleur2": "Crème",
+  "matiere": "Nylon",
+  "vestiaire": "Ne rien déposer"
  },
  {
   "ref": "192",
